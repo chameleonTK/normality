@@ -30,7 +30,7 @@ The arbitrary family $F=\sum_j u_j/(q_jb^{m_j})$ remains open. Repeated and spar
 
 ## RQ-05 partial result · 29 November 2026
 
-The [RQ-05 note](research/notes/RQ-05-denominators.md) gives the exact rational word/residue formula and period length, prime and prime-power full-cycle estimates, the $q=b^m-1$ long-period counterexample, and the base-two/base-six Stoneham comparison. The general incomplete-orbit discrepancy needed for arbitrary-prefix transfer is still open; see the note and [log](research/LOG.md). No ledger claim or novelty claim was added.
+The [RQ-05 note](research/notes/RQ-05-denominators.md) gives the exact rational word/residue formula and period length, prime and prime-power full-cycle estimates, the $q=b^m-1$ long-period counterexample, and the base-two/base-six Stoneham comparison. It also records the fixed-frequency all-partial-length estimate for $q=c^j$ from RQ-01/Bailey–Crandall; extension beyond that fixed-power family remains open. No ledger claim or novelty claim was added.
 
 ## RQ-06 partial result · 29 November 2026
 
@@ -46,6 +46,6 @@ The [RQ-08 note](research/notes/RQ-08-simple-normality.md) separates digit occur
 
 ## Next action
 
-**Checkpoint: RQ-09 is next**, in the P2 section of the [research backlog](research/AGENT-TODO.md#rq-09--can-invariant-measure-arguments-rule-out-non-uniform-limiting-distributions). RQ-08 is complete. Stop before beginning RQ-09 and notify the user, as instructed. RQ-05 and RQ-06 remain open at the partial-orbit and independently verifiable pointwise-cancellation gaps; $\pi$ normality remains open.
+**Checkpoint: RQ-09 is next**, in the P2 section of the [research backlog](research/AGENT-TODO.md#rq-09--can-invariant-measure-arguments-rule-out-non-uniform-limiting-distributions). RQ-08 is complete. The plan review records P1 carry-forward gaps, orders P2 surveys before synthesis, defines P3 as conditional classical-constant transfer, and adds optional P4 formalization after a text proof is stable. RQ-05's known $q=c^j$ partial bound is preserved, while extension beyond it and a broader pointwise class in RQ-06 remain open. Stop before beginning RQ-09 and notify the user, as instructed. $\pi$ normality remains open.
 
 After completing each task, refresh this handoff with the verified outcome, links to deliverables, any remaining review or access gaps, and the next ready action. Keep detailed history in the research log.

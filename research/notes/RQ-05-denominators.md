@@ -1,6 +1,6 @@
 # RQ-05 — Denominators, rational periods, and digit counts
 
-**Status:** partial, with the exact rational-period reduction and several full-period cases proved. The general incomplete-orbit estimate needed for arbitrary-prefix transfer remains open. No normality criterion for a general denominator sequence is claimed.
+**Status:** partial, with the exact rational-period reduction, several full-period cases, and a fixed-frequency partial-orbit bound for $q=c^j$ established in RQ-01. Extending incomplete-orbit control to useful denominator sequences beyond fixed powers remains open. No normality criterion for arbitrary denominator sequences is claimed.
 
 ## 1. Fixed parameters and the remainder orbit
 
@@ -73,6 +73,7 @@ For a composite modulus, orders combine by the Chinese remainder theorem as a le
 |---|---:|---|---|
 | Prime $q$, $b$ primitive modulo $q$ | $q-1$ | $q/b^k+O(1)$; normalized frequency $b^{-k}+O_b(q^{-1})$ | No general bound follows from the period length; an incomplete-orbit estimate is separate. |
 | $q=\ell^u$, $\ell$ fixed odd prime, $b$ primitive modulo $q$ | $\varphi(q)$; the general order is given by the $d,s$ formula above | $\varphi(q)/b^k+O_{b,k,\ell}(1)$; normalized frequency $b^{-k}+O_{b,k,\ell}(\varphi(q)^{-1})$ | Complete-cycle unit counts do not control the order of visits; require an independent prefix estimate. |
+| $q=c^j$, fixed $c>1$ coprime to $b$, unit numerator $A$, fixed $h\ne0$ | $\operatorname{ord}_{c^j}(b)\asymp_{b,c}c^j$ for large $j$ | RQ-04/RQ-01 provide the orbit context; this row is a fixed-frequency exponential-sum estimate, not itself a word-count formula. | $\left|\sum_{u<J}e(hA b^u/c^j)\right|\ll_{b,c,h}j c^{j/2}$ for every $J\ge0$ (local RQ-01 derivation; Bailey–Crandall Theorem 4.6 gives a published partial-orbit estimate under its stated gcd condition). |
 | $q=b^m-1$, numerator $1$ | $m$ | One digit $1$ and $m-1$ zeros per cycle; digit-$1$ frequency $1/m$ | The explicit periodic word gives count $J/m+O(1)$ in every initial segment $J$, but this is maximally biased as $m$ grows. |
 
 ## 4. Long-period counterexample
@@ -105,7 +106,7 @@ The exact transferable reduction established here is:
 
 > For fixed $b,k,w$, counts of $w$ in a reduced rational expansion with denominator coprime to $b$ are interval counts of the multiplicative orbit $p\langle b\rangle$ modulo $q$. A complete-period estimate follows from a residue-distribution estimate for that orbit; a statement about arbitrary prefixes requires a separate incomplete-orbit estimate.
 
-For a sequence of rational approximants, a usable all-prefix normality argument would need, at minimum, estimates for each fixed word and every fixed nonzero Fourier frequency that apply to the actual incomplete orbit lengths, together with a tail/carry comparison. The prime/primitive-root and prime-power computations above furnish some complete-period counts, but no uniform partial-orbit bound for a general sequence of composite moduli has been proved here. Nor do rational periodic examples themselves imply normality of a limiting irrational series. RQ-05 therefore remains open at its original generality; the exact missing input is a source-backed or independently proved discrepancy bound for the incomplete modular orbits in a specified useful denominator family, with constants and prefix range stated explicitly.
+For fixed powers $q=c^j$ with $c$ coprime to $b$, the RQ-01 Stoneham reconstruction already supplies a nontrivial fixed-frequency estimate uniform over every partial length; Bailey–Crandall’s Theorem 4.6 is the published source-level counterpart under an explicit gcd hypothesis. These estimates underpin the known series result in RQ-04. The remaining RQ-05 question is whether one can extend such control to a useful denominator family beyond fixed powers (for example, a varying prime or composite sequence), or prove a precise obstruction. A sequence of rational approximants still needs estimates at every actual cutoff and a tail/carry comparison before it can yield normality of a limit. The prime/primitive-root full-period counts and rational examples do not supply that extension.
 
 ## 7. Self-audit and source scope
 

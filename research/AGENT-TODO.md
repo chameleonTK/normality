@@ -60,16 +60,16 @@
 
 ### RQ-05 — How do denominator sequences affect digit distribution?
 - [x] Characterize rational period words via $p b^j\bmod q$ and prove the period-length formula; full-period counts reduce exactly to interval discrepancy of the multiplicative subgroup orbit.
-- [ ] Study prime-power denominators, primitive-root cases and composite denominator obstructions. Full-period cases and a long-period obstruction are recorded; a useful general incomplete-period estimate remains missing.
+- [ ] Extend incomplete-orbit control beyond the fixed-power family $q=c^j$ (fixed $c\perp b$), for which RQ-01 already proves a fixed-frequency bound uniform in every partial length. Start with prime powers/primitive-root or another explicitly chosen varying-modulus family; keep the frequency, modulus, and cutoff dependence explicit, or record a precise obstruction.
 - [x] Compare b-normal Stoneham constants with their non-normality in base bc (start with α₂,₃ in base 6); isolate a conditional transfer requirement and test it against the known series.
 - **Deliverable:** `RQ-05-denominators.md` with a table of residue estimates and counterexamples. **Gate:** long periods alone must not be treated as uniform distribution. **Dependencies:** RQ-04.
 
-**29 November 2026.** The [RQ-05 note](notes/RQ-05-denominators.md) proves the exact rational word/residue reduction, the multiplicative-order period formula, primitive-root and prime-power full-period counts, and the $q=b^m-1$ long-period counterexample. It contrasts the binary all-prefix proof and base-six forced-zero obstruction for $\alpha_{2,3}$. The general incomplete-orbit discrepancy bound is still missing, so RQ-05 remains open. No new literature theorem or novelty claim is asserted.
+**29 November 2026.** The [RQ-05 note](notes/RQ-05-denominators.md) proves the exact rational word/residue reduction, the multiplicative-order period formula, primitive-root and prime-power full-period counts, and the $q=b^m-1$ long-period counterexample. It also records the fixed-frequency all-partial-length estimate already proved for $q=c^j$ in RQ-01/Bailey–Crandall. The remaining gap is extension beyond that fixed-power family. The note contrasts the binary all-prefix proof and base-six forced-zero obstruction for $\alpha_{2,3}$. No new literature theorem or novelty claim is asserted.
 
 ### RQ-06 — Which lacunary-sum conditions guarantee pointwise cancellation?
 - [x] Reconstruct Weyl and the mean-square Borel/DEL proofs, including interpolation; distinguish their almost-everywhere scope from pointwise Weyl sums.
 - [x] For fixed $x$, derive the shifted correlations of $z_n=e(hb^nx)$ and prove the finite-shift van der Corput reduction. The resulting correlation condition is equivalent in strength to Weyl cancellation unless independently estimated.
-- [ ] Seek one nontrivial, checkable sufficient condition for a structured class of x, validated against rational and Liouville controls; a metric-only theorem must be identified as such.
+- [ ] Seek an independently proved fixed-point estimate for a structured class beyond the already known Stoneham family, or isolate the exact obstacle; validate against rational and Liouville controls. A metric-only theorem is not a pointwise condition.
 - **Deliverable:** `RQ-06-lacunary.md` with theorem, explicit dependence of constants and pointwise vs metric distinction. **Gate:** any o(N) bound must be proved independently and apply to every fixed nonzero h. **Dependencies:** RQ-01; RQ-04 helpful.
 
 **29 November 2026.** The [RQ-06 note](notes/RQ-06-lacunary.md) reconstructs Weyl, the square-subsequence mean-square proof and interpolation, and Davenport–Erdős–LeVeque’s metric summability criterion. It derives the exact shifted phase $h(b^r-1)b^n x$ and proves the fixed-shift differencing implication. Rational and sparse Liouville controls fail pointwise cancellation; the Stoneham example satisfies the condition through the independently audited RQ-01 bound. A broader independently checkable pointwise class has not been found, so RQ-06 remains open at that subtask.
@@ -90,10 +90,25 @@
 
 **29 November 2026.** The [RQ-08 note](notes/RQ-08-simple-normality.md) records the algebraic factor-complexity bound $p_x(k)/k\to\infty$ (Adamczewski–Bugeaud, Theorem 1), which supplies no digit-frequency estimate, and contrasts sparse nonnormal Liouville numbers with absolutely normal Liouville numbers. It proves that $\mu(x)=\infty$ alone does not decide normality, derives the limited zero-run information from radix-aligned approximation, and distinguishes digit frequency from block normality using $1/3$ in base 2. An all-prefix residue-count bound is stated as a sufficient certificate, but no independent arithmetic proof of it for a new constant was found. This meets the task's limitation gate; no novelty claim is made.
 
+### P1 open carry-forward items
+
+These are scoped gaps, not prerequisites for reading the independent P2 literature. Carry them explicitly into any synthesis or proposed theorem:
+
+- **RQ-04:** arbitrary varying $(u_j,q_j,m_j)$ still needs incomplete-orbit cancellation and a tail/carry bound at every prefix.
+- **RQ-05:** fixed powers $q=c^j$ have an established partial-sum estimate; extension beyond that family to a useful varying-modulus sequence remains open.
+- **RQ-06:** no independently verified pointwise cancellation class beyond the already known Stoneham family has been produced; metric estimates do not fill this gap.
+- **RQ-07:** the forcing $r(n)=1/n$ reduces to the base-$b$ distribution of $-\log(1-b^{-1})$, which is unresolved here.
+
+Before RQ-12, either solve a scoped item or state it as an explicit hypothesis and assess whether the candidate theorem remains useful. Do not silently broaden a source theorem's denominator family or pointwise scope.
+
 ## P2 — Independent mathematical perspectives and synthesis
 
+**P2 entry and carry-forward rule.** RQ-05 and RQ-06 remain open in their broad forms, but their exact formulas and missing estimates are now documented. Their open extension goals do not block RQ-09's invariant-measure survey or RQ-10's automata survey; the foundational Weyl/orbit material required by those tasks is already in RQ-01/RQ-06. Before RQ-12 selects a theorem candidate, revisit both gaps: either close a scoped subproblem or carry each as an explicit hypothesis/limitation. Do not treat Bailey–Crandall's fixed-power estimate as a bound for arbitrary denominators, or a metric theorem as pointwise evidence.
+
+**Suggested sequence:** RQ-09 and RQ-10 are independent conceptual surveys; RQ-11 is an empirical support task and may proceed after its exact controls/configuration are fixed. RQ-12 is the synthesis gate and should follow RQ-09–RQ-11 plus an explicit disposition of the P1 carry-forward items. RQ-13 is downstream of a literature-checked RQ-12 candidate, not an open-ended search for a proof of $\pi$.
+
 ### RQ-09 — Can invariant-measure arguments rule out non-uniform limiting distributions?
-- [ ] Reconstruct invariance of orbit limits, the Piatetski–Shapiro argument and the maximum-entropy characterization for the full shift.
+- [ ] Reuse and source-check the RQ-01 orbit-invariance and maximum-entropy reconstructions; focus on what additional invariant-measure hypotheses could distinguish Lebesgue measure from nonuniform limits.
 - [ ] Study Furstenberg's ×2,×3 conjecture and Rudolph–Johnson/Host-type theorems; list exact hypotheses.
 - [ ] Investigate a structured family of points or measures where extra invariance or entropy is independently justified. Produce a counterexample to the assumption that T_b invariance alone forces Lebesgue measure.
 - **Deliverable:** `RQ-09-invariant-measures.md`. **Gate:** do not assert joint invariance or positive entropy without proof. **Dependencies:** RQ-01, RQ-06.
@@ -112,11 +127,13 @@
 
 ### RQ-12 — Can Stoneham-type proofs yield broader arithmetic-series families?
 - [ ] Compare the criteria/obstacles from RQ-04–RQ-11 with existing Stoneham, Korobov, and Bailey–Crandall results, including recent work on sums of Stoneham constants.
-- [ ] Select one small parameterized extension with a clearly specified arithmetic novelty gap. Try special cases, degenerate cases, and possible counterexamples first.
+- [ ] Select one small parameterized extension with a clearly specified arithmetic novelty gap. Revisit the RQ-05 incomplete-orbit and RQ-06 pointwise gaps explicitly; try special cases, degenerate cases, and possible counterexamples first.
 - [ ] Attempt a complete theorem, with quantitative estimates and a dependency graph. If unsuccessful, isolate the exact missing lemma; do not promote a heuristic.
 - **Deliverable:** `RQ-12-candidate-theorem.md`, proof or counterexample, literature comparison and independent review. **Gate:** genuinely new claim only after checking prior art and proof. **Dependencies:** RQ-04, RQ-05, RQ-06; RQ-07/RQ-11 where relevant.
 
-## Final gate — approach π only after foundational calibration
+## P3 — Classical-constant transfer and verification
+
+P3 begins only after P2 has identified and literature-checked a candidate lemma. It is a conditional transfer stage, not an instruction to claim normality for a classical constant. If the candidate is blocked by an unproved hypothesis, document the conditional result and stop at that obstacle.
 
 ### RQ-13 — Can a validated new lemma transfer to a classical constant?
 - [ ] Read BBP and Bailey–Crandall Hypothesis A in full. State exact conditions; verify the recurrence for π in base 16 and the equivalence of base 16 and base 2 normality.
@@ -124,6 +141,16 @@
 - [ ] Prefer a rigorous intermediate result: a new bound, a counterexample to an overly broad hypothesis, or a provable family of arithmetic constants. Only attempt a π proof when every required step can be independently established.
 - **Deliverable:** `RQ-13-pi-transfer.md` with conditional implications and unresolved steps; if a full proof is claimed, include exact base, full proof, novelty review and independent expert review.
 - **Gate:** do not mark π normal in the ledger unless a complete, checked proof is available. **Dependencies:** RQ-00, RQ-01, RQ-12 and the applicable specialist tasks.
+
+## P4 — Optional formalization and reproducibility
+
+This phase is a supporting verification lane, not a prerequisite for the mathematical claims in P1–P3. Formalize only after the text statement and proof audit are stable; distinguish machine-checked components from analytic steps that remain informal.
+
+### LEAN-02 — Formalize one stable local result
+- [ ] Select one scoped lemma from the completed notes whose definitions and proof dependencies are available in Mathlib; write the exact theorem statement and imports before formalizing.
+- [ ] Prove the chosen result without `sorry` or unreported axioms, connect its Lean file to the text note, and record the exact Lean/Mathlib versions and successful build.
+- [ ] If the proof is analytic or uses unavailable infrastructure, isolate elementary formalizable sublemmas and leave the full theorem labelled text-proved, not formalized.
+- **Deliverable:** one Lean file, proof-dependency note, and reproducible build record. **Dependencies:** stable RQ note; LEAN-01 baseline.
 
 ## Suggested first assignment to a coding/research agent
 
