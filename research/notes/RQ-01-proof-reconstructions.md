@@ -2,7 +2,7 @@
 
 [Home](../../README.md) · [RQ-00/RQ-01 log](../LOG.md) · [Theorem ledger](../THEOREM-LEDGER.md)
 
-**Status:** local reconstructions in progress; self-audit only. The proofs below are written independently in modern notation. They are not claims to reproduce the original authors' proofs. Source access and attribution are stated theorem by theorem. No independent mathematical review or Lean verification has occurred.
+**Status:** local proof reconstructions, with independent review status recorded in the [mechanism comparison](RQ-01-proof-mechanisms.md). The proofs below are written independently in modern notation. They are not claims to reproduce the original authors' proofs. Source access and attribution are stated theorem by theorem. Lean verification currently covers foundational definitions and finite-count lemmas.
 
 ## Conventions
 
@@ -18,7 +18,7 @@ Thus overlapping occurrences are counted, and the last (k-1) starts may use digi
 
 ### Statement and source status
 
-For Lebesgue-almost every (x\in[0,1)), (x) is normal in every integer base (b\ge2). Here normal means (C_w(N)/N\to b^{-k}) for every (k\ge1) and every length-(k) word (w). This is the established theorem introduced by É. Borel, “Les probabilités dénombrables et leurs applications arithmétiques” (1909), *Rendiconti del Circolo Matematico di Palermo* 27, 247–271, DOI 10.1007/BF03019651 [R04]. The original article is confirmed bibliographically; its full text and original proof have not been inspected in this session. The proof here is the modern strong-law proof, not an attribution of that proof to Borel.
+For Lebesgue-almost every (x\in[0,1)), (x) is normal in every integer base (b\ge2). Here normal means (C_w(N)/N\to b^{-k}) for every (k\ge1) and every length-(k) word (w). This is the established theorem introduced by É. Borel, “Les probabilités dénombrables et leurs applications arithmétiques” (1909), *Rendiconti del Circolo Matematico di Palermo* 27, 247–271, DOI 10.1007/BF03019651 [R04]. In the supplied complete primary scan, Borel states simple normality and the probability-one digit-frequency conclusion on printed p. 260; p. 261 states the fixed-block characterization, full normality, and absolute-normality probability-one conclusion. His explicit construction begins on pp. 261–262. The proof here is a modern strong-law reconstruction, not an attribution of that argument to Borel; his historical probability derivation is not reconstructed line by line.
 
 ### Proof
 
@@ -46,17 +46,31 @@ almost surely. There are countably many triples ((b,k,w)). Intersecting their pr
 - A finite-prefix test, irrationality, or transcendence does not substitute for the almost-sure limiting argument.
 - The same cylinder argument works for any finite alphabet with a fixed positive product distribution; it then gives the corresponding typical frequencies, not necessarily normality in the equal-symbol sense.
 
-**Proof audit:** all bases/words form a countable family; each application of the strong law is to a fixed independent identically distributed Bernoulli sequence; combining residue classes is a finite sum. The original Borel proof and its precise historical formulation remain unaudited.
+**Proof audit:** all bases/words form a countable family; each application of the strong law is to a fixed independent identically distributed Bernoulli sequence; combining residue classes is a finite sum. Source audit: the original paper states the result at the pages above, but this modern SLLN proof is not Borel's proof. The historical derivation is not reconstructed line by line.
+
+### Fourier proof of the same metric theorem
+
+For fixed $b\ge2$ and nonzero $h\in\mathbb Z$, let $S_N(x)=\sum_{n<N}\exp(2\pi i h b^nx)$. For Lebesgue measure on $[0,1)$ the frequencies $hb^n$ are distinct integers. Orthogonality gives
+$$
+\int_0^1|S_N(x)|^2\,dx=N.
+$$
+For any $\varepsilon>0$, Markov's inequality gives $\lambda\{|S_{j^2}|>\varepsilon j^2\}\le\varepsilon^{-2}j^{-2}$. The sum over $j$ converges. By the first Borel–Cantelli lemma, intersecting over $\varepsilon=1,1/2,1/3,\ldots$ gives $S_{j^2}(x)/j^2\to0$ on a set of full measure. Independence of these exceptional events is unnecessary.
+
+If $j^2\le N<(j+1)^2$, then
+$$
+\frac{|S_N(x)|}{N}\le\frac{|S_{j^2}(x)|}{j^2}+\frac{2j+1}{j^2}.
+$$
+The interpolated limit holds for every prefix on the same full-measure set. The countable intersection over $(b,h)$ has full measure. Weyl's criterion (§3) and the radix-cylinder characterization (§2) then give absolute normality. This is a modern Fourier proof. The pointwise conclusion is for each $x$ in that full-measure set.
 
 ## 2. Wall's equidistribution characterization
 
 ### Statement and source status
 
-For fixed integer (b\ge2) and (x\in\mathbb R), (x) is normal to base (b) if and only if the sequence \(\{b^n x\}_{n\ge0}\) is uniformly distributed modulo one. The standard attribution is D. D. Wall, *Normal numbers*, Ph.D. thesis, University of California, Berkeley (1949). The thesis record was located; no full text was available in this search. A detailed modern treatment is Y. Bugeaud, *Distribution Modulo One and Diophantine Approximation* (2012), §4.3, especially Theorem 4.14 [R02]; full chapter PDF was accessible. The proof below is a direct reconstruction.
+For fixed integer (b\ge2) and (x\in\mathbb R), (x) is normal to base (b) if and only if the sequence \(\{b^n x\}_{n\ge0}\) is uniformly distributed modulo one. The standard attribution is D. D. Wall, *Normal numbers*, Ph.D. thesis, University of California, Berkeley (1949). The thesis is deferred. Maxfield [R10], Theorem 5 and its footnote on p. 193, give the one-dimensional equivalence and credit Wall. A detailed modern treatment is Y. Bugeaud, *Distribution Modulo One and Diophantine Approximation* (2012), Theorem 4.14, §4.3 [R02]; the chapter PDF was read. The exact theorem number is verified in this secondary source; no original thesis page is claimed. The proof below is a direct reconstruction.
 
 ### Proof
 
-Write (T_b(t)=\{bt\}), and let (x=0.x_1x_2\cdots\) in base (b). For a word (w=(w_1,\ldots,w_k)), let (m=\sum_{j=1}^k w_jb^{k-j}) and (I_w=[m/b^k,(m+1)/b^k)). The digit-shift identity gives
+Write $T_b(t)=\{bt\}$. Replacing $x$ by its fractional part leaves the orbit and digit frequencies unchanged. Write $x=0.x_1x_2\cdots$ in the canonical base-$b$ expansion. For a word (w=(w_1,\ldots,w_k)), let (m=\sum_{j=1}^k w_jb^{k-j}) and (I_w=[m/b^k,(m+1)/b^k)). The digit-shift identity gives
 \[
 (x_{n+1},\ldots,x_{n+k})=w\quad\Longleftrightarrow\quad T_b^n(x)\in I_w.
 \]
@@ -73,7 +87,9 @@ Letting (q\to\infty) proves convergence to (v-u), i.e. uniform distribution.
 
 ### Scope and checks
 
-The base is fixed. The argument does not claim uniformity in (b). Half-open radix intervals match the canonical digit convention, including terminating expansions. A rational orbit is periodic and cannot be uniformly distributed; this is an elementary obstruction, not a converse for all nonnormal irrationals.
+The base is fixed. The argument does not claim uniformity in (b). Half-open radix intervals match the canonical digit convention, including terminating expansions. A rational orbit is eventually periodic and cannot be uniformly distributed; this is an elementary obstruction, not a converse for all nonnormal irrationals. A natural extension is the same cylinder-grid argument for any expanding radix map with a generating partition whose mesh tends to zero; the exact endpoint and cylinder correspondence would need to be supplied for that system.
+
+**Proof audit:** the digit-shift identity identifies each length-(k) cylinder with one half-open interval of length (b^{-k}); the forward implication applies equidistribution to those intervals. For the reverse implication, at fixed mesh level (q), only the at most two cells meeting the endpoints are undecided, giving an error at most (2b^{-q}); first take the orbit limit with (q) fixed, then let (q\to\infty). No joint limit or uniform-in-base assertion is used. This is a local reconstruction rather than a transcription of Wall's thesis.
 
 ## 3. Weyl's criterion
 
@@ -83,7 +99,7 @@ For any sequence (t_n\in\mathbb R), it is uniformly distributed modulo one if an
 \[
 \frac1N\sum_{n=0}^{N-1}e^{2\pi i h t_n}\longrightarrow0.
 \]
-This is the classical Weyl criterion. The primary source is H. Weyl, “Über die Gleichverteilung von Zahlen mod. Eins” (1916), *Mathematische Annalen* 77(3), 313–352, DOI 10.1007/BF01475864 [R36]; a full scan was located but not audited line-by-line. Kuipers–Niederreiter, *Uniform Distribution of Sequences* (1974), Chapter 1 [R05] is a standard reference. The proof below is reconstructed. A related full-text theorem by Davenport, Erdős, and LeVeque (1963) [R31] concerns an almost-everywhere metric criterion and is not the pointwise Weyl criterion.
+This is the classical Weyl criterion. The primary source is H. Weyl, “Über die Gleichverteilung von Zahlen mod. Eins” (1916), *Mathematische Annalen* 77(3), 313–352, DOI 10.1007/BF01475864 [R36]. Satz 1 and its proof were checked directly in the supplied full scan on printed p. 315. Weyl assumes the Fourier limit for every fixed integer m≠0, obtains the criterion using trigonometric approximation, and extends from continuous to piecewise-continuous test functions. Kuipers–Niederreiter, *Uniform Distribution of Sequences* (1974), Chapter 1 [R05] is a standard reference. The proof below is reconstructed. Davenport–Erdős–LeVeque (1963), Theorem 1 [R31], is a separate almost-everywhere metric criterion, not the pointwise Weyl criterion.
 
 ### Proof
 
@@ -105,7 +121,11 @@ Taking lower and upper limits and using continuous-function convergence bounds t
 
 ### Scope and counterexamples
 
-The condition is pointwise and requires every fixed nonzero integer (h); a finite set of frequencies is insufficient. For a rational (t_n=\{n\alpha\}\), the exponential sums need not tend to zero for all (h), reflecting periodicity. Weyl's criterion is an equivalence, not an estimate that supplies cancellation for a prescribed sequence.
+The condition is pointwise and requires every fixed nonzero integer (h); a finite set of frequencies is insufficient. For example, let (t_n) cycle through the (q) points (j/q), (0≤j<q). For every tested frequency (0<|h|<q), its average is zero, while the sequence is supported on a finite set and is not uniformly distributed. For rational α, the orbit ({nα}) is periodic and also fails the full criterion. Weyl's criterion is an equivalence, not an estimate that supplies cancellation for a prescribed sequence.
+
+A standard higher-dimensional analogue on the torus tests every fixed nonzero frequency vector in (Z^d); it is a possible extension of this proof, not a theorem formalized or source-audited here.
+
+**Proof audit:** empirical measures have total mass one, so uniform approximation controls integral errors by the sup norm. Fejér/Stone–Weierstrass approximation supplies all continuous periodic tests from the characters. For the final interval step, continuous majorants/minorants can be chosen with transitions in neighborhoods of arbitrarily small total length; this yields upper and lower limits before the neighborhood size tends to zero. The condition is for every fixed (h≠0), with no uniformity in (h). Primary-source check: Weyl's Satz 1 on p. 315 directly states the sufficient Fourier condition and proves it through finite trigonometric sums, uniform approximation of continuous functions, and approximation of piecewise-continuous indicators; the local proof modernizes that route.
 
 ## 4. Piatetski–Shapiro (Pyatetskii–Shapiro) normality criterion
 
@@ -115,7 +135,11 @@ For fixed (b\ge2), a digit sequence is normal if and only if there is one finite
 \[
 \limsup_{N\to\infty} C_w(N)/N\le Cb^{-k}\quad\text{for every }k\ge1,\ w\in\{0,\ldots,b-1\}^k.
 \]
-The forward implication holds with (C=1). The reverse implication is commonly called the Piatetski–Shapiro criterion or hot-spot lemma. Bugeaud (2012), Theorem 4.6, attributes the result independently to I. I. Piatetski-Shapiro (1951); see also the original-reference entry [R33] and Bugeaud §4.1 [R02]. Bugeaud's full chapter was accessible and gives a longer combinatorial proof. The short entropy proof below is an independent modern reconstruction, contingent on standard entropy facts proved here.
+The forward implication holds with (C=1). The reverse implication is commonly called the Piatetski–Shapiro criterion or hot-spot lemma. In his 1951 primary paper, Piatetski-Shapiro's Theorem II (printed p. 52) assumes one constant (c) such that for every interval (Δ) on the circle,
+\[
+\limsup_{\nu\to\infty}\frac{P_\nu(\Delta;\alpha)}{\nu+1}\le c|\Delta|,
+\]
+where (P_ν) counts (0≤j≤ν) with ({αq^j}∈Δ), and concludes uniform distribution of ({αq^j}). The interval hypothesis specializes to the displayed block bound by taking radix intervals, with the same constant for every word and length. The entropy argument below separately proves sufficiency of the block bound. The original theorem and proof were read in the Math-Net full-text scan [R33]. Bugeaud (2012), Theorem 4.6 (printed p. 83), gives the block-frequency formulation and Lemma 4.7 (pp. 83–84) a concentration estimate in its proof [R34]. The entropy proof below is a local modern reconstruction, not a transcription of either cited proof.
 
 ### Supporting facts
 
@@ -129,7 +153,7 @@ For a stationary finite-alphabet process let (H_k=-\sum_{|w|=k}\nu([w])\log\nu([
 \[
 H_k=\sum_{i=1}^k H(X_i\mid X_1,\ldots,X_{i-1}).
 \]
-Stationarity makes these conditional entropies a nonincreasing sequence bounded above by \(\log b\); if their Cesàro means tend to \(\log b\), every term equals \(\log b\). A distribution on (b) symbols has entropy at most \(\log b\), with equality only for the uniform distribution. Thus each next symbol is uniform conditional on its entire past; iterating conditional probabilities shows all finite cylinders have mass (b^{-k}). Hence \(\nu=\mu\).
+The conditional entropy of $X_{i+1}$ given $X_1,\ldots,X_i$ is at most its conditional entropy given $X_2,\ldots,X_i$, which equals the preceding term by stationarity. Each term is bounded above by $\log b$; if their Cesàro means tend to \(\log b\), every term equals \(\log b\). A distribution on (b) symbols has entropy at most \(\log b\), with equality only for the uniform distribution. Thus each next symbol is uniform conditional on every positive-probability finite past; iterating conditional probabilities shows all finite cylinders have mass (b^{-k}). Hence \(\nu=\mu\).
 
 ### Proof
 
@@ -150,7 +174,7 @@ so the sequence is normal.
 
 ### Limitations and variants
 
-The same (C) must work for all (k,w). If (C) is allowed to depend arbitrarily on (k), the entropy lower bound becomes (H_k\ge k\log b-\log C_k), which need not force maximal entropy when \(\log C_k\) is proportional to (k). A stronger literature variant allows (C_k=b^{o(k)}); verify its exact all-prefix formulation before using it (see [R34]). The criterion controls a sequence only through a uniform upper bound on all cylinder frequencies; it is not itself an arithmetic method for proving those bounds.
+The same (C) must work for all (k,w). If it is allowed to depend arbitrarily on (k), the conclusion can fail: in base 2 the periodic sequence (010101…) has frequency (1/2) for the word (0101), whose expected frequency is (1/16), and the ratios for recurring length-(k) words grow exponentially with (k). Thus no single constant works, while finite constants depending on (k) do. Bailey–Misiurewicz's *A strong hot spot theorem* (2006) gives a stronger reformulation: Theorem 1.1 gives a uniform upper bound over every interval, and Theorems 3.4–3.5 strengthen the converse by locating a point with arbitrarily dense small-cylinder visits [R37]. The [1957 primary-source audit](RQ-00-piatetski-shapiro-1957-proof-audit.md) reconstructs the sharp gauge criterion [R40]. The criterion is a sufficient distribution test, not an arithmetic method for proving its hypotheses.
 
 **Proof audit:** compactness and cylinder continuity handle subsequences; stationarity follows from the telescoping identity; the entropy lower bound uses the same (C) at every length; maximal entropy uniqueness is justified by conditional entropy. This is not the longer proof printed by Bugeaud and is not the original 1951 proof.
 
@@ -162,7 +186,13 @@ For every integer (b\ge2), concatenate the ordinary base-(b) representations of 
 \[
 C_b=0.(1)_b(2)_b(3)_b\cdots.
 \]
-Then (C_b) is normal to base (b). D. G. Champernowne proved the decimal case in “The Construction of Decimals Normal in the Scale of Ten” (1933), *Journal of the London Mathematical Society* s1-8(4), 254–260, DOI 10.1112/jlms/s1-8.4.254 [R06]. The original is publisher-hosted; only its bibliographic record and accessible first-page/excerpt were inspected here, not all seven pages. The base-(b) generalization follows from the proof of Copeland–Erdős below.
+Then (C_b) is normal to base (b). D. G. Champernowne proved the decimal case in “The Construction of Decimals Normal in the Scale of Ten” (1933), *Journal of the London Mathematical Society* s1-8(4), 254–260, DOI 10.1112/jlms/s1-8.4.254 [R06]. The supplied complete scan has Theorem I and proof on pp. 255–258, Theorem II's repeated-block proof on p. 259, and Theorem III and its proof on pp. 259–260. The local Copeland–Erdős route below is a distinct derivation, not a reconstruction of Champernowne's proof. The base-(b) generalization follows from the proof of Copeland–Erdős below.
+
+### Direct proof by digit positions
+
+Fix a base $b$, word length $k$, and word $w$ with numeric value $u$. For ordinary numerals in a contiguous run of $A$ integers of digit length $m\ge k$, the occurrence at the position with $s$ digits to its right is detected by $\lfloor n/b^s\rfloor\bmod b^k=u$, for $0\le s\le m-k$. This indicator in the integer $n$ has period $b^{s+k}$, with exactly $b^s$ hits per period. On any run of $A$ integers its count differs from $A b^{-k}$ by at most one period length, since full periods cancel and the remaining interval contains fewer than $b^{s+k}$ integers. Summing this error over $s$ gives at most $\sum_{s=0}^{m-k}b^{s+k}=O_b(b^m)$. This remains valid at the leading position because the run already consists of $m$-digit numbers.
+
+Let a digit prefix of $C_b$ end inside or immediately after an $M$-digit integer. Its completed numerals at each digit length form a contiguous run. They contribute total internal-count error $O_b(b^M)$ against the expected count on the eligible internal starts, by summing the geometric bounds for lengths at most $M$. Short numerals of length less than $k$ have no eligible starts. Comparing with the expected count on *all* starts costs $O(k)$ per numeral, because at most $k-1$ starts in each numeral extend beyond its end, and ignoring the unfinished numeral costs $O(M+k)$. There are at most $b^M$ numerals and, for $M\ge2$, the prefix contains the full $(M-1)$-digit run of length $(M-1)(b-1)b^{M-2}$. Hence the error divided by the prefix length tends to zero as $M\to\infty$. All parameters except the prefix length are fixed. This direct counting proof is a modern derivation alongside the corollary route below.
 
 ### Proof as a corollary of the reconstructed Copeland–Erdős theorem
 
@@ -170,7 +200,9 @@ The sequence (a_n=n) is strictly increasing and its counting function is (A(X)=\
 
 ### Scope and counterexamples
 
-The usual convention omits leading zeroes. Adding a leading zero to every integer is a different concatenation; the proof's length and boundary estimates must be rechecked. The proof handles arbitrary prefixes by controlling the unfinished final integer, not just endpoints after complete integers. The construction gives a computable normal number, but says nothing about its normality in another base.
+The usual convention omits leading zeroes. The theorem here is specifically a base-(b) statement; it does not show normality in another base. As a contrast showing that concatenation itself is not enough, concatenating the base-(b) expansions of (b,b²,b³,…) gives a digit string with zero density tending to one, hence a nonnormal number. The proof handles arbitrary prefixes by controlling the unfinished final integer, not just endpoints after complete integers. The two arguments here prove the result in every integer base.
+
+**Proof audit:** in the direct argument the full preceding digit band controls the denominator even at the start of a new band. The corollary separately checks the cumulative density and uses the all-prefix bound of §6. The seven-page primary scan was available and the theorem pages were checked.
 
 ## 6. Copeland–Erdős theorem
 
@@ -180,7 +212,7 @@ Let (a_1<a_2<\cdots) be strictly increasing positive integers. Fix (b\ge2), and 
 \[
 A(X):=\#\{n:a_n\le X\}\ge X^\theta
 \]
-for all sufficiently large (X) (the threshold may depend on \(\theta\)), then the concatenation is normal to base (b). Copeland and Erdős proved this in “Note on normal numbers” (1946), *Bulletin of the American Mathematical Society* 52, 857–860, DOI 10.1090/S0002-9904-1946-08657-7 [R07]. Their author-hosted three-page scan is accessible in full. Their paper states the theorem and gives the single-digit exceptional-count argument; it describes the fixed-(k) extension as an outline. The proof below supplies that extension and arbitrary-prefix interpolation independently.
+for all sufficiently large (X) (the threshold may depend on \(\theta\)), then the concatenation is normal to base (b). Copeland and Erdős proved this in “Note on normal numbers” (1946), *Bulletin of the American Mathematical Society* 52, 857–860, DOI 10.1090/S0002-9904-1946-08657-7 [R07]. Their four-page primary scan is accessible in full. Their paper states the theorem and gives the single-digit exceptional-count argument; it describes the fixed-(k) extension as an outline. The proof below supplies that extension and arbitrary-prefix interpolation independently. The only concentration inequality invoked below is Hoeffding (1963), Theorem 2, p. 16 [R38]; its independent bounded-variable hypothesis is met within each residue class.
 
 ### Lemma: exponentially few exceptional (m)-digit strings
 
@@ -189,7 +221,7 @@ Fix (k,w,\varepsilon>0). Among all length-(m) strings over (b) symbols, call a s
 2k\,b^m\exp\!\left(-\frac{2\varepsilon^2m}{k^2}\right)
 =2k\,b^{(1-\delta)m},\qquad \delta=\frac{2\varepsilon^2}{k^2\log b},
 \]
-The frequency on a nonexceptional string differs from (b^{-k}) by at most (\varepsilon m/(m-k+1)), which tends to (\varepsilon) for fixed (k). Leading-zero restrictions only select a subset of strings, so the same upper bound applies to exceptional ordinary (m)-digit integers.
+The frequency on a nonexceptional string differs from (b^{-k}) by at most (\varepsilon m/(m-k+1)), whose upper bound tends to $\varepsilon$ for fixed $k$. Leading-zero restrictions only select a subset of strings, so the same upper bound applies to exceptional ordinary (m)-digit integers.
 
 **Proof.** Choose a uniformly random length-(m) string. For each start (i\le m-k+1), the indicator (Y_i) that (w) occurs there has mean (p=b^{-k}). Partition starts into their (k) residue classes modulo (k). Within each class, the tested windows are disjoint, so its indicators are independent Bernoulli((p)). Let (S_r) be the sum in class (r), and let (q_r) be the number of starts in it. If (|\sum_r S_r-p(m-k+1)|\ge\varepsilon m), then for some (r), (|S_r-pq_r|\ge\varepsilon m/k). Hoeffding's inequality gives
 \[
@@ -201,7 +233,7 @@ since (q_r\le m). The union bound over (k) classes gives the probability estimat
 
 Fix (k,w), and take arbitrarily small \(\varepsilon>0\) such that the lemma gives \(0<\delta<1\). Choose constants \(1-\delta<\gamma<\theta<1\). For large \(X\), the number of exceptional integers \(n\le X\), across all digit lengths, is
 \[
-O\!\left(\sum_{m\le\lfloor\log_bX\rfloor}b^{(1-\delta)m}\right)=O(X^{1-\delta}).
+O\!\left(\sum_{m\le1+\lfloor\log_bX\rfloor}b^{(1-\delta)m}\right)=O(X^{1-\delta}).
 \]
 At most (X^\gamma) positive integers are below (X^\gamma), while (A(X)\ge X^\theta). Hence at least (X^\theta-X^\gamma\ge\tfrac12X^\theta) selected integers (a_n\le X) are at least (X^\gamma), for large (X). Their total digit length is at least (cX^\theta\log X) for a constant (c>0). The total length of selected exceptional integers is at most
 \[
@@ -216,28 +248,27 @@ Let a prefix stop inside the base-(b) representation of (a_n). The added partial
 ### Consequences, limitations, and controls
 
 - For primes, the prime number theorem gives (A(X)\sim X/\log X\), which satisfies the hypothesis for every fixed \(\theta<1\); hence the concatenation of primes is normal in base (b).
-- Growth close to (X^1) is sufficient but not necessary. The theorem is a sufficient density criterion, not a characterization.
-- The proof depends on selecting a positive proportion (on a power scale) of the integers from each large range and on exponentially few bad fixed-length strings. It does not apply directly to polynomial-value sequences of degree at least two, whose counting function is only about (X^{1/d}); those require stronger arithmetic input.
-- Sparse or digit-biased sequences can fail normality even when their terms grow rapidly; growth alone is not the hypothesis.
+- Growth close to (X^1) is sufficient but not necessary. The theorem is a sufficient density criterion, not a characterization. Bugeaud also proves a repetition extension (Theorem 4.10, §4.2) for increasing integer sequences of controlled growth, allowing each term to be repeated according to a prescribed length-dependent rule [R34]; this is a published generalization, not part of the original CE theorem.
+- The proof uses the cumulative count through $X$ and an exponential bound on the number of bad strings at each length. It does not apply directly to polynomial-value sequences of degree at least two, whose counting function is only about (X^{1/d}); those require stronger arithmetic input.
+- A local counterexample to weakening the hypothesis to one fixed power is available in base 10. For each length (m), select every decimal integer whose word has leading digit 1, then (⌊m/2⌋) forced zeroes, followed by an arbitrary suffix of the remaining length; concatenate these selected integers in increasing order. There are (10^(m−1−⌊m/2⌋)) such integers of length (m), so the cumulative counting function is bounded above and below by constant multiples of (X^(1/2)) for large (X). Each term has at least $\lfloor m/2\rfloor$ zeroes, a deficit of at most $1/2$ from half its length. The total deficit at complete-term prefixes is therefore $O(1)$ per term and is negligible by the $\gg n\log n$ length bound. The unfinished term changes the count and length by $O(\log n)$ because the cumulative count has order $X^{1/2}$. Hence the zero frequency has lower limit at least $1/2$, above the required $1/10$. This sequence does not satisfy the CE hypothesis for every θ<1. Bugeaud reports a sharper result by Shiokawa: for each fixed (0<θ<1), a nonnormal selected-term concatenation exists with counting function between (X^θ) and (b²X^θ) eventually [R34, §4.7, p. 97]; the primary construction has since been checked in Shiokawa (1974), Theorem p. 273 and proof pp. 274–275 [R39].
 - Overlap dependence is handled by residue classes. The argument is fixed-(k): constants may depend on (b,k,w,\varepsilon), which is sufficient because normality quantifies one fixed word at a time.
 
 **Proof audit:** the concentration exponent is uniform over all (m) after fixing (b,k,\varepsilon); the geometric sum handles all lengths; γ and θ are chosen in the correct order; exceptional *digit length*, not merely exceptional count, is negligible; concatenation boundaries and the unfinished final integer are controlled. This proof reconstructs the result and fills a step abbreviated in the original article; it is a local derivation pending independent review.
 
-## Mechanism comparison
+## 7. Base powers, alignment, and multiplicative dependence
 
-| Result | Main mechanism | Uniformity needed | Prefix issue |
-|---|---|---|---|
-| Borel | product measure + SLLN | countably many fixed bases/words | all (N) from SLLN |
-| Wall | radix cylinders approximate intervals | fixed base; then mesh (b^{-q}\to0) | squeeze at arbitrary (N) |
-| Weyl | Fourier characters + continuous approximation | every fixed (h\ne0) | weak convergence of empirical measures |
-| Piatetski–Shapiro | cylinder upper bounds force maximal entropy | one (C) for all words and lengths | all subsequential empirical limits |
-| Champernowne | Copeland–Erdős criterion | fixed word; density (A(X)\ge X^\theta) | included in CE interpolation |
-| Copeland–Erdős | concentration + density dominates exceptions | constants may depend on fixed word | boundary and unfinished-term bounds |
+**Sources.** Niven–Zuckerman [R48], §§1–3, equations (2) and (5), gives the overlapping and aligned count equivalence. Long [R49], Theorems 1–2 pp. 1164–1165, treats unbounded versus finite sets of exponents. Schmidt [R50], Theorem 1(A–B), pp. 661–662, gives the dependent-base result and the contrasting independent-base result. All three primary scans are in the local library. The first proof below uses the uniform cylinder bound from §4.
 
-## Remaining verification items
+**Base powers.** For integer $m\ge1$ group the canonical base-$b$ digits into successive length-$m$ groups, which are the canonical base-$b^m$ digits. If $x$ is $b$-normal, a length-$k$ word in the grouped alphabet corresponds to a length-$mk$ base-$b$ word $w$. Its occurrence count among the first $N$ grouped starts is at most $C_w(mN)$, because its starts lie in one residue class modulo $m$. Thus its limiting upper frequency is at most $m b^{-mk}$. The same $m$ works for all $k$ and words in the grouped alphabet, so §4 gives $b^m$-normality. The argument also works for any fixed offset $r\in\{0,\ldots,m-1\}$ by replacing $mN$ with $mN+r$.
 
-1. Independently check the entropy reconstruction of Piatetski–Shapiro, especially the stationary conditional-entropy argument.
-2. Compare the Copeland–Erdős interpolation and concentration proof line by line with the original paper and a standard modern source; no independent reviewer has checked it.
-3. Locate and inspect the complete original Borel and Wall texts, if digitized and accessible; otherwise preserve the access limitation.
-4. Verify the exact bibliographic entry and stronger (C_k=b^{o(k)}) variant in [R33–R34].
-5. Formalize foundational definitions and tractable lemmas in Lean only after the textual audit; no formalization or build is represented as complete here.
+Conversely suppose $x$ is $b^m$-normal. By §2 the orbit $y_j=\{b^{mj}x\}$ is uniformly distributed. For every $0\le r<m$, the preimage of an interval $I$ in $[0,1)$ under $t\mapsto\{b^r t\}$ is a union of $b^r$ half-open intervals of total length $|I|$. Thus each sequence $\{b^{mj+r}x\}$ is uniformly distributed. Among the first $N$ indices of the full orbit each residue class has $N/m+O(1)$ indices. Taking the weighted average of their frequency limits gives uniform distribution, hence $b$-normality. If $b^m=d^n$ for positive integers $m,n$, normality to either base is equivalent to normality to their common power.
+
+**Unbounded simple-normal powers.** Fix a short base-$b$ word $w$ of length $k$ and any tested exponent $m\ge k$. Among the first $J$ aligned length-$m$ groups, simple normality to $b^m$ gives limit $b^{-m}$ for each group value. For each of the $m-k+1$ internal starts, exactly $b^{m-k}$ of the possible groups realize $w$. Hence the internal occurrences per $mJ$ base-$b$ starts tend to $((m-k+1)/m)b^{-k}$. At most $(k-1)J$ starts cross group boundaries, including those at the right edge of the last group. An arbitrary prefix is at distance less than $m$ from a complete-group prefix. Holding $m$ fixed and taking lower and upper limits over *all* prefix lengths therefore traps the frequency between $((m-k+1)/m)b^{-k}$ and that value plus $(k-1)/m$. If the tested $m$ are unbounded, these bounds converge to $b^{-k}$. The converse follows from the base-power equivalence.
+
+**Finite sets and base dependence.** For a nonempty finite set of tested exponents let $L$ be their least common multiple. Repeat the periodic word consisting of every length-$L$ base-$b$ word once, including those with leading zeros. For each tested $m\mid L$, the start alignment repeats at the period boundary. At each aligned $m$-slot inside an $L$-word, every $m$-word occurs exactly $b^{L-m}$ times per period. So every required power is simply normal, whereas the original expansion is rational and fails full normality. For independent bases there is no common power. The Stoneham control in the [series proof](RQ-01-Stoneham.md) gives a single explicit example for bases 2 and 6, while Schmidt proves pairwise separation in general.
+
+**Self-audit.** The dominance factor $m$ is fixed across grouped word lengths. The averaging over residues is finite; the separate proof using simple normality takes the prefix limit before increasing $m$. A periodic word with uniform aligned counts at one block length does not justify a claim about all lengths.
+
+## Further proof records
+
+The [Stoneham proof](RQ-01-Stoneham.md) treats all prefix lengths in the base of construction and gives the base-six counterexample. The [mechanism comparison](RQ-01-proof-mechanisms.md) records shared hypotheses, boundary terms, and review status.

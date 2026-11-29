@@ -6,72 +6,89 @@
 
 ## P0 — Calibration and known proofs
 
-**Session progress (2026-11-28):** RQ-00 source audit is recorded as partial at [RQ-00-literature-audit](notes/RQ-00-literature-audit.md); RQ-01 proof reconstructions are drafted at [RQ-01-proof-reconstructions](notes/RQ-01-proof-reconstructions.md). The primary Copeland–Erdős PDF and accessible Bugeaud chapter were read; Wall thesis and Borel original full proofs were not accessed, and Champernowne/Weyl originals were not fully audited. The Lean 4.35.0/Mathlib v4.35.0 baseline now builds and includes one formally verified elementary occurrence-count lemma; no target theorem has been formalized. Independent mathematical review remains outstanding; neither RQ acceptance gate is met.
+**Session progress (2026-11-28):** RQ-00 remains partial at [RQ-00-literature-audit](notes/RQ-00-literature-audit.md); RQ-01 reconstructions and explicit local proof audits are recorded at [RQ-01-proof-reconstructions](notes/RQ-01-proof-reconstructions.md). Copeland–Erdős (1946), Bailey–Misiurewicz (2006), and Piatetski-Shapiro (1951) primary papers and Bugeaud (2012) relevant chapter passages were read. Piatetski-Shapiro's Theorem II, p. 52, is now checked against the Math-Net scan; it is the interval hot-spot form. Uploaded scans supplied direct checks for Borel, Champernowne, Weyl and Shiokawa. The [1957 proof audit](notes/RQ-00-piatetski-shapiro-1957-proof-audit.md) covers both directions of Theorem 1. Wall’s thesis remains outstanding. Lean 4.35.0/Mathlib v4.35.0 builds with the module warning removed and three elementary finite-count lemmas compiled; no target theorem has been formalized. Independent expert review remains outstanding; neither RQ acceptance gate is met.
 
-**Lean setup progress (2026-11-28):** Added pinned Lean/Mathlib configuration and `lean/bootstrap-macos.sh`; the user ran the bootstrap successfully. After adding the expected root module and fixing decidability/filter namespace issues in the scaffold, `lake build` completed successfully (9,049 jobs). One non-fatal module-system warning remains. The six research theorems are not yet formalized.
+**Lean setup progress (2026-11-28):** Added pinned Lean/Mathlib configuration and `lean/bootstrap-macos.sh`; the user ran the bootstrap successfully. After adding the expected root module and fixing decidability/filter namespace issues, the definitions module adopted the Mathlib module syntax. `lake build` completed successfully (9,049 jobs) without the former warning. The six research theorems are not yet formalized.
 
 ### RQ-00 — Audit the mathematical literature baseline
-- [ ] Search primary literature for each ledger theorem; distinguish accessible full text from abstract-only records.
-- [ ] Record exact theorem numbers, hypotheses, conclusions, known counterexamples and subsequent improvements. Check current normality status of classical constants and relevant new preprints.
+- [x] Search primary literature for each ledger theorem; distinguish accessible full text from abstract-only records.
+- [x] Record exact theorem numbers, hypotheses, conclusions, known counterexamples and subsequent improvements. Check current normality status of classical constants and relevant new preprints.
 - **Deliverable:** `research/notes/RQ-00-literature-audit.md`, updated bibliography/ledger. **Gate:** no unsupported attribution or novelty claim; unresolved items labelled. **Dependencies:** none.
 
+**29 November 2026.** The ledger and dated frontier audit meet the RQ-00 gate. Wall’s original thesis is deferred. RQ-01 review status is recorded below.
+
 ### RQ-01 — Which mechanisms are shared by existing normality proofs?
-- [ ] Reconstruct Borel (probability and Fourier), Wall, Weyl, base-power equivalence, and Piatetski–Shapiro; supply complete proofs, not just statements.
-- [ ] Reconstruct Champernowne, Copeland–Erdős and Stoneham proof structures; identify lemmas that control all prefixes rather than just convenient endpoints.
-- [ ] Compare hypotheses in a matrix: counting, residue structure, concentration, tails, carries, uniformity, and quantifier scope.
-- **Deliverable:** `RQ-01-proof-mechanisms.md` plus per-theorem proof notes. **Gate:** independent audit of each nontrivial inference and explicit treatment of boundary conditions. **Dependencies:** RQ-00.
+- [x] Reconstruct Borel (probability and Fourier), Wall, Weyl, base-power equivalence, and Piatetski–Shapiro; supply complete proofs, not just statements.
+- [x] Reconstruct Champernowne, Copeland–Erdős and Stoneham proof structures; identify lemmas that control all prefixes rather than just convenient endpoints.
+- [x] Compare hypotheses in a matrix: counting, residue structure, concentration, tails, carries, uniformity, and quantifier scope.
+- **Deliverable:** [mechanism comparison](notes/RQ-01-proof-mechanisms.md), [foundational reconstructions](notes/RQ-01-proof-reconstructions.md), and [Stoneham proof](notes/RQ-01-Stoneham.md). **Gate:** audit each nontrivial inference and explicitly treat boundary conditions. Record the scope and findings of the review. Expert review is optional for this reconstruction task. **Dependencies:** RQ-00.
+
+**29 November 2026.** RQ-01 complete. The proof records and comparison were checked by a separate AI reviewer, and the identified corrections were incorporated. The user waived expert review as a prerequisite and deferred Wall’s thesis. Theorem-level Lean formalization remains a separate task.
 
 ### LEAN-01 — Establish a reproducible formalization baseline
 - [x] Add a project-local Lean/Lake configuration pinned to Lean 4.35.0 and Mathlib v4.35.0, plus a checksum-verifying Apple Silicon bootstrap script.
 - [x] Run the bootstrap where GitHub downloads are available; capture Lean/Lake versions and a successful `lake build`.
 - [x] Add the Lake root module and fix the initial compile errors; `Normality.Definitions` now compiles.
 - [x] Formalize and compile the elementary bound `occurrenceCount_le_starts`.
-- [ ] Clean up the non-fatal `module`-system warning and add further finite-count/boundary lemmas before attempting theorem-level results.
+- [x] Clean up the `module`-system warning and add finite-count/boundary lemmas before attempting theorem-level results: monotonicity in the prefix and the bound for an interval of consecutive starts are compiled.
 - **Baseline deliverable:** reproducibly building project in `lean/` with verified definitions (complete). **Next gate:** add proven elementary lemmas and then theorem-level declarations linked to the text notes; no theorem counts as formalized based only on a scaffold. **Dependencies:** RQ-01 proof notes for theorem-level formalization.
 
 ### RQ-02 — Can combinatorial counting criteria be made more general?
-- [ ] Prove a fixed-word concentration bound for uniformly sampled m-digit strings, accounting for overlap via residue classes.
-- [ ] Reconstruct Copeland–Erdős, including arbitrary prefixes and the density threshold. Explore weaker conditions stated as counts of exceptional selected strings rather than total density.
-- [ ] Search existing generalizations (polynomials, arithmetic functions, concatenation with repetitions); test a sparse counterexample constructed by selecting strings with biased digits.
-- **Deliverable:** `RQ-02-counting.md` with exact candidate lemma and proofs/counterexamples. **Gate:** hypotheses must be independently verifiable and conclusion holds for all prefix lengths. **Dependencies:** RQ-01.
+**Status (29 November 2026):** complete as a literature-calibrated criterion and proof reconstruction; no novelty claim. The arbitrary-prefix proof, count-based certificate, literature comparison, and controls are in [RQ-02-counting](notes/RQ-02-counting.md).
+- [x] Prove a fixed-word concentration bound for uniformly sampled m-digit strings, accounting for overlap via residue classes. See [RQ-01 §6](notes/RQ-01-proof-reconstructions.md#6-copeland-e%C5%93rds-theorem).
+- [x] Reconstruct Copeland–Erdős, including arbitrary prefixes and the density threshold. Derive the count-based sufficient condition from the digit-mass lemma.
+- [x] Compare established generalizations for polynomial values, arithmetic functions, and repeated terms; test biased, periodic, sparse-zero, and normal-source controls. Pollack–Vandehey is a close published precursor; Bugeaud’s repetition theorem changes the concatenation; polynomial-value results require separate digit estimates.
+- **Deliverable:** `RQ-02-counting.md` with the count-based criterion, complete prefix proof, literature comparison, and controls. **Gate:** the bad-index condition is independently verifiable from arithmetic estimates, and the proof covers every prefix length. **Dependencies:** RQ-01. No new-literature novelty is claimed.
 
 ### RQ-03 — What arithmetic information supplies the missing digit-distribution estimates?
-- [ ] Review Davenport–Erdős and modern arithmetic-function constructions. Derive at least one nontrivial estimate for internal digits of polynomial values.
-- [ ] Identify whether a proof depends on distribution modulo powers of b, leading-digit control, exponential sums, or a density argument.
-- [ ] Test whether analogous estimates transfer to a different explicitly specified arithmetic sequence; compare with known literature.
+- [x] Review Davenport–Erdős and modern arithmetic-function constructions. Derive at least one nontrivial estimate for internal digits of polynomial values; the square estimate is a local corollary of Nakai–Shiokawa (1992), not a new theorem.
+- [x] Identify the mechanism: digit-length bands, periodic interval tests, Fourier approximation, and polynomial exponential sums; arithmetic-function results instead use density-zero exceptional preimages and growth control.
+- [x] Test transfer to the distinct polynomial sequence $n^2+n$ using the same published theorem, and compare with Pollack–Vandehey’s arithmetic-function framework. Growth alone does not transfer the estimate to $\varphi(n)$.
 - **Deliverable:** `RQ-03-arithmetic-concatenation.md` with one validated special case or a precise obstacle. **Gate:** no transfer based solely on growth or irrationality. **Dependencies:** RQ-02.
+
+**29 November 2026.** RQ-03 complete at the calibrated-special-case gate. The note derives a fixed-base, fixed-word aggregate discrepancy $O_{b,k,w}(X)$ for internal occurrences in $n^2$ and $n^2+n$ from Nakai–Shiokawa’s Theorem on p. 272. It distinguishes this signed aggregate estimate from a bound on individually atypical terms, compares Davenport–Erdős and Pollack–Vandehey, and records why no corresponding quantitative estimate for $\varphi(n)$ follows from growth. No novelty claim is made.
 
 ## P1 — Series-based and analytic investigations
 
 ### RQ-04 — Under what conditions does an infinite arithmetic series generate a normal number?
-- [ ] Study Stoneham and Bailey–Crandall 2002 in full. Reconstruct at least the $\alpha_{2,3}$ case; show all relevant modular order and carry estimates.
-- [ ] Analyze the family $F=\sum_j u_j/(q_jb^{m_j})$. Separate tail bounds, local rational period distribution and intermediate-prefix control.
-- [ ] Propose a sufficient criterion using explicit arithmetic data (not the desired equidistribution itself); demonstrate applicability to a known normal family. Test q_j=1 and sparse/repetitive choices.
-- **Deliverable:** `RQ-04-series-criterion.md` with precise hypotheses, proof or counterexample. **Gate:** avoid circular assumptions, justify carries and arbitrary truncation endpoints. **Dependencies:** RQ-01.
+- [x] Read the local Stoneham (1973) and Bailey–Crandall (2002) sources. Audit the existing all-prefix Stoneham reconstruction and its fixed-frequency, modular-order and tail/carry steps; specialize it to $\alpha_{2,3}$.
+- [x] Analyze $F=\sum_j u_j/(q_jb^{m_j})$: distinguish tail/carry control from local rational-orbit discrepancy and arbitrary incomplete prefixes. Record the exact obstacle for unrestricted denominators and numerators.
+- [x] State and apply Bailey–Crandall’s explicit exponent-growth criterion for the restricted family $u_j=1$, $q_j=c^{n_j}$ with fixed $c$ coprime to $b$. Test repeated and sparse $q_j=1$ controls, which are nonnormal.
+- **Deliverable:** [RQ-04-series-criterion.md](notes/RQ-04-series-criterion.md) with precise hypotheses, source-based criterion, Stoneham specialization, controls and the remaining general-family gap. **Gate:** no circular equidistribution assumption; preserve carries and arbitrary truncation endpoints. **Dependencies:** RQ-01.
+
+**29 November 2026.** RQ-04 complete as a literature-calibrated result for a restricted series family. Bailey–Crandall’s Theorem 4.8 gives a sufficient condition in terms of exponent gaps, and Corollary 4.9(i) covers Stoneham numbers. The local RQ-01 derivation supplies the fixed-frequency arbitrary-prefix and tail audit for $\alpha_{2,3}$. The arbitrary $(u_j,q_j,m_j)$ family remains open; the note states the missing incomplete exponential-sum and carry bounds. No novelty claim is made.
 
 ### RQ-05 — How do denominator sequences affect digit distribution?
-- [ ] Characterize rational period words via $p b^j\bmod q$; prove the period-length formula and investigate modular subgroup discrepancy.
-- [ ] Study prime-power denominators, primitive-root cases and composite denominator obstructions. Quantify distribution over full periods and partial periods separately.
-- [ ] Compare b-normal Stoneham constants with their non-normality in base bc (start with α₂,₃ in base 6). Seek a transferable criterion, and check it against known series.
+- [x] Characterize rational period words via $p b^j\bmod q$ and prove the period-length formula; full-period counts reduce exactly to interval discrepancy of the multiplicative subgroup orbit.
+- [ ] Study prime-power denominators, primitive-root cases and composite denominator obstructions. Full-period cases and a long-period obstruction are recorded; a useful general incomplete-period estimate remains missing.
+- [x] Compare b-normal Stoneham constants with their non-normality in base bc (start with α₂,₃ in base 6); isolate a conditional transfer requirement and test it against the known series.
 - **Deliverable:** `RQ-05-denominators.md` with a table of residue estimates and counterexamples. **Gate:** long periods alone must not be treated as uniform distribution. **Dependencies:** RQ-04.
 
+**29 November 2026.** The [RQ-05 note](notes/RQ-05-denominators.md) proves the exact rational word/residue reduction, the multiplicative-order period formula, primitive-root and prime-power full-period counts, and the $q=b^m-1$ long-period counterexample. It contrasts the binary all-prefix proof and base-six forced-zero obstruction for $\alpha_{2,3}$. The general incomplete-orbit discrepancy bound is still missing, so RQ-05 remains open. No new literature theorem or novelty claim is asserted.
+
 ### RQ-06 — Which lacunary-sum conditions guarantee pointwise cancellation?
-- [ ] Reconstruct Weyl and the mean-square Borel proof, including interpolation. Map the scope of van der Corput, large-sieve, and lacunary estimates from primary literature.
-- [ ] For a fixed x, analyze correlations of $z_n=e(hb^nx)$; derive the shifted phases explicitly and determine which estimates remain equivalent to the original problem.
+- [x] Reconstruct Weyl and the mean-square Borel/DEL proofs, including interpolation; distinguish their almost-everywhere scope from pointwise Weyl sums.
+- [x] For fixed $x$, derive the shifted correlations of $z_n=e(hb^nx)$ and prove the finite-shift van der Corput reduction. The resulting correlation condition is equivalent in strength to Weyl cancellation unless independently estimated.
 - [ ] Seek one nontrivial, checkable sufficient condition for a structured class of x, validated against rational and Liouville controls; a metric-only theorem must be identified as such.
 - **Deliverable:** `RQ-06-lacunary.md` with theorem, explicit dependence of constants and pointwise vs metric distinction. **Gate:** any o(N) bound must be proved independently and apply to every fixed nonzero h. **Dependencies:** RQ-01; RQ-04 helpful.
 
+**29 November 2026.** The [RQ-06 note](notes/RQ-06-lacunary.md) reconstructs Weyl, the square-subsequence mean-square proof and interpolation, and Davenport–Erdős–LeVeque’s metric summability criterion. It derives the exact shifted phase $h(b^r-1)b^n x$ and proves the fixed-shift differencing implication. Rational and sparse Liouville controls fail pointwise cancellation; the Stoneham example satisfies the condition through the independently audited RQ-01 bound. A broader independently checkable pointwise class has not been found, so RQ-06 remains open at that subtask.
+
 ### RQ-07 — Which perturbations of multiplication maps generate equidistribution?
-- [ ] Derive the recurrence reduction for $y_n=\{by_{n-1}+r(n)\}$ and quantify the orbit error when r(n)→0.
-- [ ] Construct counterexamples to “decaying forcing implies equidistribution,” including $r(n)=b^{-n}$ (rational series). Study exact periodic, sparse and rational-function forcing families separately.
-- [ ] Identify known results and propose a small class with sufficient verifiable assumptions, not a universal claim.
+- [x] Derive the exact recurrence-to-series reduction for $y_n=\{by_{n-1}+r(n)\}$ and quantify the orbit error when $r(n)\to0$.
+- [x] Construct the rational counterexample $r(n)=b^{-n}$ and analyze eventual-zero periodic forcing, sparse Liouville forcing, and $r(n)=1/n$.
+- [x] State the exact normality-transfer lemma and check a structured forcing coding the established Stoneham constant; explicitly leave the rational-function example unresolved.
 - **Deliverable:** `RQ-07-perturbed-dynamics.md` containing the proof reduction, counterexamples, and a candidate lemma or precise obstacle. **Gate:** equidistribution cannot be assumed or derived only from expansion/chaos. **Dependencies:** RQ-04, RQ-06.
 
+**29 November 2026.** The [RQ-07 note](notes/RQ-07-perturbed-dynamics.md) proves $y_n=\{b^n x-\tau_n\}$ with $x=y_0+\sum_jr(j)b^{-j}$ and $|\tau_n|\le\sup_{j>n}|r(j)|/(b-1)\to0$. Thus the recurrence is equidistributed exactly when its encoded point is base-$b$ normal. Rational $r(n)=b^{-n}$ and sparse Liouville forcing refute a decay-only claim; periodic and $1/n$ forcing are separately scoped; Stoneham provides a checked positive example. This is an exact reduction, not a new normality criterion.
+
 ### RQ-08 — What is the weakest usable arithmetic condition for simple normality?
-- [ ] Survey digit-frequency bounds for algebraic and transcendental numbers, including known irrationality/complexity results. Distinguish infinitude, positive lower density, convergence and uniformity.
-- [ ] Investigate one sufficient condition involving arithmetic approximants or residue bounds; test against rational, sparse and simply-normal periodic examples.
-- [ ] Quantify whether a bound applies to each digit and every prefix, and whether it extends to length-k words.
+- [x] Survey the checked algebraic complexity result and normal/nonnormal transcendental examples; separate occurrence, lower density, convergence, subsequences, and full block frequencies.
+- [x] Test irrationality exponent, radix-aligned approximation, and residue-count ideas against rational, sparse, and simply-normal periodic controls; identify the exact limitation.
+- [x] State the all-prefix, per-digit bound sufficient for simple normality and explain why it does not extend to length-$k$ words without additional estimates.
 - **Deliverable:** `RQ-08-simple-normality.md`. **Gate:** prove a new-to-project implication or identify a rigorous limitation; no claim that irrationality exponent alone suffices. **Dependencies:** RQ-01, RQ-05.
+
+**29 November 2026.** The [RQ-08 note](notes/RQ-08-simple-normality.md) records the algebraic factor-complexity bound $p_x(k)/k\to\infty$ (Adamczewski–Bugeaud, Theorem 1), which supplies no digit-frequency estimate, and contrasts sparse nonnormal Liouville numbers with absolutely normal Liouville numbers. It proves that $\mu(x)=\infty$ alone does not decide normality, derives the limited zero-run information from radix-aligned approximation, and distinguishes digit frequency from block normality using $1/3$ in base 2. An all-prefix residue-count bound is stated as a sufficient certificate, but no independent arithmetic proof of it for a new constant was found. This meets the task's limitation gate; no novelty claim is made.
 
 ## P2 — Independent mathematical perspectives and synthesis
 

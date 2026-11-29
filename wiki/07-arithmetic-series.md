@@ -8,11 +8,13 @@ For coprime integers b,c>1, define the Stoneham number
 
 $$\alpha_{b,c}=\sum_{j\ge1}\frac{1}{c^j b^{c^j}}.$$
 
-Stoneham (1973) proved normality for particular parameter families; Bailey–Crandall (2002) proved b-normality for all coprime b,c>1. The special case $\alpha_{2,3}$ is binary normal but not base-6 normal. See R11–R12. This gives a concrete series whose digits are not specified by a direct concatenation rule.
+Stoneham (1973) proved normality for particular parameter families; Bailey–Crandall (2002) proved b-normality for all coprime b,c>1. The special case $\alpha_{2,3}$ is binary normal but not base-6 normal. See R11–R12 and the [RQ-01 reconstruction](../research/notes/RQ-01-Stoneham.md) for the incomplete modular sums, tail comparison and base-six zero run. This gives a concrete series whose digits are not specified by a direct concatenation rule.
 
 ## Modular arithmetic prerequisite
 
-If gcd(b,q)=1, long division of p/q cycles through remainders $p b^j\bmod q$. When gcd(p,q)=1 the period is the multiplicative order $\operatorname{ord}_q(b)$, the least positive t with $b^t\equiv1\pmod q$. For q=3^j and b=2, this order is $2\cdot3^{j-1}$; prove it using lifting of exponents or induction. A long period by itself does not guarantee uniform word frequencies.
+For reduced $p/q$ with $\gcd(b,q)=1$, long division visits the residues $p b^j\bmod q$ and has exact period $\operatorname{ord}_q(b)$. A fixed length-$k$ word, represented by $a\in[0,b^k)$, occurs at remainder $r$ exactly when $aq/b^k\le r<(a+1)q/b^k$. Thus a full-period digit count is an interval count on the coset $p\langle b\rangle$; a partial-period count requires a separate incomplete-orbit estimate.
+
+If $q$ is prime and $b$ is a primitive root, the period visits every nonzero residue and each fixed word occurs $q/b^k+O(1)$ times in a complete cycle. More generally, when $b$ generates all units modulo a fixed-prime power $q=\ell^u$, interval counts of units give the same limiting complete-period frequency. These conclusions do not control arbitrary initial segments of the orbit. Nor does order growth alone imply balance: for $q=b^m-1$, $1/q=0.00\ldots01$ with period $m$ and only one digit $1$ per period. The exact formulas, hypotheses, partial-period gap, and Stoneham comparison are recorded in [RQ-05](../research/notes/RQ-05-denominators.md).
 
 ## Series mechanism
 
@@ -28,6 +30,16 @@ $$F=\sum_{j\ge1}\frac{u_j}{q_j b^{m_j}}.$$
 
 Seek explicit conditions on denominator orders, residue distribution, growth of $m_j$, and tail/carry interactions sufficient for b-normality. Test conditions against degenerate families with small q or excessively sparse digit activity. Do not assert that q_j coprime to b alone suffices.
 
+## Established restricted criterion
+
+Bailey–Crandall (2002), Theorem 4.8 and Corollary 4.9(i), provide an explicit criterion for
+
+$$\alpha_{b,c,m,n}=\sum_{k\ge1}\frac{1}{c^{n_k}b^{m_k}},$$
+
+where $b,c>1$ are fixed and coprime, and $m_0=n_0=0$ with $m_k,n_k$ strictly increasing. Write $\mu_k=m_k-m_{k-1}$ and $\nu_k=n_k-n_{k-1}$. If $\nu_k$ is nondecreasing and, for some fixed $\gamma>1/2$, $\mu_k/c^{\gamma n_k}$ is nondecreasing for all sufficiently large $k$, then the series is normal in base $b$. The proof uses multiplicative orders modulo $c^{n_k}$, incomplete exponential-sum estimates, Erdős–Turan discrepancy, and a decomposition that retains the actual incomplete final orbit. The Stoneham choice $n_k=k$, $m_k=c^k$ satisfies these conditions for any $1/2<\gamma<1$.
+
+This is a criterion for a restricted subfamily of $F$, not for arbitrary $u_j,q_j,m_j$. The [RQ-04 note](../research/notes/RQ-04-series-criterion.md) records its scope, the $\alpha_{2,3}$ specialization, and counterexamples with $q_j=1$: a repeated geometric series and a sparse power series are both nonnormal. The general family remains open because order growth alone does not control incomplete-orbit cancellation or carries.
+
 Korobov-type constants and broader rational-series constructions are further literature targets; exact theorem statements have not yet been reconstructed in this wiki.
 
-Sources: [R02, R11, R12](../library/REFERENCES.md). Agent tasks RQ-04 and RQ-05.
+Sources: [R02, R11, R12, R53](../library/REFERENCES.md). See [RQ-04](../research/notes/RQ-04-series-criterion.md). The next related task is RQ-05.

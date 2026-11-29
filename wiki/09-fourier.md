@@ -30,6 +30,6 @@ with an absolute C and any positive integer H. First take N→∞ for fixed H; t
 
 ## Other useful tools
 
-Van der Corput inequality reduces bounds to shifted correlations; for the exponential sequence, lag r gives phases $h(b^r-1)b^nx$. This is still a lacunary problem, not automatic cancellation. Fourier decay of a probability measure can produce metric results over the measure, but cannot be assumed for an atom at the desired x. For π, pointwise control rather than integral control is the central obstacle.
+Van der Corput inequality reduces bounds to shifted correlations; for the exponential sequence, lag r gives phases $h(b^r-1)b^nx$. This is still a lacunary problem, not automatic cancellation. Fourier decay of a probability measure can produce metric results over the measure, but cannot be assumed for an atom at the desired x. For π, pointwise control rather than integral control is the central obstacle. The exact fixed-frequency correlation identity, finite-shift inequality, pointwise/metric distinction, and Davenport–Erdős–LeVeque summability condition are reconstructed in [RQ-06](../research/notes/RQ-06-lacunary.md). The correlation condition alone is equivalent in strength to Weyl cancellation; it helps only when its shifted sums have an independent estimate.
 
 Sources: [R02, R05, R16, R19](../library/REFERENCES.md).

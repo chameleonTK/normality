@@ -14,6 +14,8 @@ for irrational x. Setting q=b^n connects long zero runs to unusually accurate ra
 
 Roth's theorem, Ridout's p-adic extension, and Schmidt's subspace theorem constrain rational approximation and certain repetitive digit structures. They do not by themselves establish normality for algebraic irrationals.
 
+The quantitative scope matters: a radix-aligned approximation $p/b^N$ can force a specific zero run, but this is not a bound on all digit frequencies. The irrationality exponent alone does not classify normality: sparse nonnormal Liouville numbers and absolutely normal Liouville numbers both have exponent infinity. The checked algebraic complexity theorem gives $p_x(k)/k\to\infty$ for each irrational algebraic $x$, not frequencies for any particular digit or word. See [RQ-08](../research/notes/RQ-08-simple-normality.md) for the all-prefix distinctions and controls.
+
 ## Factor complexity
 
 Let p_x(k) be the number of different length-k words appearing in a digit expansion. Normality implies $p_x(k)=b^k$. Morse–Hedlund: a non-eventually-periodic one-sided infinite word has $p_x(k)\ge k+1$. Adamczewski–Bugeaud (2007) showed for irrational algebraic x that $p_x(k)/k\to\infty$ in integer bases. This excludes very low complexity but falls far short of maximal complexity; even maximal complexity gives only disjunctivity.

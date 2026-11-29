@@ -22,4 +22,6 @@ The maps T_2 and T_3 commute. Furstenberg's ×2,×3 measure conjecture predicts 
 
 The middle-third Cantor measure is supported on numbers admitting ternary expansions with only digits 0 and 2. These points cannot be ternary normal. Classical Cassels–Schmidt results show that Cantor-measure-almost every point is normal in bases multiplicatively independent of 3. Hochman–Shmerkin provide broader fractal-measure equidistribution results (R19). These are measure-specific almost-everywhere statements, not statements about every point of the fractal.
 
+For the perturbed recurrence $y_n=\{by_{n-1}+r(n)\}$ with $r(n)\to0$, the encoded point $x=y_0+\sum_{j\ge1}r(j)b^{-j}$ satisfies $d(y_n,\{b^nx\})\to0$. Thus equidistribution transfers exactly from the encoded multiplication orbit; the small forcing does not itself imply normality. See the proof and controls in [RQ-07](../research/notes/RQ-07-perturbed-dynamics.md).
+
 Sources: [R02, R19, R23](../library/REFERENCES.md).

@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Basic symbolic definitions for normality
@@ -6,8 +10,7 @@ import Mathlib
 This is a formalization scaffold for RQ-01. It encodes block occurrences and
 the fixed-base/fixed-word limiting-frequency definition on an arbitrary
 finite-alphabet stream. It does not yet formalize real-number radix digits or
-prove any of the six theorems. This file has not been compiled: Lean/Lake and
-an existing Mathlib project are not installed in the current environment.
+prove any of the six target theorems.
 -/
 
 namespace Normality
@@ -34,6 +37,37 @@ theorem occurrenceCount_le_starts {b k : ℕ} (x : ℕ → Fin b)
   classical
   unfold occurrenceCount
   exact ((Finset.range N).card_filter_le _).trans_eq (Finset.card_range N)
+
+/-- Increasing the prefix cannot remove an occurrence whose start was
+already counted. -/
+theorem occurrenceCount_mono {b k : ℕ} (x : ℕ → Fin b)
+    (w : Fin k → Fin b) {N M : ℕ} (hNM : N ≤ M) :
+    occurrenceCount x w N ≤ occurrenceCount x w M := by
+  classical
+  unfold occurrenceCount
+  apply Finset.card_mono
+  intro n hn
+  simp only [Finset.mem_filter, Finset.mem_range] at hn ⊢
+  exact ⟨lt_of_lt_of_le hn.1 hNM, hn.2⟩
+
+/-- The number of occurrences whose starting positions belong to a finite set. -/
+noncomputable def occurrenceCountOn {b k : ℕ} (x : ℕ → Fin b)
+    (w : Fin k → Fin b) (s : Finset ℕ) : ℕ := by
+  classical
+  exact (s.filter fun n => occursAt x w n).card
+
+/-- Among `d` consecutive possible starting positions, a fixed word can occur
+at most `d` times. This bounds the contribution of a newly appended finite
+tail without imposing any digit assumptions. -/
+theorem occurrenceCount_interval_le {b k : ℕ} (x : ℕ → Fin b)
+    (w : Fin k → Fin b) (N d : ℕ) :
+    occurrenceCountOn x w (Finset.Ico N (N + d)) ≤ d := by
+  classical
+  unfold occurrenceCountOn
+  calc
+    ((Finset.Ico N (N + d)).filter fun n => occursAt x w n).card
+        ≤ (Finset.Ico N (N + d)).card := Finset.card_filter_le _ _
+    _ = d := by simp
 
 /-- Normality of a symbolic stream over `Fin b`, using the all-starts count.
 

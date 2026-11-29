@@ -4,12 +4,13 @@ This directory starts a future Lean formalization of RQ-01. The first file defin
 
 ## Current state
 
-- `Normality/Definitions.lean` contains foundational definitions and one elementary verified lemma, not a completed proof of a target normality theorem.
+- `Normality/Definitions.lean` contains foundational definitions and three elementary verified lemmas, not a completed proof of a target normality theorem.
 - `lean-toolchain` pins Lean 4.35.0; `lakefile.toml` pins Mathlib v4.35.0.
 - `bootstrap-macos.sh` is a project-local bootstrap for Apple Silicon macOS. It downloads the official elan v4.4.0 release, checks its published SHA-256 digest, installs elan under `lean/.elan-home`, resolves Mathlib, fetches Mathlib's cache, and runs `lake build`. It does not edit shell startup files or use Homebrew.
 - The bootstrap completed in the user's network-enabled environment. Lean 4.35.0 and Mathlib v4.35.0 are installed locally; the root library and definitions compiled successfully with `lake build` (9,049 jobs).
-- The successful build emitted one non-fatal warning that `Normality/Definitions.lean` imports Mathlib without the newer `module` command. This does not prevent compilation; it is recorded for later cleanup.
-- Added `occurrenceCount_le_starts`, proving that a word's occurrence count among the first `N` starts is at most `N`. This declaration has compiled successfully; it is a foundational counting lemma, not one of the six target theorems.
+- The definitions module now uses Mathlib's `module` syntax; the former non-fatal warning is cleared.
+- Three elementary results have compiled: `occurrenceCount_le_starts`, `occurrenceCount_mono`, and `occurrenceCount_interval_le`. These prove a count bound, prefix monotonicity, and an interval boundary bound, respectively; they are foundational local lemmas, not any of the six target theorems.
+- Tool inspection found Lean 4.35.0, Lake 5.0.0-src, and Mathlib v4.35.0 locally. A name scan found general topological entropy and conditional-probability modules but no direct Weyl-criterion or strong-law module matching these target formulations; no theorem formalization was started from a library theorem.
 - No theorem among Borel, Wall, Weyl, Piatetski–Shapiro, Champernowne, or Copeland–Erdős is claimed formalized.
 
 ### Run the local setup

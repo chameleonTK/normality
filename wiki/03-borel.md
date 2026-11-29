@@ -10,7 +10,7 @@ Choose X uniformly on [0,1). Prescribing the first m digits identifies a half-op
 
 The strong law gives the limiting mean $b^{-k}$ almost surely in each of the k classes. Combining the classes establishes $C_w(N)/N\to b^{-k}$ almost surely. There are countably many words and integer bases, so the intersection of all these probability-one events still has probability one. This is a modern proof, not a transcription of Borel's original argument.
 
-The full reconstructed proof, including the residue-class indicators, countable intersection, assumptions, and proof audit, is in [RQ-01 proof records](../research/notes/RQ-01-proof-reconstructions.md#1-borels-normal-number-theorem). The original 1909 article is confirmed bibliographically, but its complete proof was not inspected in the current source audit.
+The full reconstructed proof, including the residue-class indicators, countable intersection, assumptions, and proof audit, is in [RQ-01 proof records](../research/notes/RQ-01-proof-reconstructions.md#1-borels-normal-number-theorem). The supplied complete 1909 scan was checked at printed pp. 260–262: it states simple, full, and absolute normality and the corresponding measure-one conclusions, and then gives an explicit normal-number construction. The proof above remains a modern strong-law argument, not a transcription of Borel's historical proof.
 
 ## An elementary alternative to reconstruct
 
