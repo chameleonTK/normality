@@ -1,0 +1,56 @@
+name: Publish Normality Notes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: learning-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          bundler-cache: true
+          working-directory: learning
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: Build the bilingual Jekyll site
+        env:
+          BUNDLE_GEMFILE: learning/Gemfile
+          JEKYLL_BASEURL: ${{ steps.pages.outputs.base_path }}
+        run: bundle exec jekyll build --source learning --destination learning/_site --baseurl "$JEKYLL_BASEURL"
+      - name: Verify generated pages and topic plan
+        env:
+          JEKYLL_BASEURL: ${{ steps.pages.outputs.base_path }}
+        run: python3 learning/check_jekyll.py --baseurl "$JEKYLL_BASEURL"
+      - name: Check block counting
+        run: node --test learning/tests/lab.test.mjs
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: learning/_site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - name: Deploy the learning site
+        id: deployment
+        uses: actions/deploy-pages@v4
