@@ -1,0 +1,10 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='natural-density' %}</g>
+<path d="M242 140h344 M242 194h344" opacity=".4"/>
+<g fill="#fff"><circle cx="264" cy="140" r="3"/><circle cx="286" cy="140" r="3"/><circle cx="330" cy="140" r="3"/><circle cx="352" cy="140" r="3"/><circle cx="374" cy="140" r="3"/><circle cx="396" cy="140" r="3"/><circle cx="440" cy="140" r="3"/><circle cx="462" cy="140" r="3"/><circle cx="484" cy="140" r="3"/><circle cx="506" cy="140" r="3"/><circle cx="528" cy="140" r="3"/><circle cx="550" cy="140" r="3"/></g>
+<g fill="#171717"><circle cx="242" cy="140" r="6"/><circle cx="308" cy="140" r="6"/><circle cx="418" cy="140" r="6"/><circle cx="572" cy="140" r="6"/></g>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif">
+<text x="242" y="178" font-size="20">1</text><text x="308" y="178" font-size="20">4</text><text x="418" y="178" font-size="20">9</text><text x="572" y="178" font-size="20">16</text>
+<text x="416" y="78" font-size="26">N = 16</text><text x="416" y="270" font-size="36">4/16</text>
+</g>
+</svg>

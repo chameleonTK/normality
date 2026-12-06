@@ -1,0 +1,30 @@
+---
+layout: default
+---
+{% assign t = site.data.ui[page.lang] %}
+{% assign posts = site.posts | where: 'lang', page.lang | sort: 'order' %}
+{% assign rewritten = posts | where: 'edition', 'rewritten' %}
+{% assign legacy = posts | where: 'edition', 'legacy' %}
+{% assign first_post = rewritten | first %}{% unless first_post %}{% assign first_post = legacy | first %}{% endunless %}
+<main id="main">
+<section class="hero"><div class="wrap">
+<div class="hero-art" role="img" aria-label="{{ t.hero_art }}">{% include illustrations/mascot-head.svg %}</div>
+<p class="category">{{ t.curiosity }}</p>
+<h1>{{ t.hero }}</h1><p>{{ t.intro }}</p>
+</div></section>
+{% if first_post %}<section class="wrap stage" id="start">
+<a class="card" href="{{ first_post.url | relative_url }}">
+<div class="art">{% include illustrations/hero.svg pose=first_post.illustration %}</div>
+<div class="card-copy"><span class="category">{{ t.start_here }}</span>
+<h2>{{ first_post.title | escape }}</h2><p>{{ first_post.description | escape }}</p>
+{% include published-date.html date=first_post.date %}
+<span class="cta">{{ t.start }}</span></div></a></section>{% endif %}
+<section class="wrap catalog" id="reading"><div class="catalog-head"><h2>{{ t.reading }}</h2>
+<nav class="stage-nav" aria-label="{{ t.reading }}">{% for stage in site.data.stages %}{% assign stage_posts = posts | where: 'stage', stage %}{% if stage_posts.size > 0 %}<a href="#{{ stage }}">{{ t[stage] }}</a>{% endif %}{% endfor %}</nav></div>
+{% if rewritten.size > 0 %}<section class="stage"><div class="stage-title"><span aria-hidden="true"></span><h3>{{ t.new_posts }}</h3></div><div class="cards">{% assign anchored_stages = '' %}{% for post in rewritten %}{% assign stage_anchor = '' %}{% unless anchored_stages contains post.stage %}{% assign stage_anchor = post.stage %}{% assign anchored_stages = anchored_stages | append: post.stage | append: ',' %}{% endunless %}{% include card.html post=post anchor=stage_anchor %}{% endfor %}</div></section>{% endif %}
+{% if legacy.size > 0 %}<p>{{ t.legacy_notice }}</p>{% endif %}
+{% if legacy.size > 0 %}<section class="stage" aria-label="{{ t.legacy }}"><div class="cards">
+{% assign previous_stage = '' %}{% for post in legacy %}
+{% assign stage_anchor = '' %}{% if post.stage != previous_stage %}{% assign stage_anchor = post.stage %}{% endif %}
+{% include card.html post=post anchor=stage_anchor %}{% assign previous_stage = post.stage %}
+{% endfor %}</div></section>{% endif %}</section></main>

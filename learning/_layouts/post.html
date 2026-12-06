@@ -1,0 +1,21 @@
+---
+layout: default
+---
+{% assign t = site.data.ui[page.lang] %}
+{% assign home = '/' %}{% if page.lang == 'th' %}{% assign home = '/th/' %}{% endif %}
+{% assign peers = site.posts | where: 'lang', page.lang | where: 'edition', page.edition | sort: 'order' %}
+{% assign stage_title = t[page.stage] | default: page.stage %}
+<main id="main" class="wrap article-layout">
+<article class="article"><a class="breadcrumb" href="{{ home | relative_url }}#reading">{{ t.reading }} / {{ stage_title }}</a>
+<h1>{{ page.title | escape }}</h1>{% include published-date.html date=page.date %}<p class="lede">{{ page.description | escape }}</p>
+{% if page.edition == 'legacy' %}<p>{{ t.legacy_notice }}</p>{% endif %}
+{% if page.knowledge_status %}<p><strong>{{ t.status }}:</strong> {{ page.knowledge_status | escape }}</p>{% endif %}
+{% if page.prerequisites.size > 0 %}<p class="category">{{ t.prerequisites }}</p><ul>{% for id in page.prerequisites %}{% assign prerequisite = site.posts | where: 'lang', page.lang | where: 'topic_id', id | first %}{% if prerequisite %}<li><a href="{{ prerequisite.url | relative_url }}">{{ prerequisite.title | escape }}</a></li>{% endif %}{% endfor %}</ul>{% endif %}
+<details class="toc-mobile"><summary>{{ t.toc }}</summary>{% include outline.html %}</details>
+{% if page.illustration %}{% assign illustration = 'illustrations/' | append: page.illustration | append: '.svg' %}<figure><div class="art {{ page.theme | default: 'mint' }}">{% include {{ illustration }} %}</div><figcaption>{{ page.caption | escape }}</figcaption></figure>{% endif %}
+{{ content }}
+{% if page.question %}<section class="checkpoint" id="checkpoint"><h2>{{ t.try }}</h2><p>{{ page.question | escape }}</p>
+<details class="solution"><summary>{{ t.answer }}</summary><p>{{ page.answer | escape }}</p></details></section>{% endif %}
+{% if page.sources.size > 0 %}<section class="refs" id="sources"><h2>{{ t.sources }}</h2><ul>{% for source in page.sources %}<li><a href="{{ source.url | escape }}">{{ source.title | escape }}</a></li>{% endfor %}</ul></section>{% endif %}
+<nav class="post-nav" aria-label="{{ t.reading }}">{% for peer in peers %}{% if peer.url == page.url %}{% unless forloop.first %}{% assign previous_index = forloop.index0 | minus: 1 %}{% assign previous = peers[previous_index] %}<a rel="prev" href="{{ previous.url | relative_url }}">{{ t.prev }} · {{ previous.title | escape }}</a>{% endunless %}{% unless forloop.last %}{% assign next_index = forloop.index0 | plus: 1 %}{% assign next = peers[next_index] %}<a rel="next" href="{{ next.url | relative_url }}">{{ t.next }} · {{ next.title | escape }}</a>{% endunless %}{% endif %}{% endfor %}</nav></article>
+<nav class="toc" aria-label="{{ t.toc }}"><div class="category">{{ t.toc }}</div>{% include outline.html %}</nav></main>

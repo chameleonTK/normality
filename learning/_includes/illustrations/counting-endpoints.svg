@@ -1,0 +1,10 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='counting-endpoints' %}</g>
+<path d="M478 104h104v60H478z M242 185v10h276v-10"/>
+<path d="M530 86v148" stroke-dasharray="6 6" opacity=".6"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif">
+<text x="420" y="58" font-size="24">w = 11, N = 5</text>
+<text x="260" y="148" font-size="36">1</text><text x="320" y="148" font-size="36">1</text><text x="380" y="148" font-size="36">1</text><text x="440" y="148" font-size="36">0</text><text x="500" y="148" font-size="36">1</text><text x="560" y="148" font-size="36">1</text>
+<text x="420" y="283" font-size="30">A = 3, B = 2</text>
+</g>
+</svg>

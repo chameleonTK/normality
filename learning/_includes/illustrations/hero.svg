@@ -1,0 +1,6 @@
+<svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(145 -99) scale(.56)">{% include illustrations/mascot-paths.svg pose=include.pose %}</g>
+  <path stroke-width="3" d="M73 104 Q97 92 127 99 M85 100 Q89 124 76 145 M113 98 L108 131 Q107 146 120 140"/>
+  <path stroke-width="3" d="M481 156 C482 128 529 123 535 149 C541 170 509 172 509 191 M509 207 L509 209"/>
+<path d="M455 111 l5 -12 M466 119 l14 -4 M443 106 l-3 -12 M133 285 l4 -13 M145 295 l12 -5" opacity=".4"/>
+</svg>

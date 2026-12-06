@@ -1,0 +1,10 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='counting-errors' %}</g>
+<path d="M238 125h370 M238 195h370 M238 260h370 M332 90v170 M427 90v170 M517 90v170 M608 90v170"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif">
+<text x="420" y="58" font-size="24">|E(N)| / N</text>
+<text x="380" y="112" font-size="20">N=4</text><text x="472" y="112" font-size="20">N=16</text><text x="562" y="112" font-size="20">N=64</text>
+<text x="283" y="169" font-size="23">1/√N</text><text x="380" y="169" font-size="25">1/2</text><text x="472" y="169" font-size="25">1/4</text><text x="562" y="169" font-size="25">1/8</text>
+<text x="283" y="238" font-size="23">1/4</text><text x="380" y="238" font-size="25">1/4</text><text x="472" y="238" font-size="25">1/4</text><text x="562" y="238" font-size="25">1/4</text>
+</g>
+</svg>

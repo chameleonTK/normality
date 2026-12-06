@@ -1,0 +1,27 @@
+{% assign t = site.data.ui[page.lang] %}
+{% assign home = '/' %}{% if page.lang == 'th' %}{% assign home = '/th/' %}{% endif %}
+{% assign lab_url = home | append: 'lab/' %}
+{% assign translations = site.posts | concat: site.pages | where: 'translation_key', page.translation_key | sort: 'lang' %}
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{ page.description | escape }}">
+<title>{{ page.title | escape }}{% if page.layout == 'post' %} | {{ t.brand | escape }}{% endif %}</title>
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+{% for translation in translations %}<link rel="alternate" hreflang="{{ translation.lang }}" href="{{ translation.url | relative_url }}">{% endfor %}
+{% if page.math %}{% include math.html %}{% endif %}
+</head>
+<body>
+<a class="skip" href="#main">{{ t.skip }}</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="{{ home | relative_url }}"><span aria-hidden="true">{% include illustrations/mascot-head.svg %}</span>{{ t.brand }}</a>
+<nav aria-label="{{ t.nav }}"><a href="{{ home | relative_url }}#reading">{{ t.reading }}</a><a class="cta" href="{{ lab_url | relative_url }}">{{ t.lab }}</a>
+<div class="languages" role="group" aria-label="{{ t.languages }}">{% for translation in translations %}<a href="{{ translation.url | relative_url }}" lang="{{ translation.lang }}" hreflang="{{ translation.lang }}"{% if translation.lang == page.lang %} aria-current="page"{% endif %}>{% if translation.lang == 'th' %}ไทย{% else %}EN{% endif %}</a>{% endfor %}</div></nav>
+</div></header>
+{{ content }}
+<footer><div class="wrap"><span>{{ t.brand }}</span><a href="{{ home | relative_url }}#reading">{{ t.reading }}</a></div></footer>
+{% if page.lab %}<script type="module" src="{{ '/assets/lab.mjs' | relative_url }}"></script>{% endif %}
+</body>
+</html>

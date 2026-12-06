@@ -1,0 +1,10 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='limiting-frequency' %}</g>
+<path d="M270 75v150h322 M350 150l50-25 50 25 50-15 50 15"/>
+<path d="M270 150h322" stroke-dasharray="6 6" opacity=".5"/>
+<g fill="#171717" stroke="none"><circle cx="350" cy="150" r="5"/><circle cx="400" cy="125" r="5"/><circle cx="450" cy="150" r="5"/><circle cx="500" cy="135" r="5"/><circle cx="550" cy="150" r="5"/></g>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif">
+<text x="350" y="254" font-size="22">2</text><text x="400" y="254" font-size="22">3</text><text x="450" y="254" font-size="22">4</text><text x="500" y="254" font-size="22">5</text><text x="550" y="254" font-size="22">6</text>
+<text x="420" y="58" font-size="24">f₀(N)</text><text x="610" y="158" font-size="20">1/2</text><text x="605" y="254" font-size="22">N</text>
+</g>
+</svg>

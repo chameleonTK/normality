@@ -1,0 +1,7 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='quantifier-order' %}</g>
+<path d="M250 90h120v55H250z M440 90h120v55H440z M370 118h70 M430 112l10 6-10 6 M500 145v45H310v35 M304 215l6 10 6-10 M250 225h120v55H250z M440 225h145v55H440z M370 252h70 M430 246l10 6-10 6"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif">
+<text x="310" y="125" font-size="25">k, w</text><text x="500" y="125" font-size="25">ε &gt; 0</text><text x="310" y="261" font-size="25">N₀</text><text x="512" y="261" font-size="23">N ≥ N₀</text>
+</g>
+</svg>

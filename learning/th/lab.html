@@ -1,0 +1,23 @@
+---
+layout: "default"
+lang: "th"
+translation_key: "lab"
+permalink: "/th/lab/"
+title: "ลองนับหลัก"
+description: "พิมพ์เลขหลังจุดหรือเลือกตัวอย่าง แล้วลองเลื่อนกรอบนับทีละหลัก เช่น ใน 000 เราเห็นคู่ 00 สองครั้ง ถ้าเลือกฐาน b และกลุ่มยาว k หลัก ตารางจะเทียบสัดส่วนที่นับได้กับ b⁻ᵏ"
+lab: true
+---
+<main id="main" class="wrap trail"><a class="breadcrumb" href="{{ '/th/' | relative_url }}#reading">สารบัญ</a>
+<h1>ลองนับหลัก</h1><p class="lede">พิมพ์เลขหลังจุดหรือเลือกตัวอย่าง แล้วลองเลื่อนกรอบนับทีละหลัก เช่น ใน 000 เราเห็นคู่ 00 สองครั้ง ถ้าเลือกฐาน b และกลุ่มยาว k หลัก ตารางจะเทียบสัดส่วนที่นับได้กับ b⁻ᵏ</p><noscript><p>เปิด JavaScript เพื่อใช้เครื่องมือนับกลุ่มเลข</p></noscript>
+<form id="lab-form" class="lab-form" hidden>
+<label><span>ตัวอย่าง</span><select id="preset"><option value="alternating">เลข 0 กับ 1 สลับกัน</option><option value="champernowne">ต่อเลข 1, 2, 3, … แบบแชมเพอร์นาวน์</option><option value="sample_pi">ทศนิยม 50 หลักแรกของ π</option><option value="custom">ป้อนเลขเอง</option></select></label>
+<label><span>ฐาน</span><select id="base"><option>2</option><option>10</option><option>16</option></select></label>
+<label><span>จำนวนหลักต่อกลุ่ม</span><select id="length"><option>1</option><option selected>2</option><option>3</option></select></label>
+<label class="wide"><span>เลขหลังจุด</span><small id="hint">ใช้เลข 0–9 และใช้ A–F ได้ในฐานสิบหก เว้นวรรคได้</small>
+<textarea id="digits" aria-describedby="hint" maxlength="12000" spellcheck="false" autocapitalize="off"></textarea></label>
+<button class="wide" type="submit">นับกลุ่มเลข</button></form>
+<p id="notice" role="status" aria-live="polite" aria-atomic="true"></p>
+<table id="counts" hidden><caption>นับกลุ่มเลข</caption>
+<thead><tr><th scope="col">กลุ่มเลข</th><th scope="col">จำนวนครั้ง</th>
+<th scope="col">สัดส่วนที่พบ</th><th scope="col">ค่าเป้าหมาย</th></tr></thead><tbody></tbody></table>
+<p>ตารางนี้บอกว่าเกิดอะไรขึ้นในตัวอย่างที่ป้อน ส่วนความปกติถามว่าสัดส่วนของแต่ละกลุ่มลู่ไปที่เท่าไรเมื่อเพิ่มหลักไปเรื่อย ๆ</p><a href="{{ '/th/' | relative_url }}#reading">อ่านบทความต่อ</a></main>

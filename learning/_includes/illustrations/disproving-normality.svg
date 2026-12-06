@@ -1,0 +1,8 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='disproving-normality' %}</g>
+<path d="M250 190h345 M585 184l10 6-10 6 M320 125v92" stroke-dasharray="5 5"/>
+<g fill="#171717" stroke="none"><circle cx="370" cy="190" r="6"/><circle cx="455" cy="190" r="6"/><circle cx="550" cy="190" r="6"/></g>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif">
+<text x="424" y="76" font-size="27">w, ε &gt; 0</text><text x="320" y="246" font-size="24">M</text><text x="370" y="150" font-size="23">N₁</text><text x="455" y="150" font-size="23">N₂</text><text x="550" y="150" font-size="23">N₃</text><text x="424" y="293" font-size="21">e_w(Nⱼ) ≥ ε</text>
+</g>
+</svg>

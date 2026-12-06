@@ -1,0 +1,10 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='digit-shift' %}</g>
+<path d="M247 93h351 M247 236h351 M420 169v25 M415 187l5 7 5-7"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif">
+<text x="420" y="69" font-size="38">0.625</text>
+<text x="420" y="141" font-size="27">10 × 0.625</text>
+<text x="420" y="223" font-size="34">6 + 0.25</text>
+<text x="420" y="290" font-size="38">0.25</text>
+</g>
+</svg>

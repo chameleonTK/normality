@@ -1,0 +1,9 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='absolute-normality' %}</g>
+<path d="M249 95h350 M249 156h350 M249 217h350"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif">
+<text x="424" y="62" font-size="30">x</text><text x="306" y="132" font-size="24">b = 2</text><text x="494" y="132" font-size="24">1/2ᵏ</text>
+<text x="306" y="193" font-size="24">b = 3</text><text x="494" y="193" font-size="24">1/3ᵏ</text>
+<text x="424" y="262" font-size="32">⋮</text>
+</g>
+</svg>

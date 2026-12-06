@@ -1,0 +1,373 @@
+@digits
+What happens after the decimal point?
+Long division is a small machine. Its remainders explain terminating expansions, repeating tails, and the digit shift that drives the rest of this series.
+## Place value is a choice
+In decimal, 5/8 is 0.625. In binary, it is 0.101₂. The two strings represent the same point on the number line because 6/10 + 2/100 + 5/1000 and 1/2 + 0/4 + 1/8 have the same value. In an integer base b ≥ 2 the available digits are 0 through b−1, and position j after the point contributes its digit times b⁻ʲ. For a real number x, we work with its fractional part {x} = x−⌊x⌋. The integer part plays no role in this series.
+
+Write d₁, d₂, … for the fractional digits and x₀ = {x}. The greedy rule is d₁ = ⌊bx₀⌋ and x₁ = {bx₀}. Iterating gives x₀ = d₁/b + ⋯ + dₘ/bᵐ + xₘ/bᵐ, where 0 ≤ xₘ < 1. Its final term tends to zero. The rule also fixes the representation at ambiguous points: 0.25000… is used in place of 0.24999…, which has the same value by the geometric series formula.
+## Long division remembers just one remainder
+Start the decimal expansion of 1/7 with remainder 1. Multiplication by 10 gives 10 = 7·1+3, so the first digit is 1 and the new remainder is 3. The next step is 30 = 7·4+2. Continuing gives
+= 1 → 3 → 2 → 6 → 4 → 5 → 1  (remainders)
+  1    4    2    8    5    7       (digits).
+
+For division by q in base b, write br = qd+r′ with 0 ≤ r′ < q. The remainder determines both the digit and the next remainder. A repeated remainder therefore repeats the entire future. There are only q remainders available, including zero. A zero remainder produces zeros forever. For example, 1/6 combines a nonrepeating initial digit with a repeating tail: 0.1666….
+## A repeating tail is also enough for rationality
+Suppose the first m digits represent the integer A, followed by a word of length p and value B repeated forever. The tail is a geometric series with ratio b⁻ᵖ. Thus the fractional part equals
+= A/bᵐ + (B/bᵐ)·b⁻ᵖ/(1−b⁻ᵖ) = A/bᵐ + B/[bᵐ(bᵖ−1)].
+
+For instance, 0.12(34) in decimal is 12/100 + 34/9900. The two directions show that rational expansions are precisely the eventually periodic expansions, in any integer base. Here a terminating expansion has a periodic tail of zeros.
+## From writing digits to moving a point
+Multiplying by b and taking the fractional part deletes one digit. In decimal, {10·0.625} = 0.25. Multiply again to get 0.5, and once more to get 0. More generally, {bⁿx} begins with the digit at position n+1 of x. This gives a way to test which word starts at any position by checking where a point lies on the number line. The article on [[wall|Wall’s equivalence]] turns this observation into a theorem.
+? Find the binary expansion of 3/8 and say what happens to its remainder after the third step.
+! The divisions have remainders 3 → 6 → 4 → 0 and digits 0, 1, 1. Thus 3/8 = 0.011₂. The zero remainder forces every subsequent digit to be zero.
+
+@blocks
+When do digits share fairly?
+A stream can be perfectly balanced digit by digit and entirely predictable when viewed two digits at a time.
+## A fair tally with a predictable next digit
+In 010101…, zeros and ones each have limiting frequency 1/2. Yet every zero is followed by one. If we count pairs at all starting positions, 01 and 10 each occur half the time while 00 and 11 never occur. In base b, the requirement that each individual digit has frequency 1/b is called simple normality. Full normality asks for uniform frequencies among all words of every fixed length.
+
+The same distinction applies at any finite scale. A length-four cyclic binary word 0011 has each pair exactly once if we include the wraparound pair 10. Repeating it forever gives correct pair frequencies, but at most four of eight triples can ever occur. Checking a finite list of word lengths leaves longer words to investigate.
+## Slide the window one digit at a time
+The complete windows of length two in 00100 are 00, 01, 10, 00. An observed proportion of 2/4 for 00 comes from allowing adjacent windows to share a digit. With a finite sample of L digits and window length k, the number of complete starts is max(0, L−k+1). The [[lab|digit lab]] uses this rule. Try the sample with length two and then length three.
+
+For an infinite stream, let A_{N}(w) count occurrences of a word w at starts 1 through N. The last few windows may reach past position N. In the first N digits alone, those windows would be unavailable. The counts differ by at most k−1 and their normalized limits agree for each fixed k.
+## State the limit before doing the experiment
+There are bᵏ possible words of length k in base b. If they share the starts equally in the limit, their common frequency must be b⁻ᵏ.
+= x is normal in base b ⇔ for every k ≥ 1 and every length-k word w,  A_{N}(w)/N → b⁻ᵏ.
+
+Choose the base and the word before taking the limit. The definition lets the threshold N for a specified accuracy depend on b, w, and the accuracy itself. It makes no claim about an experiment in which the word length grows with N. Absolute normality is full normality in every integer base b ≥ 2.
+## Periodic tails run out of possibilities
+Once an expansion enters a period of length p, every sufficiently late word starts in one of p phases. As soon as bᵏ > p, some length-k word can occur only in the finite initial part. Its frequency tends to zero. The long-division result therefore rules out full normality for every rational number. The article on [[approximation|zero runs and rational approximation]] constructs an irrational number that also fails simple normality.
+? In the periodic stream 00110011…, find the limiting frequency of 001. Does it match the normal target?
+! Among the four starting phases, only the first gives 001. Its frequency is 1/4, while the normal binary target for triples is 1/8.
+
+@construct
+Can you build fair digits by hand?
+Writing the counting numbers in order gives an explicit normal number. The proof works even when you stop halfway through a group of equally long integers.
+## The construction
+Concatenate the positive integers in decimal to obtain 0.12345678910111213…. Champernowne proved in 1933 that this number is normal in base 10. The same proof works when the integers are written in any fixed base b ≥ 2 and the resulting fraction is read in that base.
+
+We will fix a word w of length k and count it in an arbitrary prefix of N digits. Let A_{N}(w) count occurrences at the first N starts. The aim is to show that the difference from N/bᵏ is small compared with N. We can count only windows contained in the prefix, since extending the count to all N starts changes it by at most k−1.
+## Classify windows by their position
+Among all four-digit decimal integers, exactly 90 end in 37, out of 9,000 total. A nonleading window of length k inside all m-digit base-b integers behaves similarly: fixing the k digits leaves the leading digit free among 1,…,b−1, so the occurrence proportion is exactly b⁻ᵏ.
+
+Windows that touch the leading digit or cross a join contribute at most k starts per integer. We can bound their entire error by that count, since each start contributes at most one to the absolute error. This costs few windows per integer when m is large. We still need to explain incomplete groups whose integers range, for example, from 1000 through 1573.
+## Complete cycles inside an incomplete group
+A length-k window with r digits to its right repeats its contents every P = b^{r+k} consecutive integers. In any complete period of P integers each word occurs bʳ times. A partial period can cause a count error of at most P. The fact that the integers are consecutive is what makes this estimate valid even when the group ends early.
+
+For nonleading windows in m-digit integers, the possible r run from 0 to m−k−1. The geometric series of errors has sum at most bᵐ/(b−1). Leading and crossing windows cost at most k times the number of m-digit integers, which is at most bᵐ. A last partially written integer adds at most m further starts. These estimates also cover small m for fixed k by charging windows crossing joins.
+## Compare the error with the whole prefix
+If the prefix reaches an m-digit integer, the aggregate count error from all groups has size at most a constant depending on b and k times bᵐ. This follows by summing b^{ℓ} over ℓ ≤ m. By then the prefix already contains every (m−1)-digit integer, so for m ≥ 2 it has at least (m−1)(b−1)bᵐ⁻² digits. Thus the error divided by N is bounded by a constant times 1/(m−1), which tends to zero.
+= |A_{N}(w) − N/bᵏ|/N ≤ C_{b,k}/(m−1).
+
+This proves the required limit at arbitrary N. The prefixes ending at powers of b would have been easier, but they alone would leave gaps in the proof.
+## From consecutive integers to primes
+Copeland and Erdős proved a broader construction theorem. If an increasing sequence of positive integers has more than X^{θ} members up to X for each fixed θ < 1 and all sufficiently large X, then concatenating its members produces a normal expansion in the chosen base. The primes satisfy the hypothesis because their counting function grows like X/log X. The resulting decimal starts 0.235711131719….
+
+## Why a dense selection still works
+Fix b, the word w of length k, and a tolerance ε > 0. Imagine drawing an m-digit string uniformly, allowing leading zeros for this count. Call a string exceptional if its proportion of complete starts for w differs from b⁻ᵏ by more than ε. Split those starts into k lanes modulo k as in [[borel|the proof of Borel’s theorem]]. Each lane uses disjoint windows with independent occurrence indicators of mean b⁻ᵏ. If the total proportion misses the target by more than ε, at least one lane does too.
+
+For a lane with L starts, Hoeffding’s inequality bounds the probability of this deviation by 2 exp(−2Lε²). When m is sufficiently large, every lane has L ≥ m/(2k). Summing over the lanes and multiplying by bᵐ gives an upper bound for the number of exceptional strings:
+= 2k·bᵐ exp(−mε²/k) ≤ 2k·b^{(1−η)m}  for  η = min(ε²/(k ln b), 1/2) > 0.
+
+Actual m-digit integers are among these strings, so that bound also applies to them. Summing over all numeral lengths up to the length of X bounds the number of exceptional integers at most X by a constant times X^{1−η}. The constants may depend on b, w and ε. Counting their digits rather than their numerals adds at most a factor of order log X.
+
+Now stop the concatenation anywhere inside the numeral for a selected integer X. Choose a fixed θ with 1−η < θ < 1. There are more than X^{θ} selected integers through X for large X, and at most X^{θ/2} of them are at most X^{θ/2}. Even if the numeral for X is incomplete, there are therefore at least a constant times X^{θ} complete numerals of length at least a constant times log X. The digit mass of exceptional numerals divided by the full prefix length tends to zero, since X^{1−η}/X^{θ} tends to zero.
+
+The incomplete last numeral costs at most its length. Words that cross joins contribute at most k−1 starts per numeral, and their relative share tends to zero because the numeral lengths grow without bound. Each other start belongs to a complete numeral with word-frequency error at most ε. After dividing by the full prefix length, the upper limiting error is at most ε. Let ε decrease for this fixed word. This proves the prime construction and the general density theorem. The exposition above uses the modern concentration bound in place of the original paper’s counting estimate.
+? Why does the unit digit 7 among integers from 1000 through 1573 have a count within 10 of one tenth of their number?
+! The unit digit cycles every ten integers, with one occurrence of 7 per complete cycle. The unmatched part contains fewer than ten integers and therefore changes the count from its proportional target by fewer than ten.
+
+@borel
+Why almost every number is normal
+Borel’s theorem is a statement about the length of sets of real numbers. It follows from applying the strong law to carefully spaced digit windows.
+## Uniform points have uniform digit cylinders
+Choose x uniformly from [0, 1). A prescribed first k digits in base b specify a half-open interval of length b⁻ᵏ. For example, the decimal prefix 037 specifies [0.037, 0.038). Half-open intervals make adjacent digit choices disjoint.
+
+Fix r distinct digit positions with largest position m. Prescribing the values at those r positions leaves b^{m−r} possible m-digit prefixes. Each has probability b⁻ᵐ, giving probability b⁻ʳ for the prescription. This product formula establishes independence and uniformity for finite sets of digits. It is how randomness enters the proof.
+= P(r prescribed digits match) = bᵐ⁻ʳ · b⁻ᵐ = b⁻ʳ.
+## Overlap breaks independence, then spacing restores it
+For a fixed word w of length k, let Iₙ equal one when it starts at position n and zero otherwise. These indicators have mean b⁻ᵏ. Adjacent starts can share digits, so they need not be independent. In binary, the events 00 at position 1 and 00 at position 2 occur together with probability 1/8, because they require 000. Their separate probabilities multiply to 1/16.
+
+Partition the starts into k classes according to the remainder modulo k. Each class uses pairwise disjoint windows, so its indicators are independent and identically distributed. The strong law of large numbers states that the sample average in each class converges almost surely to its mean. Since the number of classes is finite, all those convergences hold together almost surely.
+## Recover the full prefix
+For a prefix of N starts, let Nᵣ be the number that belong to class r. The full average is a weighted average of the class averages with weights Nᵣ/N. Each Nᵣ tends to infinity and the weights sum to one. When all class averages are within ε of b⁻ᵏ, so is the full average. The proof requires independence within each class and makes no use of independence between classes.
+
+We have now proved the conclusion for one fixed b and w. There are countably many choices of integer base and finite word. For each, the exceptional set has measure zero. By countable subadditivity their union also has measure zero. This yields absolute normality for almost every x in [0, 1), and integer translates give the same conclusion on the real line.
+## A point is different from a measure statement
+The theorem leaves open whether a designated point lies in the exceptional set. A set of measure zero may contain any specified point without changing its measure. This is why Borel’s theorem gives an existence proof and a probability-one statement, while a proof about π needs some further property of π itself.
+? For the word 101 in binary, give one family of independent windows and their common success probability.
+! Starts 2, 5, 8, … use disjoint triples, so the indicators are independent. Each window matches the prescribed three digits with probability (1/2)³ = 1/8.
+
+@wall
+Turn a digit block into an interval
+A digit word specifies a short interval. Counting visits to those intervals is equivalent to checking normality.
+## Translate a word into a cell
+In base b, interpret a word w of length k as an integer a between 0 and bᵏ−1, retaining leading zeros in the word. Under the terminating convention at ambiguous endpoints, the word w starts the fractional expansion of y exactly when {y} lies in
+= I_{w} = [a/bᵏ, (a+1)/bᵏ).
+
+Take w = 37 in decimal. The endpoints are 0.37 and 0.38. The former is included because 0.37000… starts with 37. The latter starts with 38 and is assigned to the next cell. The cells for all words of length k partition [0, 1).
+## Advance the point to read later digits
+Let tₙ = {bⁿx} for n ≥ 0. Multiplying by the base shifts the digit string one place, so w occurs at digit position n+1 exactly when tₙ ∈ I_{w}. For x = 0.13737 in decimal, t₁ = 0.3737 and t₃ = 0.37 both record a visit for 37. Thus the count for w among the first N starting positions equals the visit count of t₀,…,t_{N−1} to I_{w}.
+
+A sequence is equidistributed on [0, 1) if the fraction of visits to every half-open interval [u,v) tends to v−u. Equidistribution of tₙ implies normality, because each cell I_{w} has length b⁻ᵏ.
+## Refine a grid to recover arbitrary intervals
+Assume instead that x is normal. For any fixed k the limiting visit fraction is correct on each cell, so it is correct on any union of those finitely many cells. Take an arbitrary interval J. The union of cells wholly contained in J gives a lower bound for its visit fraction. The union of cells that meet J gives an upper bound.
+
+The two unions differ only near the endpoints of J, so their lengths converge to |J| as the mesh b⁻ᵏ shrinks. With k fixed, pass to the lower and upper limits in N first. Then choose arbitrarily fine meshes to squeeze the visit frequency to |J|. This proves the converse of Wall’s equivalence.
+## What the new formulation buys us
+The orbit formulation admits tests other than a direct block count. Continuous functions on the circle can measure how often the orbit visits different regions. [[weyl|Weyl’s criterion]] picks a specific family of such functions. The article on [[dynamics|empirical measures]] explains what remains if we know only that a subsequence of those measurements converges.
+? Which binary word labels [3/8, 4/8)? Explain what happens at 1/2.
+! The word is 011, the three-digit binary representation of 3. The point 1/2 belongs to the next cell because its canonical expansion is 0.1000…₂.
+
+@weyl
+What spinning arrows can tell us
+An evenly distributed orbit has vanishing complex averages at all nonzero integer frequencies. Checking them gives an exact test.
+## Why use more than one wave?
+Write e(t) = exp(2πit), the complex number on the unit circle with angle 2πt. At frequency h the test is e(ht). Points alternating between 0 and 1/2 give opposite arrows at h = 1, but identical arrows at h = 2. The first test alone misses the concentration on two points.
+
+More generally, m equally weighted points at 0, 1/m, …, (m−1)/m pass every frequency that is not a multiple of m. Their frequency-m average is 1. Every fixed finite list of frequencies can miss some concentrated distributions.
+## Weyl’s criterion
+For points tₙ on the circle, Weyl’s criterion states that the sequence is equidistributed if and only if
+= (1/N) ∑_{0≤n<N} e(htₙ) → 0  for every fixed integer h ≠ 0.
+
+For the forward direction, approximate a continuous test function by constants on short intervals. Uniform continuity makes the error uniformly small. Equidistribution gives the correct limiting average of the step approximation, so the original test averages converge to their integrals. In particular, ∫₀¹ e(ht) dt is zero for nonzero integer h. The constant mode h = 0 already has average one.
+## How continuous functions recover intervals
+If the wave averages converge, linearity gives convergence for finite trigonometric sums. The trigonometric approximation theorem says these sums approximate every continuous function on the circle uniformly. A uniform error ε contributes at most ε to both the empirical average and the integral. Hence convergence holds for every continuous test.
+
+To handle the indicator of an interval, squeeze it between continuous functions that transition from zero to one near the endpoints. The transition zones can have arbitrarily small length. The integrals therefore squeeze the limiting visit fraction to the interval length. This also handles cells that touch the point identified with zero on the circle.
+## An irrational rotation is already enough for cancellation
+Let tₙ = {nθ}, where θ is irrational. For nonzero integer h let z = e(hθ). Then z ≠ 1 and the unnormalized sum is geometric:
+= ∑_{0≤n<N} zⁿ = (1−zᴺ)/(1−z),    |∑_{0≤n<N} zⁿ| ≤ 2/|1−z|.
+
+The bound is independent of N with θ and h fixed. Division by N gives the desired limit. If θ is rational with denominator q, the h = q test gives only ones and the criterion fails. In a radix orbit tₙ = {bⁿx}, the ratios of successive summands are e(h(b−1)bⁿx), so the rotation proof does not carry over. This is the cancellation problem behind the [[pi|BBP approach to π]].
+? Can four equally spaced points pass the h = 1, 2 and 3 tests? Which next test detects them?
+! Yes. At each of those frequencies the average is zero by the finite geometric sum formula. At h = 4 every point is sent to 1, so the average is 1.
+
+@stoneham
+An infinite series with fair digits in a chosen base
+The arithmetic of remainders supplies long digit cycles. A separate estimate shows why ending partway through a cycle still gives normality.
+## Build a series with delayed rational terms
+The Stoneham constant α₂,₃ is ∑_{j≥1} 1/(3ʲ·2^{3ʲ}). Its j-th term is the binary expansion of 1/3ʲ shifted right by 3ʲ places. For j = 1 this gives 1/24 = 0.000010101…₂. The general Stoneham theorem says that α_{b,c} = ∑_{j≥1} 1/(cʲb^{cʲ}) is normal in base b when b,c ≥ 2 are coprime integers.
+## The moving denominator
+Consider a radix shift n with 3ʲ ≤ n < 3ʲ⁺¹. Multiplying the first j terms by 2ⁿ gives 2^{n−3ʲ}Aⱼ/3ʲ, with
+= Aⱼ = ∑_{1≤i≤j} 3^{j−i}2^{3ʲ−3ⁱ} ≡ 1 (mod 3).
+
+Every term with i > j satisfies 2^{n−3ⁱ} ≤ 1/2. The tail of the scaled series is therefore at most 1/(4·3ʲ) by summing the geometric series in 3⁻ⁱ. Up to that error, the orbit points in this range come from successive multiplication by 2 modulo 3ʲ. For modulus 9, the residues starting from 1 are 1, 2, 4, 8, 7, 5, then 1 again.
+## Bound incomplete pieces of a cycle
+A full-period tally is insufficient because the last range can occupy a positive fraction of the entire prefix. The arithmetic estimate for the binary case, with e(t) = exp(2πit) and h a fixed nonzero integer, has the form
+= |∑_{0≤u<J} e(hA·2ᵘ/3ʲ)| ≤ Cₕ j·3^{j/2}.
+
+Here the bound is uniform in the partial length J and in A coprime to 3. To see why, set m = ⌈j/2⌉ and L = 2·3ᵐ. The identity v₃(4ᵗ−1) = 1+v₃(t), where v₃ counts powers of 3, follows by factoring a difference of powers. A factor of t coprime to 3 adds no power of 3, and cubing increases the valuation by exactly one since y²+y+1 is divisible by 3 but not by 9 when y ≡ 1 modulo 3. In particular, 2ᴸ = 1+3ᵐD with v₃(D) = 1.
+
+Write u = r+tL, with 0 ≤ r < L. In the binomial expansion of (1+3ᵐD)ᵗ, terms of order two and higher vanish modulo 3ʲ because 2m ≥ j. The phase in t is linear, so each r contributes a geometric sum with ratio e(B·2ʳ/Q). Here Q = 3^(j−m−1−v₃(h)) after cancellation and B is coprime to 3. We consider j large enough that Q > 1.
+
+If v is the nonzero residue of B·2ʳ modulo Q, the geometric sum is bounded by a constant times Q/min(v,Q−v), independently of its length. The same valuation identity shows that the order of 2 modulo Q is 2Q/3, so each v occurs at most 1+L/(2Q/3) times over r, a bound depending only on h. Adding the geometric bounds over the residues gives a harmonic sum of order Q·(1+log Q), hence the stated bound of order j·3^{j/2}. Finitely many small j can be absorbed by increasing Cₕ.
+
+For a prefix with 3ᴷ ≤ N < 3ᴷ⁺¹, summing the bounds over the ranges gives a bound of order K·3^{K/2}, which divided by N tends to zero. The phase error from each omitted tail is at most 2π|h| times the tail bound; its average tends to zero as well. Apply [[weyl|Weyl’s criterion]] and [[wall|Wall’s equivalence]] to obtain binary normality.
+## The same constant has long zero runs in base six
+Take M = 3ʲ. Every denominator through term j divides 6ᴹ, so multiplying by 6ᴹ makes that initial sum an integer. The positive remaining tail is bounded above by (3/4)ᴹ/(2M). To see this, the powers of 2 in the tail have exponent at least 3M, and the remaining factors 3⁻ⁱ sum to 1/(2M). Put λ = log₆(4/3). The bound forces at least ⌊λM⌋ base-six zeros immediately after position M.
+
+A prefix ending at the end of such a run has length M+⌊λM⌋. For fixed k it contains at least ⌊λM⌋−k+1 starts of the all-zero word of length k. The fraction has lower limit at least λ/(1+λ) along these prefixes. Choose a fixed k with 6⁻ᵏ below that value. These prefixes then contradict the required full limit in base six.
+? Why are zeros after position M sufficient for a contradiction only after we choose an appropriate word length k?
+! The guaranteed fraction is λ/(1+λ). A short all-zero word may have a uniform target larger than this lower bound. Choosing k large but fixed forces 6⁻ᵏ below the guaranteed fraction.
+
+@domination
+What if we only know an upper bound?
+The Piatetski–Shapiro criterion replaces exact word limits by a single upper multiplier. Invariance then forces equality.
+## State the common ceiling
+Fix b ≥ 2 and let A_{N}(w) count occurrences of w among the first N starting positions. Suppose one finite constant C works for all lengths k and all words w of that length:
+= limsup_{N→∞} A_{N}(w)/N ≤ C b⁻ᵏ.
+
+The theorem concludes that the number is normal in base b. A different threshold for N may be needed for each word. The multiplier C is the part that must be shared across all words and lengths. For example, if C = 2 in binary, the bound for 00 permits a frequency as high as 1/2. The exact frequency 1/4 emerges from having the same bound at every finer scale.
+## A limit cannot put too much mass on any region
+Write T(t) = {bt}, let μ_{N} place mass 1/N at each of x, T(x), …, T^{N−1}(x) on the circle, and take a weak subsequential limit ν. Weak convergence means convergence of integrals against continuous functions. By [[wall|Wall’s digit interval identity]], the hypothesis bounds the upper visit frequency of every base-b cell by C times its length.
+
+Take a nonnegative continuous function f and divide the circle into cells of length b⁻ᵏ. Bound f above by its cell suprema and apply the hypothesis to each of the finitely many cells. This gives an upper bound for ∫f dν of C times the upper Riemann sum of f. Letting k grow gives
+= ∫f dν ≤ C ∫f dλ.
+
+Here λ is the length measure of total mass one. By regularity of measures on the circle, this inequality extends to indicators of measurable sets. Thus ν assigns zero mass to every λ-null set. The use of continuous functions also avoids assuming that ν already gives zero mass to grid endpoints.
+## Invariance identifies the limit
+Moving the orbit one step changes only its first and last term. Passing to the weak limit makes ν invariant under T. This means that ∫f∘Tᵐ dν = ∫f dν for every m ≥ 0 and continuous f.
+
+By [[borel|Borel’s theorem]] and the interval characterization, for λ-almost every initial point y the orbit average of f along y, T(y), … converges to ∫f dλ. The same statement holds ν-almost everywhere by domination. Integrating these bounded averages with respect to ν and using dominated convergence shows ∫f dν = ∫f dλ. Since this holds for every continuous f, ν = λ.
+
+Probability measures on the compact circle are sequentially compact in the weak topology. Every subsequential limit was shown to equal λ, which implies convergence of the full sequence μ_{N} to λ. Since length measure gives the endpoints of intervals zero mass, this gives equidistribution and hence normality.
+## Why the common multiplier matters
+If C were allowed to depend arbitrarily on k, the inequality would be automatic with C = bᵏ. The stream 010101… does better than that and still fails: its alternating word of length k retains frequency 1/2, requiring C ≥ 2ᵏ⁻¹. The growing multiplier exposes precisely what the criterion forbids.
+? In a ternary stream, a length-four word is known to have upper limiting frequency 2/9. What does that tell you about a proposed common multiplier C = 5?
+! The ceiling with C = 5 would be 5/81, whereas 2/9 = 18/81. This word already requires C ≥ 18 and rules out that proposed value.
+
+@absolute
+How do you build one number for every base?
+An effective construction has to choose digits using finite information while controlling arbitrarily long prefixes in every integer base.
+## A countable schedule
+For each base b, each word w and each accuracy ε, normality asks for an eventual frequency bound. One way to organize these requirements is to work in stages s. At stage s include bases b ≤ s+1, words of length k ≤ s, and error tolerance 2⁻ˢ. Every fixed base and word eventually enters the schedule and is subsequently assigned arbitrarily small tolerances.
+
+[[borel|Borel’s theorem]] shows that some real numbers meet this countable collection of asymptotic requirements. An algorithmic construction has another obligation: it must make choices it can certify with finite computation. The schedule alone does not specify which digits to commit to or how to control the gaps between its checkpoints.
+## What can hide between two successful checkpoints?
+Append m zeros followed by m ones to a binary prefix with half zeros. At the end, exactly half the digits are zeros. If the old prefix had length P, the midpoint proportion of zeros is (P/2+m)/(P+m). Choose successive m so that m/P tends to infinity. The midpoint proportion tends to one, even though the endpoint proportions are exactly one half. The full limit fails.
+
+There is a useful way to interpolate when the checkpoints are appropriately spaced. Let A_{N} be any cumulative count that increases by at most one per step. For N ≥ M ≥ 1, the new proportion is a convex combination of the first M starts and the added starts. Both proportions lie in [0,1], so
+= |A_{N}/N − A_{M}/M| ≤ (N−M)/N.
+
+Consequently, convergence at checkpoints M₁, M₂, … extends to all N if Mⱼ₊₁/Mⱼ → 1. The same bound is uniform over interval counts, since it does not depend on the interval. A construction with sparser checkpoints needs a different way to control the increments.
+## Keeping a viable interval
+Here is a slow construction that makes the choices explicit. Enumerate requirements i, each specifying a base b, a word w of length k, and a rational tolerance ε such as 1/t for a positive integer t. At that requirement, test cutoff lengths N = m². Under uniform sampling, the word indicators have mean b⁻ᵏ and zero covariance whenever their windows are disjoint. At most 2kN pairs of indicators can have nonzero covariance, each with absolute value at most one. The variance of their average is at most 2k/N, so Chebyshev’s inequality gives
+= P(|A_{N}(w)/N − b⁻ᵏ| > ε) ≤ 2k/(Nε²).
+
+At the square cutoffs, these bounds have a summable tail. Choose Mᵢ so that the sum for m ≥ Mᵢ is below 2^{−i}−2. Each event is a finite union of rational-endpoint digit cells, because it depends on the first m²+k−1 digits. Cover each such finite union by open rational intervals, allowing a total extra length below 1/4 across the enumeration. The combined forbidden open set U then has length at most 1/2. Its measure inside any rational interval can be approximated effectively: compute finite unions exactly and bound the discarded events using the geometric tail in i and the square-sum tail in m.
+
+Start with [1/8, 7/8], which is longer than the upper bound on the length of U. Bisect it and choose a closed half with positive length outside U. To make the choice, compute increasingly sharp lower bounds for the surviving length in each half. At least one is positive because the parent had positive surviving length. Repeat inside the chosen half. The resulting nested closed intervals shrink to a computable point. Every interval meets the closed set outside U, so the limit point belongs to it. The point passes all the required square-cutoff tests. The interpolation bound handles intermediate lengths, and then letting the tolerances decrease proves absolute normality.
+## A theorem with an explicit discrepancy rate
+For points tₙ = {bⁿx}, write D_{N} for the supremum over intervals [u,v) of the absolute difference between the proportion of the first N visits to the interval and its length. This full interval discrepancy controls every word frequency error by choosing the corresponding base-b cell. Aistleitner, Becher, Scheerer and Slaman construct a single x for which
+= D_{N} ≤ 3433 b / √N  for every base b ≥ 2 and all N ≥ N₀(b).
+
+The threshold can depend on b. For each fixed base this proves normality, since the bound tends to zero for every sufficiently large N. The construction is stronger than bare existence and also specifies a convergence rate, with no asserted bound uniform in the base.
+? Is knowing discrepancy tends to zero at N = 2ʲ sufficient by the interpolation argument above? What about N = j³?
+! The interpolation bound alone allows a nonvanishing gap at powers of two, since successive checkpoints have ratio 2. At cubic checkpoints the ratios tend to one, so the argument extends convergence to all N.
+
+@dynamics
+Which distributions can an orbit leave behind?
+An orbit supplies an empirical measure. A telescoping identity constrains its limits, and examples show why the constraint is far from a classification.
+## Build a probability measure from a digit shift
+On the circle, define T(t) = {bt}. From an initial point x, take the orbit x, T(x), T²(x), …. To the first N points assign the empirical probability measure
+= μ_{N} = (1/N) ∑_{0≤n<N} δ_{Tⁿx},
+
+where δ_y is the probability measure supported at the single point y. A repeated orbit point receives more mass. For instance, under T(t) = {2t}, the orbit of 1/3 alternates between 1/3 and 2/3. Its empirical measures converge to equal mass on those two points.
+
+A weak limit means convergence of averages of every continuous function f to its integral against the limiting measure. On the compact circle, every sequence of probability measures has a weakly convergent subsequence. The empirical measures may still have several distinct subsequential limits.
+## A one-step shift telescopes
+Average f over the pins after moving each pin one step forward, and subtract the original average. The difference is
+= ∫f∘T dμ_{N} − ∫f dμ_{N} = [f(Tᴺx)−f(x)]/N.
+
+It is bounded in absolute value by 2 sup|f|/N. The circle convention matters here: multiplication by b is continuous on the circle even though its representatives in [0,1) have a jump. Along any weakly convergent subsequence we can therefore pass to the limit for both f and f∘T. The resulting equality ∫f∘T dμ = ∫f dμ states that μ is invariant under T.
+## Invariance permits several very different limits
+The point mass at zero is invariant because T fixes zero. The equal-mass measure on any periodic orbit is invariant because T permutes that orbit. The uniform length measure λ is also invariant: the inverse image of an interval consists of b pieces of one b-th of the length each.
+
+By [[wall|Wall’s characterization]], normality asks for μ_{N} to converge to λ, equivalently for every subsequential limit to be λ. To see the link with visit counts, use continuous upper and lower approximations to interval indicators. Since λ has no atoms, the intervals have boundary of λ-measure zero. Their visit proportions follow from the weak limit.
+## What could make the conclusion stronger?
+Uniform measure is ergodic for T: under it, almost every starting point produces the same long-run orbit statistics. That statement follows here from Borel’s theorem and the continuous version of equidistribution. The [[domination|domination criterion]] uses it to identify limits that are bounded by a constant times length measure.
+
+One can also study a measure invariant under both multiplication by 2 and multiplication by 3 modulo one. The maps commute, but that fact alone does not make an arbitrary limit of a ×2 orbit invariant under ×3. Applying a rigidity theorem requires establishing its hypotheses for the measure of interest. The point mass at zero, invariant under both maps, illustrates why additional hypotheses are essential.
+? In base 2, what are the orbit and the limiting empirical measure of 1/7?
+! The orbit cycles through 1/7, 2/7 and 4/7 because doubling 4/7 gives fractional part 1/7. The limit gives mass 1/3 to each point.
+
+@information
+What would a tiny compressor see?
+Shannon entropy measures how uneven a block distribution is. Its unique maximum gives a criterion for normality when applied at every fixed length.
+## Surprise, choices, and code lengths
+An outcome with probability p carries −log₂ p bits of information in Shannon’s measure. An outcome of probability one costs zero bits to specify, while each of four equally likely outcomes costs two bits. Weighting the information by probabilities gives the entropy
+= H(p) = −∑_{w} p(w) log₂ p(w),   with 0 log₂ 0 = 0.
+
+For probabilities 1/2, 1/4, 1/8, 1/8, the entropy is 7/4 bits. The codewords 0, 10, 110 and 111 realize that average exactly for this example. No codeword begins with another, so a concatenated encoding can be read without separators. The calculation concerns the distribution of the symbols being encoded. It does not imply that codes at successive overlapping digit positions behave independently.
+## A balanced digit stream can have low block entropy
+In 010101…, individual digits are equally frequent and have entropy one bit. Binary pairs have four possibilities, but only 01 and 10 occur, with proportions 1/2 each. The pair entropy is one bit, below the two-bit maximum. For length k there are still only two alternating words, and each has frequency 1/2. The entropy per digit of these k-blocks is therefore 1/k.
+
+For a general base b and length k, let u be the uniform distribution on the M = bᵏ possible words. The deficit from the maximum is the relative entropy from p to u:
+= log₂ M − H(p) = ∑_{p(w)>0} p(w) log₂[p(w)/u(w)].
+
+Using ln t ≤ t−1 with t = u(w)/p(w), the same sum in natural logarithms is at least 1−∑_{p(w)>0}u(w) ≥ 0. Equality requires all words to have positive probability and p(w) = u(w) for each of them. Hence H has the unique maximum k log₂ b at u.
+## Convergence of entropy and convergence of frequencies
+Fix k and let p_N list the proportions of every word of length k among the first N starts. If p_N converges to u, continuity implies H(p_N) → k log₂ b. Conversely, if H(p_N) tends to that maximum but p_N does not tend to u, take a subsequence that stays a positive distance from u. The probability simplex is compact, so some further subsequence converges to a vector p distinct from u. Continuity would give H(p) = k log₂ b, contradicting uniqueness.
+
+Applying this for every fixed k yields normality. In an experiment, entropy is useful because it compresses a frequency table into a number. Its interpretation depends on the chosen k and the sample length.
+## Finite-state incompressibility has a specific scope
+A lossless finite-state compressor has finitely many memory states. It reads one symbol at a time and emits a string, and the output together with the final state must suffice to recover the input. Becher and Heiber characterize normal streams by incompressibility in this model: no such compressor achieves a persistent asymptotic saving over the original rate.
+
+A short program with unbounded workspace can nevertheless generate a normal stream. For example, generating [[construct|Champernowne’s number]] takes a counter and the rule of writing each successive integer. Describing a stream to a general-purpose computer and compressing its successive prefixes by a fixed finite-state machine impose different resource limits.
+? What is the entropy of a pair distribution with equal mass on three pairs and zero on the fourth?
+! It is log₂ 3 bits. Each positive term contributes (1/3)log₂ 3, so the entropy stays below the uniform four-pair maximum of 2 bits.
+
+@approximation
+What does a long run of zeros reveal?
+A digit pattern can create an unusually good rational approximation. Turning approximation bounds into full frequency estimates is another mathematical step.
+## Truncation witnesses a good approximation
+Suppose the first n fractional digits of x in base b give the truncation p/bⁿ, with the integer part included in p. If the next L digits are zero, then
+= 0 ≤ x − p/bⁿ ≤ b⁻⁽ⁿ⁺ᴸ⁾.
+
+The upper bound comes from allowing every following digit to be b−1 and summing the resulting geometric series. For example, if four zeros follow the third decimal digit, the error after truncating at that digit is at most 10⁻⁷.
+
+The argument is reversible away from the boundary: if the nonnegative truncation error is strictly below b⁻⁽ⁿ⁺ᴸ⁾, then {bⁿx} < b⁻ᴸ, so the next L digits must be zero.
+## An irrational number with almost no ones
+Place a decimal 1 at positions 1, 4, 9, 16, … and write 0 elsewhere. Up to N the number of ones is ⌊√N⌋, so their frequency tends to zero. The stream cannot have an eventually periodic tail. Its ones keep returning, but their gaps diverge. Any periodic tail containing a one would have bounded gaps. Thus it represents an irrational number and is far from simply normal.
+
+The example has long zero runs but does not rely on extraordinary rational approximation. Sparse patterns already distinguish irrationality from uniform digits.
+## How an approximation theorem enters
+Suppose we have a bound of the form |x−p/q| ≥ Cq^{−μ} for all sufficiently large denominators, with C > 0 and μ > 0 fixed. Apply it to a truncation. If the bound requires a reduced fraction, reduction only decreases the denominator, which makes the lower bound larger. Irrationality ensures that for all sufficiently long truncations the reduced denominator is large, since bounded denominators provide only finitely many fractions in a fixed bounded interval.
+
+Combining the bounds from approximation and digits gives
+= C b^{−μn} ≤ b⁻⁽ⁿ⁺ᴸ⁾,   hence   L ≤ (μ−1)n − log_{b} C.
+
+This controls runs whose length is large relative to their starting position. Full normality instead concerns each fixed word at all sufficiently long prefix lengths. The upper bound on L supplies no count of how many moderate zero runs occur, nor does it directly constrain the frequency of a mixed word such as 37.
+## Arbitrarily long runs can coexist with normality
+Take a normal binary stream and overwrite the length-j blocks starting at positions 2^{j²} with zeros. The edited positions have density zero: through the j-th such run, the total is at most j(j+1)/2, while the positions of the runs grow much faster. At a fixed block length k, one edited digit can change at most k occurrence indicators. The normalized change therefore tends to zero, including windows near the end of the prefix. The edited stream remains normal.
+
+This illustrates why a run-based disproof needs a quantitative density argument. The [[stoneham|base-six Stoneham example]] obtains one by forcing zero runs that fill a positive fraction of particular prefixes.
+? A decimal number has ten zeros beginning immediately after position 50. What error bound follows, and does the run itself contradict normality?
+! The error after 50 places is at most 10⁻⁶⁰. One finite run is consistent with normality. A disproof requires evidence about the limiting frequencies, such as an infinite family of prefixes with a fixed frequency discrepancy.
+
+@open-questions
+Which numbers are still mysteries?
+Digit complexity, base changes and frequency tests answer different questions. The familiar number √2 illustrates the distance between them.
+## Algebraic does not settle the digits
+The standard parity proof shows √2 is irrational: if p² = 2q² with p/q reduced, both p and q turn out to be even. So its expansion never becomes periodic. The normality of √2 in decimal remains an open problem.
+
+A theorem of Adamczewski and Bugeaud adds an important constraint. For an irrational algebraic number and any integer base b ≥ 2, let P(k) count the distinct length-k words that occur in its expansion. Then P(k)/k → ∞. This excludes streams of low block complexity, including numerous nonperiodic expansions. Normality demands P(k) = bᵏ and a limiting frequency of b⁻ᵏ for every word, so there is a substantial gap between those conclusions.
+## It is possible to see every word and still be biased
+List all finite binary words in order of length, including words with leading zeros. Write each word in turn after a run of zeros. Before word j, choose the run long enough that, even if every digit of the word contributes a one, the one proportion throughout the word stays below 1/j. This is possible because only a finite number of ones have appeared so far. During the added zero runs the proportion only decreases.
+
+Every word appears by construction, so P(k) = 2ᵏ. Meanwhile, the limiting one frequency is zero. Even maximal block complexity therefore leaves open the question of frequency.
+## Which base changes preserve normality?
+For a positive integer r, the base-power theorem states
+= x is normal in base b ⇔ x is normal in base bʳ.
+
+Grouping r base-b digits gives a base-bʳ digit. A length-k word in the new base corresponds to an old word of length rk, sampled only at starts aligned with the grouping. If the original expansion is normal, the aligned word’s upper frequency is at most r·b^{−rk}. The common multiplier r works for all lengths, so the [[domination|Piatetski–Shapiro criterion]] gives the new normality.
+
+In the reverse direction the orbit {bʳⁿx} is uniformly distributed. For each j < r, applying the map t ↦ {bʲt} preserves this distribution because preimages of intervals are finite unions of intervals of the same total length. The interleaved r subsequences constitute the full orbit in base b, which is therefore uniformly distributed as well.
+## Where the transfer stops
+Bases with no equal positive integer powers are called multiplicatively independent. Bases 2 and 10 are an example, because 10 contributes a prime factor of 5 to every positive power. Schmidt showed that for multiplicatively independent integer bases, there are numbers normal in the first base that fail normality in the second. So a proof about π in base 2 would still leave a separate decimal question.
+
+When reading a proposed result, ask what base it concerns, what it asserts about blocks and where the limit comes from. A finite empirical count, an occurrence theorem and an all-prefix limiting result are different mathematical conclusions.
+? Can normality in base 9 be transferred to base 27? What about base 12?
+! Yes for base 27 because 9³ = 27² = 729. Apply base-power equivalence through base 729. Base 12 has a prime factor of 2, so it does not share a positive power with base 9.
+
+@pi
+Is π normal?
+BBP digit extraction converts a distant digit into modular arithmetic. Normality still requires a new argument controlling an infinite sequence of those computations.
+## What the digits we have can tell us
+The first eight digits after the decimal point are 14159265. There are seven complete pairs, and 15 occurs once. The normal target for that pair is 1/100, a statement about the limit rather than seven starts. The [[lab|digit lab]] lets you compare targets against a larger finite sample.
+
+There is a precise limit to what any finite calculation can establish. Fix an arbitrary finite prefix, and append either a normal stream or an all-zero stream. The first continuation is normal because adding finitely many digits changes only finitely many starts and shifts the remaining ones by a fixed amount. The second is rational. Both agree with every digit in the given prefix.
+## Jump ahead in hexadecimal
+The Bailey–Borwein–Plouffe identity writes π as a base-16 series:
+= π = ∑_{j≥0} 16⁻ʲ rⱼ
+rⱼ = 4/(8j+1) − 2/(8j+4) − 1/(8j+5) − 1/(8j+6).
+
+The digit at position n+1 after the hexadecimal point is ⌊16{16ⁿπ}⌋. Split the scaled series at j = n. For j ≤ n, a numerator 16^{n−j} can be reduced modulo its denominator m. Doing so changes the sum only by an integer, including when the coefficient is negative. Modular exponentiation computes the remainder efficiently. The remaining terms are small because of their geometric weights. Once the error interval lies wholly within one sixteenth of the unit interval, we know the digit.
+## A precise Fourier target
+Let Rₙ be the sum of the four signed modular fractions over j ≤ n, and let Tₙ = ∑_{j>n}16^{n−j} rⱼ. Then {16ⁿπ} = {Rₙ+Tₙ}. Split 4/(8j+1) into three pieces to subtract the other fractions separately. The resulting numerators are 6, 4 and 5 and the denominators are pairs of factors greater than 8j. Thus 0 < rⱼ < 15/(8j)² for j ≥ 1. Summing the geometric weights for j ≥ n+1 gives the tighter bound
+= 0 < Tₙ < 1/[64(n+1)²].
+
+## Certify the second hexadecimal digit by hand
+Put n = 1. At j = 0 the common numerator is 16, whose remainders modulo 1, 4, 5 and 6 are 0, 0, 1 and 4. At j = 1 the numerator is 1. With the original signs, we get
+= R₁ = −1/5 − 4/6 + 4/9 − 2/12 − 1/13 − 1/14 = −3019/4095.
+
+Thus {R₁} = 1076/4095. We know 0 < T₁ < 1/256, and the whole interval from 1076/4095 to 1076/4095 + 1/256 lies in [4/16, 5/16). The second hexadecimal digit after the point is 4. This certificate did not require the first hexadecimal digit. For a distant digit, modular exponentiation performs the same finite calculation with bounded remainders.
+
+## What a Fourier proof would still need
+For e(t) = exp(2πit) and fixed h, the phase error in replacing Rₙ+Tₙ by Rₙ is at most 2π|h||Tₙ|. Its average tends to zero. [[wall|Wall’s equivalence]] and [[weyl|Weyl’s criterion]] therefore yield the exact reduction
+= π is normal in base 16 ⇔ (1/N) ∑_{0≤n<N} e(hRₙ) → 0 for every fixed nonzero integer h.
+
+The arithmetic evaluates Rₙ. The unsettled step is proving cancellation of the joint signed phases across all large prefixes. Small error for each individual computation does not force those phases to spread out.
+## A different conditional route
+One can instead define z₀ = 0 and zₙ₊₁ = {16zₙ+16rₙ}. This recurrence records the truncated series through index n at step n+1, modulo one. Its difference from the true orbit tends to zero in circle distance. Bailey and Crandall propose a dichotomy for certain such recurrences: approach a finite set or become equidistributed.
+
+Why does irrationality exclude the first case? If zₙ approaches a finite set, so does the true orbit tₙ = {16ⁿπ}. Let E be the set of its limit points, a nonempty finite set. By continuity the map T(t) = {16t} sends E into E. For large n let aₙ be the closest point of E to tₙ, measured around the circle. The distance tends to zero by compactness. Now T(aₙ) and aₙ₊₁ are both in E and both approach tₙ₊₁, so the positive separation between distinct points of E forces them to coincide for all large n. If E has only one point, this equality is immediate.
+
+At small enough distances, multiplication by 16 multiplies the circle distance by exactly 16. Thus the distance from tₙ to aₙ multiplies by 16 at every sufficiently late step. Since it tends to zero, it must already be zero from some point on. The orbit then stays in a finite set and repeats, making (16ᵘ−16ᵛ)π an integer for distinct u,v. This contradicts irrationality.
+
+Proving that the proposed dichotomy applies to this recurrence would therefore yield base-16 normality. The base-power equivalence would carry that result to base 2. Base 10 would still require a separate argument. Even simple normality of π in decimal, meaning that every individual digit has limiting frequency 1/10, remains open.
+? Suppose an approximation places {16ⁿπ} in [0.499999, 0.500001]. Why can’t we certify the next digit from that interval?
+! It crosses the boundary at 8/16. The values just below it yield digit 7 and the values at or just above it yield digit 8. We need a certified bound that puts the true value on one side of the boundary.

@@ -1,0 +1,11 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='normality' %}</g>
+<path d="M240 95h368v166H240z M424 95v166 M240 178h368"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif">
+<text x="424" y="65" font-size="25">b = 2, k = 2</text>
+<text x="332" y="128" font-size="25">00</text><text x="516" y="128" font-size="25">01</text>
+<text x="332" y="161" font-size="25">1/4</text><text x="516" y="161" font-size="25">1/4</text>
+<text x="332" y="211" font-size="25">10</text><text x="516" y="211" font-size="25">11</text>
+<text x="332" y="246" font-size="25">1/4</text><text x="516" y="246" font-size="25">1/4</text>
+</g>
+</svg>

@@ -1,0 +1,828 @@
+{
+  "date": "2026-12-06",
+  "reason": "User-authorized retirement after current editorial gate audit; not a mathematical disproof",
+  "archive": "learning/content/legacy-posts-2026-12-06.tar.gz",
+  "files": [
+    {
+      "file": "learning/_posts/en/2026-12-04-absolute.md",
+      "title": "How do you build one number for every base?",
+      "permalink": "/absolute/",
+      "key": "absolute",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "A countable schedule",
+        "What can hide between two successful checkpoints?",
+        "Keeping a viable interval",
+        "A theorem with an explicit discrepancy rate"
+      ],
+      "sources": [
+        {
+          "title": "Aistleitner, Becher, Scheerer and Slaman (2017)",
+          "url": "https://arxiv.org/abs/1707.02628"
+        }
+      ],
+      "sha256": "8ab4331ec776aee02bb1ca704a930a61fc56fb0a871299efef61d2e2c752ba1e"
+    },
+    {
+      "file": "learning/_posts/en/2026-12-04-approximation.md",
+      "title": "What does a long run of zeros reveal?",
+      "permalink": "/approximation/",
+      "key": "approximation",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "Truncation witnesses a good approximation",
+        "An irrational number with almost no ones",
+        "How an approximation theorem enters",
+        "Arbitrarily long runs can coexist with normality"
+      ],
+      "sources": [
+        {
+          "title": "Szüsz and Volkmann (1994), §0.9",
+          "url": "https://doi.org/10.1515/form.1994.6.399"
+        },
+        {
+          "title": "Adamczewski and Bugeaud (2007)",
+          "url": "https://annals.math.princeton.edu/2007/165-2/p04"
+        }
+      ],
+      "sha256": "0e68285c40d7ad0b5db3d8a9b6d826bbadca966bfcc2a58fd9075c165221aa14"
+    },
+    {
+      "file": "learning/_posts/en/2026-12-04-blocks.md",
+      "title": "When do digits share fairly?",
+      "permalink": "/blocks/",
+      "key": "blocks",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "A fair tally with a predictable next digit",
+        "Slide the window one digit at a time",
+        "State the limit before doing the experiment",
+        "Periodic tails run out of possibilities"
+      ],
+      "sources": [
+        {
+          "title": "Bugeaud (2012), Normal numbers",
+          "url": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf"
+        }
+      ],
+      "sha256": "409d16690328bf2e03f762ed7066da50c9b8a7f8898c8267f2a8df007d250f0c"
+    },
+    {
+      "file": "learning/_posts/en/2026-12-04-borel.md",
+      "title": "Why almost every number is normal",
+      "permalink": "/borel/",
+      "key": "borel",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "Uniform points have uniform digit cylinders",
+        "Overlap breaks independence, then spacing restores it",
+        "Recover the full prefix",
+        "A point is different from a measure statement"
+      ],
+      "sources": [
+        {
+          "title": "Borel (1909)",
+          "url": "https://doi.org/10.1007/BF03019651"
+        },
+        {
+          "title": "Bugeaud (2012), Normal numbers",
+          "url": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf"
+        }
+      ],
+      "sha256": "0b1e31a4b886cb342320bc9f39600272bef4534b271f17536fae021604f5649f"
+    },
+    {
+      "file": "learning/_posts/en/2026-12-04-construct.md",
+      "title": "Can you build fair digits by hand?",
+      "permalink": "/construct/",
+      "key": "construct",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "The construction",
+        "Classify windows by their position",
+        "Complete cycles inside an incomplete group",
+        "Compare the error with the whole prefix",
+        "From consecutive integers to primes",
+        "Why a dense selection still works"
+      ],
+      "sources": [
+        {
+          "title": "Champernowne (1933)",
+          "url": "https://doi.org/10.1112/jlms/s1-8.4.254"
+        },
+        {
+          "title": "Copeland and Erdős (1946)",
+          "url": "https://doi.org/10.1090/S0002-9904-1946-08657-7"
+        },
+        {
+          "title": "Hoeffding (1963), Theorem 2",
+          "url": "https://doi.org/10.1080/01621459.1963.10500830"
+        }
+      ],
+      "sha256": "741f5303e2d4cb79d8b54aacd235a7951157717ee7ae7b7fadd6a736fbfb2b98"
+    },
+    {
+      "file": "learning/_posts/en/2026-12-04-digits.md",
+      "title": "What happens after the decimal point?",
+      "permalink": "/digits/",
+      "key": "digits",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "Place value is a choice",
+        "Long division remembers just one remainder",
+        "A repeating tail is also enough for rationality",
+        "From writing digits to moving a point"
+      ],
+      "sources": [
+        {
+          "title": "OpenStax, Precalculus",
+          "url": "https://openstax.org/details/books/precalculus-2e"
+        },
+        {
+          "title": "Bugeaud (2012), Normal numbers",
+          "url": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf"
+        }
+      ],
+      "sha256": "3ac6c06e7caa62362f64d2ad4a312e29ccf38ede262fcf9991ead802c93d84ed"
+    },
+    {
+      "file": "learning/_posts/en/2026-12-04-domination.md",
+      "title": "What if we only know an upper bound?",
+      "permalink": "/domination/",
+      "key": "domination",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "State the common ceiling",
+        "A limit cannot put too much mass on any region",
+        "Invariance identifies the limit",
+        "Why the common multiplier matters"
+      ],
+      "sources": [
+        {
+          "title": "Piatetski–Shapiro (1951), Theorem II",
+          "url": "https://www.mathnet.ru/eng/im3297"
+        },
+        {
+          "title": "Bugeaud (2012), Normal numbers",
+          "url": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf"
+        }
+      ],
+      "sha256": "6900b3b12cc0dbb2e97b771b8ed3804657a2d8dade7a9fe9bb1d9d154a215c1e"
+    },
+    {
+      "file": "learning/_posts/en/2026-12-04-dynamics.md",
+      "title": "Which distributions can an orbit leave behind?",
+      "permalink": "/dynamics/",
+      "key": "dynamics",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "Build a probability measure from a digit shift",
+        "A one-step shift telescopes",
+        "Invariance permits several very different limits",
+        "What could make the conclusion stronger?"
+      ],
+      "sources": [
+        {
+          "title": "Hochman and Shmerkin (2015)",
+          "url": "https://arxiv.org/abs/1302.5792"
+        },
+        {
+          "title": "Bugeaud (2012), Normal numbers",
+          "url": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf"
+        }
+      ],
+      "sha256": "e43dc5cabedcf9108da1c45a6fc0a74b2d3dcc02843058a04221502075caacd5"
+    },
+    {
+      "file": "learning/_posts/en/2026-12-04-information.md",
+      "title": "What would a tiny compressor see?",
+      "permalink": "/information/",
+      "key": "information",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "Surprise, choices, and code lengths",
+        "A balanced digit stream can have low block entropy",
+        "Convergence of entropy and convergence of frequencies",
+        "Finite-state incompressibility has a specific scope"
+      ],
+      "sources": [
+        {
+          "title": "Becher and Heiber (2013)",
+          "url": "https://staff.dc.uba.ar/becher/papers/becher_heiber_tcs2013.pdf"
+        }
+      ],
+      "sha256": "e959ba6a97887a53d7568e4a1a9fb6b8c09d8875a21b6d49d9ac90436c04c001"
+    },
+    {
+      "file": "learning/_posts/en/2026-12-04-open-questions.md",
+      "title": "Which numbers are still mysteries?",
+      "permalink": "/open-questions/",
+      "key": "open-questions",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "Algebraic does not settle the digits",
+        "It is possible to see every word and still be biased",
+        "Which base changes preserve normality?",
+        "Where the transfer stops"
+      ],
+      "sources": [
+        {
+          "title": "Adamczewski and Bugeaud (2007)",
+          "url": "https://annals.math.princeton.edu/2007/165-2/p04"
+        },
+        {
+          "title": "Schmidt (1960)",
+          "url": "https://doi.org/10.2140/pjm.1960.10.661"
+        },
+        {
+          "title": "Bugeaud (2012), Conjectures and open questions",
+          "url": "https://www.cambridge.org/core/books/abs/distribution-modulo-one-and-diophantine-approximation/conjectures-and-open-questions/225A54D22B2100C24FF891184D9D8D8A"
+        }
+      ],
+      "sha256": "2fee26f6a4e47309b425e5b1aea775fdfb72922ff64891d0465c128e41f51394"
+    },
+    {
+      "file": "learning/_posts/en/2026-12-04-pi.md",
+      "title": "Is π normal?",
+      "permalink": "/pi/",
+      "key": "pi",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "What the digits we have can tell us",
+        "Jump ahead in hexadecimal",
+        "A precise Fourier target",
+        "Certify the second hexadecimal digit by hand",
+        "What a Fourier proof would still need",
+        "A different conditional route"
+      ],
+      "sources": [
+        {
+          "title": "Bailey, Borwein and Plouffe (1997)",
+          "url": "https://doi.org/10.1090/S0025-5718-97-00856-9"
+        },
+        {
+          "title": "Bailey and Crandall (2001), Hypothesis A",
+          "url": "https://www.davidhbailey.com/dhbpapers/baicran.pdf"
+        },
+        {
+          "title": "Bailey et al. (2012), empirical study",
+          "url": "https://doi.org/10.1080/10586458.2012.665333"
+        }
+      ],
+      "sha256": "5e4276aa6ed0dae848c5320b877ff4413275f9f343e7249385df71a6fcb15324"
+    },
+    {
+      "file": "learning/_posts/en/2026-12-04-stoneham.md",
+      "title": "An infinite series with fair digits in a chosen base",
+      "permalink": "/stoneham/",
+      "key": "stoneham",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "Build a series with delayed rational terms",
+        "The moving denominator",
+        "Bound incomplete pieces of a cycle",
+        "The same constant has long zero runs in base six"
+      ],
+      "sources": [
+        {
+          "title": "Bailey and Crandall (2002), §4",
+          "url": "https://doi.org/10.1080/10586458.2002.10504704"
+        },
+        {
+          "title": "Bailey and Borwein (2012)",
+          "url": "https://doi.org/10.1007/s11139-012-9417-3"
+        }
+      ],
+      "sha256": "5fa97f4ef43e2e0a2fe12c73f8c4a0bac66661a0664a4fa208b85eef5ac01fc2"
+    },
+    {
+      "file": "learning/_posts/en/2026-12-04-wall.md",
+      "title": "Turn a digit block into an interval",
+      "permalink": "/wall/",
+      "key": "wall",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "Translate a word into a cell",
+        "Advance the point to read later digits",
+        "Refine a grid to recover arbitrary intervals",
+        "What the new formulation buys us"
+      ],
+      "sources": [
+        {
+          "title": "Wall (1949), Berkeley thesis record",
+          "url": "https://math.berkeley.edu/publications/normal-numbers"
+        },
+        {
+          "title": "Maxfield (1953), Theorems 3 and 5",
+          "url": "https://doi.org/10.2140/pjm.1953.3.189"
+        },
+        {
+          "title": "Bugeaud (2012), Normal numbers",
+          "url": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf"
+        }
+      ],
+      "sha256": "4eeeb48be1eeb458fe1f0793da4030aef195fff867b826e7085d8f01ffc683e3"
+    },
+    {
+      "file": "learning/_posts/en/2026-12-04-weyl.md",
+      "title": "What spinning arrows can tell us",
+      "permalink": "/weyl/",
+      "key": "weyl",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "Why use more than one wave?",
+        "Weyl’s criterion",
+        "How continuous functions recover intervals",
+        "An irrational rotation is already enough for cancellation"
+      ],
+      "sources": [
+        {
+          "title": "Weyl (1916)",
+          "url": "https://doi.org/10.1007/BF01475864"
+        }
+      ],
+      "sha256": "ba940f298ce9b5bbeb3a759d8d31ee1b1212f6c25d14095278c7b67eedaf0ba9"
+    },
+    {
+      "file": "learning/_posts/th/2026-12-04-absolute.md",
+      "title": "จะเขียนจำนวนที่ปกติในทุกฐานออกมาสักตัวได้อย่างไร?",
+      "permalink": "/th/absolute/",
+      "key": "absolute",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "จาก “มีอยู่” ไปสู่ “คำนวณหลักถัดไปได้”",
+        "หยุดตอนเลขออกเท่ากันทุกครั้งยังไม่พอ",
+        "ทำอย่างไรให้ยังเหลือจุดที่เลือกต่อได้?",
+        "ตัวอย่างผลที่บอกได้ว่าคลาดเท่าไร"
+      ],
+      "sources": [
+        {
+          "title": "Aistleitner, Becher, Scheerer and Slaman (2017)",
+          "url": "https://arxiv.org/abs/1707.02628"
+        }
+      ],
+      "sha256": "65eb8cd826addba8f79887094660b5464c42a8424488fea3923dcf2a93e8f216"
+    },
+    {
+      "file": "learning/_posts/th/2026-12-04-approximation.md",
+      "title": "ศูนย์ติดกันยาว ๆ บอกอะไรได้บ้าง?",
+      "permalink": "/th/approximation/",
+      "key": "approximation",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "ลองตัด 0.31400007… ที่หลักที่สาม",
+        "ตัวอย่างที่อตรรกยะแต่เกือบทุกหลักเป็นศูนย์",
+        "ใช้ข้อจำกัดการประมาณสกัดช่วงศูนย์",
+        "ลองมองอีกแบบ ศูนย์ติดกันยาวไม่ได้ทำลายความปกติเสมอ"
+      ],
+      "sources": [
+        {
+          "title": "Szüsz and Volkmann (1994), §0.9",
+          "url": "https://doi.org/10.1515/form.1994.6.399"
+        },
+        {
+          "title": "Adamczewski and Bugeaud (2007)",
+          "url": "https://annals.math.princeton.edu/2007/165-2/p04"
+        }
+      ],
+      "sha256": "636934e9206592addc55684dca6359ce7c2153493dd98d5d7d746711b687b6d5"
+    },
+    {
+      "file": "learning/_posts/th/2026-12-04-blocks.md",
+      "title": "ถ้าเลข 0 กับ 1 ออกคนละครึ่ง ถือว่าปกติหรือยัง?",
+      "permalink": "/th/blocks/",
+      "key": "blocks",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "แค่ดูเลขหลักเดียว เราพลาดอะไร?",
+        "วิธีนับที่ให้คู่ข้างกันใช้หลักร่วมกัน",
+        "นิยามเมื่อมีหลักให้ดูไม่สิ้นสุด",
+        "ทำไมจำนวนตรรกยะสอบตกเสมอ?"
+      ],
+      "sources": [
+        {
+          "title": "Bugeaud (2012), Normal numbers",
+          "url": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf"
+        }
+      ],
+      "sha256": "965a945bf8f64d96229d64b4a99c0e48e8c818f025da1fd6e489298e52ca4583"
+    },
+    {
+      "file": "learning/_posts/th/2026-12-04-borel.md",
+      "title": "ทำไมจำนวนจริงเกือบทั้งหมดถึงปกติ?",
+      "permalink": "/th/borel/",
+      "key": "borel",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "สุ่มจุดหนึ่งจุด เท่ากับสุ่มเลขทีละหลักจริงไหม?",
+        "กรอบที่ซ้อนกันทำให้เกิดปัญหาอะไร?",
+        "พิสูจน์สำหรับกลุ่มหนึ่งก่อน แล้วค่อยเก็บให้ครบ",
+        "แล้วเราจับ π ใส่ผลลัพธ์นี้ได้ไหม?"
+      ],
+      "sources": [
+        {
+          "title": "Borel (1909)",
+          "url": "https://doi.org/10.1007/BF03019651"
+        },
+        {
+          "title": "Bugeaud (2012), Normal numbers",
+          "url": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf"
+        }
+      ],
+      "sha256": "4996e57b55336696b905290b84a803b0c6a21ca5f145b8fed2440c1ed407250a"
+    },
+    {
+      "file": "learning/_posts/th/2026-12-04-construct.md",
+      "title": "เอา 1, 2, 3, … มาเขียนติดกัน แล้วได้จำนวนปกติจริงหรือ?",
+      "permalink": "/th/construct/",
+      "key": "construct",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "สร้างทศนิยมจากสมุดจดเลขนับ",
+        "เริ่มจากเลขที่มีจำนวนหลักเท่ากัน",
+        "ถ้าหยุดตรง 1573 จะยังเท่า ๆ กันไหม?",
+        "รวมทุกความยาวแล้วหารด้วย N",
+        "ถ้าเขียนเฉพาะจำนวนเฉพาะล่ะ?",
+        "มีเลขหน้าตาแปลกอยู่มากพอให้เลือกหรือเปล่า?",
+        "เหตุใดความหนาแน่นจึงช่วยแม้หยุดอ่านกลางตัว?"
+      ],
+      "sources": [
+        {
+          "title": "Champernowne (1933)",
+          "url": "https://doi.org/10.1112/jlms/s1-8.4.254"
+        },
+        {
+          "title": "Copeland and Erdős (1946)",
+          "url": "https://doi.org/10.1090/S0002-9904-1946-08657-7"
+        },
+        {
+          "title": "Hoeffding (1963), Theorem 2",
+          "url": "https://doi.org/10.1080/01621459.1963.10500830"
+        }
+      ],
+      "sha256": "df72f72610fab145d9a2c54dc7553923382f8aad7a0cd78afa86bdbcac3c0ac6"
+    },
+    {
+      "file": "learning/_posts/th/2026-12-04-digits.md",
+      "title": "ทำไมเอา 1 หาร 7 แล้วได้ 142857 วนกลับมา?",
+      "permalink": "/th/digits/",
+      "key": "digits",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "ถ้าเปลี่ยนฐาน เลขตัวเดิมหน้าตาเป็นอย่างไร?",
+        "ดูเศษจากการหารยาว",
+        "ทศนิยมซ้ำบอกอะไรเกี่ยวกับตัวจำนวน?",
+        "ขยับจุดหนึ่งครั้ง ตัดเลขหนึ่งหลัก"
+      ],
+      "sources": [
+        {
+          "title": "OpenStax, Precalculus",
+          "url": "https://openstax.org/details/books/precalculus-2e"
+        },
+        {
+          "title": "Bugeaud (2012), Normal numbers",
+          "url": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf"
+        }
+      ],
+      "sha256": "dda647f6b9989209ba17c563da1afbb938ebc1d18c43cd2e8326d2f3e88f4677"
+    },
+    {
+      "file": "learning/_posts/th/2026-12-04-domination.md",
+      "title": "รู้แค่ว่าทุกกลุ่มเลขไม่ออกบ่อยเกินไป พิสูจน์ความปกติได้ไหม?",
+      "permalink": "/th/domination/",
+      "key": "domination",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "เพดานหลวม ๆ ก็พอหรือ?",
+        "ใช้ตารางละเอียดหนีบการกระจาย",
+        "ใช้การเลื่อนวิถีบังคับให้เหลือการแจกแจงเดียว",
+        "เพดานจะเสียความหมายเมื่อไร?"
+      ],
+      "sources": [
+        {
+          "title": "Piatetski–Shapiro (1951), Theorem II",
+          "url": "https://www.mathnet.ru/eng/im3297"
+        },
+        {
+          "title": "Bugeaud (2012), Normal numbers",
+          "url": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf"
+        }
+      ],
+      "sha256": "3638e55353f1be600c303dd4e8bf4cbe3be9801a8bc58dcb62033c4b6e0cbf11"
+    },
+    {
+      "file": "learning/_posts/th/2026-12-04-dynamics.md",
+      "title": "เลื่อนหลักไปเรื่อย ๆ แล้ววิถีจะทิ้งการแจกแจงแบบไหนไว้?",
+      "permalink": "/th/dynamics/",
+      "key": "dynamics",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "ปักหมุดตามตำแหน่งที่วิถีแวะ",
+        "เหตุผลที่เห็นได้จากหมุดแรกกับหมุดสุดท้าย",
+        "ความไม่แปรเปลี่ยนยังเปิดทางเลือกไว้กว้าง",
+        "ถ้าใช้การคูณสองแบบพร้อมกันล่ะ?"
+      ],
+      "sources": [
+        {
+          "title": "Hochman and Shmerkin (2015)",
+          "url": "https://arxiv.org/abs/1302.5792"
+        },
+        {
+          "title": "Bugeaud (2012), Normal numbers",
+          "url": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf"
+        }
+      ],
+      "sha256": "b9c1d8a245ed993259dc28c97101af28196958b864875a52efa98787af6ef39e"
+    },
+    {
+      "file": "learning/_posts/th/2026-12-04-information.md",
+      "title": "เอนโทรปีบอกได้ไหมว่าเลขหลังจุดซ่อนรูปแบบอะไรอยู่?",
+      "permalink": "/th/information/",
+      "key": "information",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "อะไรที่ผู้บีบอัดข้อมูลเห็นเมื่อลองอ่านทีละคู่?",
+        "ทำไมความถี่เท่ากันให้เอนโทรปีสูงสุด?",
+        "เปลี่ยนค่าสูงสุดให้เป็นการทดสอบลิมิต",
+        "โปรแกรมสั้น ๆ ยังสร้างจำนวนปกติได้หรือ?"
+      ],
+      "sources": [
+        {
+          "title": "Becher and Heiber (2013)",
+          "url": "https://staff.dc.uba.ar/becher/papers/becher_heiber_tcs2013.pdf"
+        }
+      ],
+      "sha256": "be47d24fc051811787dcdb3f39e8dcc2106c18419795f6961baf428bb778c7b4"
+    },
+    {
+      "file": "learning/_posts/th/2026-12-04-open-questions.md",
+      "title": "เรารู้จัก √2 มานาน ทำไมยังตอบเรื่องหลักของมันไม่ได้?",
+      "permalink": "/th/open-questions/",
+      "key": "open-questions",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "จากสมการ x² = 2 ไปได้ไกลแค่ไหน?",
+        "ถ้าเจอครบทุกกลุ่ม จะปกติไหม?",
+        "ฐานไหนส่งผลถึงกันได้?",
+        "ถ้าสองฐานไม่มีกำลังร่วมกันล่ะ?"
+      ],
+      "sources": [
+        {
+          "title": "Adamczewski and Bugeaud (2007)",
+          "url": "https://annals.math.princeton.edu/2007/165-2/p04"
+        },
+        {
+          "title": "Schmidt (1960)",
+          "url": "https://doi.org/10.2140/pjm.1960.10.661"
+        },
+        {
+          "title": "Bugeaud (2012), Conjectures and open questions",
+          "url": "https://www.cambridge.org/core/books/abs/distribution-modulo-one-and-diophantine-approximation/conjectures-and-open-questions/225A54D22B2100C24FF891184D9D8D8A"
+        }
+      ],
+      "sha256": "5f01b7a9404f38f5f7cf412989b77522424cc2c48e9f643e6a444f58bae445a0"
+    },
+    {
+      "file": "learning/_posts/th/2026-12-04-pi.md",
+      "title": "สุดท้ายแล้ว เรารู้อะไรเกี่ยวกับหลักของ π?",
+      "permalink": "/th/pi/",
+      "key": "pi",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "เริ่มจากโจทย์ที่นับเองได้",
+        "สูตร BBP กระโดดไปหลักไกล ๆ ได้อย่างไร?",
+        "ลองหาหลักที่สองโดยข้ามหลักแรก",
+        "คำนวณหลักได้แล้ว เหลือผลรวมอะไรให้พิสูจน์?",
+        "อีกแนวทางมองผ่านสมการเวียนเกิด",
+        "ข้อสรุปที่ใช้ได้เมื่อเห็นผลทดลองใหม่"
+      ],
+      "sources": [
+        {
+          "title": "Bailey, Borwein and Plouffe (1997)",
+          "url": "https://doi.org/10.1090/S0025-5718-97-00856-9"
+        },
+        {
+          "title": "Bailey and Crandall (2001), Hypothesis A",
+          "url": "https://www.davidhbailey.com/dhbpapers/baicran.pdf"
+        },
+        {
+          "title": "Bailey et al. (2012), empirical study",
+          "url": "https://doi.org/10.1080/10586458.2012.665333"
+        }
+      ],
+      "sha256": "8390470f39eb1e0022cce6eecd53d24dd2deaafa2c7baf4d487dd28d78adc27d"
+    },
+    {
+      "file": "learning/_posts/th/2026-12-04-stoneham.md",
+      "title": "อนุกรมของสโตนแฮมปกติในฐานสอง แล้วทำไมสอบตกในฐานหก?",
+      "permalink": "/th/stoneham/",
+      "key": "stoneham",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "เอาเศษส่วนไปวางไว้ไกลขึ้นเรื่อย ๆ",
+        "ช่วงหนึ่งของวิถีเกิดจากการหารด้วย 3ʲ",
+        "คาบยาวช่วยแค่ไหน?",
+        "ฐานหกเผยช่วงศูนย์ที่ยาวเกินปกติ"
+      ],
+      "sources": [
+        {
+          "title": "Bailey and Crandall (2002), §4",
+          "url": "https://doi.org/10.1080/10586458.2002.10504704"
+        },
+        {
+          "title": "Bailey and Borwein (2012)",
+          "url": "https://doi.org/10.1007/s11139-012-9417-3"
+        }
+      ],
+      "sha256": "026f0b00341c39ce59a104e5eeef84b9916b463c7290eb497625126e44d8d242"
+    },
+    {
+      "file": "learning/_posts/th/2026-12-04-wall.md",
+      "title": "คู่ 37 ไปอยู่ตรงไหนบนเส้นจำนวน?",
+      "permalink": "/th/wall/",
+      "key": "wall",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "กลุ่มเลขหนึ่งกลุ่มกินพื้นที่เท่าไร?",
+        "การขยับจุดทำให้ตำแหน่งเริ่มต้นกลายเป็นครั้งที่แวะ",
+        "รู้เฉพาะช่วงที่ตรงเส้นแบ่งฐาน b แล้วพอหรือ?",
+        "ทำไมต้องแปลงโจทย์ตั้งแต่แรก?"
+      ],
+      "sources": [
+        {
+          "title": "Wall (1949), Berkeley thesis record",
+          "url": "https://math.berkeley.edu/publications/normal-numbers"
+        },
+        {
+          "title": "Maxfield (1953), Theorems 3 and 5",
+          "url": "https://doi.org/10.2140/pjm.1953.3.189"
+        },
+        {
+          "title": "Bugeaud (2012), Normal numbers",
+          "url": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf"
+        }
+      ],
+      "sha256": "4129515b215290a0caf065b284ba1ee7a722ca55b8329683780b162f1db5082b"
+    },
+    {
+      "file": "learning/_posts/th/2026-12-04-weyl.md",
+      "title": "ถ้าให้ทุกจุดเป็นลูกศร จะดูออกไหมว่ากระจายทั่ววงกลม?",
+      "permalink": "/th/weyl/",
+      "key": "weyl",
+      "missing": [
+        "topic_id",
+        "knowledge_status",
+        "prerequisites",
+        "track"
+      ],
+      "heads": [
+        "การหักล้างครั้งเดียวอาจหลอกเรา",
+        "เกณฑ์ที่ต้องตรวจทุกความถี่",
+        "จากคลื่นกลับไปหาความถี่ของช่วง",
+        "กรณีที่ทำผลรวมได้ด้วยมือ"
+      ],
+      "sources": [
+        {
+          "title": "Weyl (1916)",
+          "url": "https://doi.org/10.1007/BF01475864"
+        }
+      ],
+      "sha256": "ceb575b69ee7075383aaecc2cbed16091eb0e9c95bddd5851a81de96c5aa74e7"
+    }
+  ]
+}

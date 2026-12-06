@@ -1,0 +1,38 @@
+title: Normality Notes
+url: ""
+baseurl: ""
+timezone: Asia/Bangkok
+encoding: utf-8
+markdown: kramdown
+kramdown:
+  input: Kramdown
+  math_engine: mathjax
+strict_front_matter: true
+permalink: /:title/
+plugins: []
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      edition: rewritten
+      lang: en
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - BLOG_TODOS.md
+  - LOGS.md
+  - READING-TODO.md
+  - PILOT.md
+  - content
+  - templates
+  - tests
+  - vendor
+  - build.py
+  - art.py
+  - check.py
+  - check_jekyll.py
+  - __pycache__
+  - .bundle

@@ -1,0 +1,6 @@
+/_site/
+/__pycache__/
+/.jekyll-cache/
+/.jekyll-metadata
+/.bundle/
+/vendor/

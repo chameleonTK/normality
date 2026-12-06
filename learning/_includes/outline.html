@@ -1,0 +1,4 @@
+<ol>{% for section in page.sections %}<li><a href="#{{ section.id }}">{{ section.title | escape }}</a></li>{% endfor %}
+{% if page.question %}<li><a href="#checkpoint">{{ t.try }}</a></li>{% endif %}
+{% if page.sources.size > 0 %}<li><a href="#sources">{{ t.sources }}</a></li>{% endif %}</ol>
+{% if page.related.size > 0 %}<p class="category">{{ t.related }}</p><ul>{% for key in page.related %}{% assign related_post = site.posts | where: 'lang', page.lang | where: 'translation_key', key | first %}{% if related_post %}<li><a href="{{ related_post.url | relative_url }}">{{ related_post.title | escape }}</a></li>{% endif %}{% endfor %}</ul>{% endif %}

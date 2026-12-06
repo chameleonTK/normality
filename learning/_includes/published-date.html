@@ -1,0 +1,2 @@
+{% assign date_month = include.date | date: '%-m' | minus: 1 %}
+<time class="published" datetime="{{ include.date | date_to_xmlschema }}">{{ t.published }} {{ include.date | date: '%-d' }} {{ t.months[date_month] }} {{ include.date | date: '%Y' }}</time>

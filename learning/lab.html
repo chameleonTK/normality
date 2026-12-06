@@ -1,0 +1,23 @@
+---
+layout: "default"
+lang: "en"
+translation_key: "lab"
+permalink: "/lab/"
+title: "Digit lab"
+description: "Count overlapping blocks in a finite digit sample. Compare the observed proportions with the target b⁻ᵏ for normality in base b."
+lab: true
+---
+<main id="main" class="wrap trail"><a class="breadcrumb" href="{{ '/' | relative_url }}#reading">Reading path</a>
+<h1>Digit lab</h1><p class="lede">Count overlapping blocks in a finite digit sample. Compare the observed proportions with the target b⁻ᵏ for normality in base b.</p><noscript><p>Enable JavaScript to run the digit counter.</p></noscript>
+<form id="lab-form" class="lab-form" hidden>
+<label><span>Sample</span><select id="preset"><option value="alternating">Alternating binary</option><option value="champernowne">Champernowne in decimal</option><option value="sample_pi">First 50 decimal digits of π</option><option value="custom">Custom digits</option></select></label>
+<label><span>Base</span><select id="base"><option>2</option><option>10</option><option>16</option></select></label>
+<label><span>Block length</span><select id="length"><option>1</option><option selected>2</option><option>3</option></select></label>
+<label class="wide"><span>Digits after the point</span><small id="hint">Use 0–9 and, in base 16, A–F. Spaces are allowed.</small>
+<textarea id="digits" aria-describedby="hint" maxlength="12000" spellcheck="false" autocapitalize="off"></textarea></label>
+<button class="wide" type="submit">Count blocks</button></form>
+<p id="notice" role="status" aria-live="polite" aria-atomic="true"></p>
+<table id="counts" hidden><caption>Count blocks</caption>
+<thead><tr><th scope="col">Block</th><th scope="col">Count</th>
+<th scope="col">Observed</th><th scope="col">Target</th></tr></thead><tbody></tbody></table>
+<p>A finite sample can illustrate the definition. Establishing normality requires the limit for every fixed block.</p><a href="{{ '/' | relative_url }}#reading">Continue reading</a></main>
