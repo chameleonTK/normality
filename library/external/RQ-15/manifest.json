@@ -1,0 +1,23 @@
+{
+  "audit": "RQ-15",
+  "files": [
+    {
+      "file": "NormalNumber-9097e2f9.lean",
+      "kind": "exact raw pinned Lean source",
+      "source_url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjecturesForMathlib/NumberTheory/NormalNumber.lean",
+      "access_date": "2026-12-02",
+      "timezone": "Asia/Bangkok",
+      "bytes": 4896,
+      "sha256": "21cbf0d1322ce4c2e34a130fa71ee901344aa7df38ae748d7bbbaddf1a75a22e"
+    },
+    {
+      "file": "web-evidence.md",
+      "kind": "bounded audit extract; not raw page bytes",
+      "source_url": null,
+      "access_date": "2026-12-02",
+      "timezone": "Asia/Bangkok",
+      "bytes": 2800,
+      "sha256": "cae833a615252f33ce36bf518322e4f3b74996312eae12463b86f38671cc77b2"
+    }
+  ]
+}

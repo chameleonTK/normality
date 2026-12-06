@@ -1,8 +1,50 @@
 import Normality.Definitions
+import Normality.PrefixStability
+import Normality.EditBounds
+import Normality.EditDensity
+import Normality.OrbitMeasures
+import Normality.Radix
+import Normality.PerturbedOrbit
+import Normality.RadixWords
+import Normality.Wall
+import Normality.RationalOrbits
+import Normality.FourierCharacters
+import Normality.BBP
+import Normality.BBPOrbit
+import Normality.FiniteAttractors
+import Normality.Compatibility
+import Normality.OneSided
+import Normality.PrefixMarginals
+import Normality.CircleIntervals
+import Normality.FourierLimits
+import Normality.BBPResidues
+import Normality.EndpointVisits
+import Normality.RadixEndpointApproximation
+import Normality.BBPEndpointArithmetic
+import Normality.BBPFourier
+import Normality.FinitePrefix
+import Normality.ZeroRuns
+import Normality.PairedSeries
+import Normality.BellardPairs
+import Normality.LongPeriods
+import Normality.FourierLags
+import Normality.RectangleAverages
+import Normality.RectangleMeasures
+import Normality.HotSpotControls
+import Normality.Borel
+import Normality.BlockEntropy
+import Normality.BasePowers
+import Normality.RationalAffine
+import Normality.HotSpot
+import Normality.GroupedDigits
+import Normality.PrefixInterpolation
+import Normality.LongCriterion
+import Normality.LongCounterexample
+import Normality.Concatenation
+import Normality.ConcatenationGrowth
+import Normality.ClassicalConcatenation
+import Normality.StonehamBaseSix
 
 /-!
 Root module for the Normality formalization library.
-
-The first imported module contains definitions only; theorem formalization is
-added incrementally after each declaration compiles successfully.
 -/

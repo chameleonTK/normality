@@ -1,0 +1,10 @@
+WIKI-SYNC-01 local verification — 6 December 2026 (Asia/Bangkok)
+Wiki Markdown files: 17 (16 subjects + guide)
+Wiki local link occurrences: 242; audit local link occurrences: 6
+Bibliography IDs: 89; theorem ledger rows: 60; Lean-verified ledger rows: 40
+Saved T14 evidence: 9,102-job root build; five axiom outputs use only propext, Classical.choice, Quot.sound.
+Experiment reproduction: python3 research/experiments/rq11_exact.py --digits 512 --output /tmp/normality-rq11-results-512.json
+PASS: fresh JSON exactly equals saved JSON, including all seven digit hashes, metrics and metadata.
+PASS: git diff --check for wiki, README.md, CONTINUE.md and research/LOG.md.
+No fresh Lean build or external retrieval performed; saved evidence only.
+PASS: local targets, Markdown heading anchors and explicit bibliography/ledger IDs resolve.

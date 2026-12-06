@@ -826,3 +826,15 @@ floor+1)^2$ for $N\ge2$. This provides a logarithm-free route to the uniform len
 - The finite scaled truncation is integral. A geometric tail majorant gives a strict base-six cylinder bound at \(9\cdot3^n\), so all \(3^n\) canonical digits in the run are zero. The exact difference of the zero counts at \(10\cdot3^n\) and \(9\cdot3^n\) contradicts the simple-normality limit.
 - The pinned module build passed 9,059 jobs, the integrated build passed 9,102 jobs, and all five public theorem axiom checks list only standard Lean foundations. Self-audit and exact finite controls are recorded. The separate AI reviewer was unavailable due to the workspace credit limit. [Proof and evidence](notes/LEAN-03-stoneham-base-six.md).
 - The coverage is 40 verified ledger rows and 15 established or derived rows awaiting formalization. T13 remains the construction-base Stoneham normality task.
+
+## 2026-12-06 · T13 opened
+
+- **Scope:** construction-base normality of the Stoneham series for fixed coprime integers (b,cge2). Follow the local RQ-01 reconstruction and Bailey–Crandall R11, Corollary 4.9(i). The T14 base-six result concerns a different base.
+- **Starting status:** the radix and Weyl interfaces are verified. The Stoneham series, phase comparison, order estimates, incomplete exponential sums and arbitrary-prefix assembly are not yet available as an integrated Lean proof. Start with the order estimate and its prime-power argument. Keep each nonzero integer frequency fixed before taking a limit.
+
+## 2026-12-06 · WIKI-SYNC-01 completed locally
+
+- Reconciled all sixteen wiki subject pages with the current local bibliography, ledger, coverage and linked research records. Added a [wiki guide and subject/source map](../wiki/README.md), linked it from the project home and recorded the [scope audit](notes/WIKI-SYNC-01-audit.md). Existing mathematical and editorial records were preserved.
+- Incorporated the concurrent T14 acceptance: the dated wiki snapshot now reflects 40 verified ledger rows, 15 established/derived pending and five open/candidate rows. T13/T38 and π-specific cancellation, endpoint bounds and independent-base transfers retain their open gates. No new theorem or proof-status change arose from the synchronization.
+- Separate read-only scope review identified finite-state proof-reconstruction wording and an inherited anchor error; both were corrected. All 242 local wiki link occurrences across 17 Markdown files, six audit links and explicit source/theorem IDs resolve. The seven-control 512-digit experiment reproduced the saved JSON exactly; whitespace checks passed. [Check record](checks/WIKI-SYNC-01-checks.txt).
+- Read saved build/axiom evidence; no fresh Lean build, external retrieval, upload or publication was performed. CONTINUE.md records the completed task; mathematical work continues under the existing T13/LEAN-03/RQ-14/RQ-15.03 owners.
