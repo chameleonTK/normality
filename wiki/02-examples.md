@@ -1,6 +1,6 @@
 # 02 · Examples, counterexamples and logical implications
 
-[Home](../README.md) · [Foundations](01-foundations.md)
+[Home](../README.md) · [Wiki guide](README.md) · [Foundations](01-foundations.md)
 
 **Status: established examples; elementary proofs unless marked otherwise.**
 
@@ -34,5 +34,11 @@ Algorithmic randomness is stronger than absolute normality; see [12](12-informat
 ## Finite-prefix impossibility
 
 Every finite prefix can be continued by all zeros (rational), a balanced periodic cycle (simply normal only), or a normal tail. For a normal tail y, prefixing m digits gives $x=(a+y)/b^m$ and preserves base-b normality by a shift. There are also absolutely normal numbers in every nonempty interval by Borel's theorem. Thus finite observations alone cannot decide normality.
+
+## Verification and source boundaries
+
+Rational nonnormality is Lean-verified as T01, finite-prefix invariance as T50, and Champernowne and Copeland–Erdős in their respective construction bases as T10/T11. For every finite prescribed set of positive exponents, T35 also constructs a rational simply normal in each corresponding power of one base; no finite list of such tests forces full normality. [Rational proof](../research/notes/LEAN-03-wall-rational.md) · [Prefix proof](../research/notes/LEAN-prefix-and-radix.md) · [Classical constructions](../research/notes/LEAN-03-classical-concatenation.md) · [Finite-power control](../research/notes/LEAN-03-long-and-prefix-interpolation.md)
+
+Stoneham's base-six failure of simple normality is now Lean-verified as T14; its positive construction-base normality proof T13 remains unformalized. See [07](07-arithmetic-series.md). The bibliography also retains claims about $\sqrt2$ in Carella, Uberti and Isaac (R43–R44, R61–R63). These are **externally reported** claims pending proof assessment here. The **source-checked** Stephan preprint (R60) refutes the TU condition used in Isaac's 2006/2011 route; this does not settle every later revision. The [dated literature audit](../research/notes/RQ-00-literature-audit.md) preserves these distinctions and leaves the classical normality questions open.
 
 Sources: [R02, R03, R06, R07, R11, R15, R22](../library/REFERENCES.md).

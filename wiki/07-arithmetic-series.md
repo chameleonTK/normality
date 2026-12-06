@@ -1,6 +1,6 @@
 # 07 · Arithmetic series and Stoneham numbers
 
-[Home](../README.md) · [π-specific series](15-pi.md)
+[Home](../README.md) · [Wiki guide](README.md) · [π-specific series](15-pi.md)
 
 **Established theorem; mechanism sketch and candidate research directions.**
 
@@ -8,13 +8,17 @@ For coprime integers b,c>1, define the Stoneham number
 
 $$\alpha_{b,c}=\sum_{j\ge1}\frac{1}{c^j b^{c^j}}.$$
 
-Stoneham (1973) proved normality for particular parameter families; Bailey–Crandall (2002) proved b-normality for all coprime b,c>1. The special case $\alpha_{2,3}$ is binary normal but not base-6 normal. See R11–R12 and the [RQ-01 reconstruction](../research/notes/RQ-01-Stoneham.md) for the incomplete modular sums, tail comparison and base-six zero run. This gives a concrete series whose digits are not specified by a direct concatenation rule.
+Stoneham (1973) proved normality for particular parameter families; Bailey–Crandall (2002) proved b-normality for all coprime b,c>1. The special case $\alpha_{2,3}$ is binary normal but not base-6 normal. See R11–R12 and the [RQ-01 reconstruction](../research/notes/RQ-01-Stoneham.md) for the incomplete modular sums, tail comparison and base-six zero run. This gives a concrete series whose digits are not specified by a direct concatenation rule. [T14 verifies the base-six obstruction in Lean](../research/notes/LEAN-03-stoneham-base-six.md), including failure of the single-digit frequency limit.
+
+**Verification scope · 6 December 2026:** T14 now has a saved pinned root build and axiom audit. Construction-base Stoneham normality (T13) and the restricted series criterion (T38) retain their text reconstructions and await formalization. The base-six obstruction does not formalize either positive normality result. [Current ledger](../research/THEOREM-LEDGER.md) · [Coverage](../research/notes/LEAN-COVERAGE.md)
 
 ## Modular arithmetic prerequisite
 
 For reduced $p/q$ with $\gcd(b,q)=1$, long division visits the residues $p b^j\bmod q$ and has exact period $\operatorname{ord}_q(b)$. A fixed length-$k$ word, represented by $a\in[0,b^k)$, occurs at remainder $r$ exactly when $aq/b^k\le r<(a+1)q/b^k$. Thus a full-period digit count is an interval count on the coset $p\langle b\rangle$; a partial-period count requires a separate incomplete-orbit estimate.
 
 If $q$ is prime and $b$ is a primitive root, the period visits every nonzero residue and each fixed word occurs $q/b^k+O(1)$ times in a complete cycle. More generally, when $b$ generates all units modulo a fixed-prime power $q=\ell^u$, interval counts of units give the same limiting complete-period frequency. These conclusions do not control arbitrary initial segments of the orbit. Nor does order growth alone imply balance: for $q=b^m-1$, $1/q=0.00\ldots01$ with period $m$ and only one digit $1$ per period. The exact formulas, hypotheses, partial-period gap, and Stoneham comparison are recorded in [RQ-05](../research/notes/RQ-05-denominators.md).
+
+T52 verifies the least period $m$ of the family $1/(b^m-1)$ and the normalized digit-1 discrepancy $1/b$ at cutoff $m-1$. Thus a growing period does not guarantee small discrepancy at an initial cutoff of comparable size. [Lean counterexample](../research/notes/LEAN-prefix-and-radix.md#den-01--long-periods-with-biased-initial-digits)
 
 ## Series mechanism
 
@@ -42,4 +46,10 @@ This is a criterion for a restricted subfamily of $F$, not for arbitrary $u_j,q_
 
 Korobov-type constants and broader rational-series constructions are further literature targets; exact theorem statements have not yet been reconstructed in this wiki.
 
-Sources: [R02, R11, R12, R53](../library/REFERENCES.md). See [RQ-04](../research/notes/RQ-04-series-criterion.md). The next related task is RQ-05.
+## Sums of Stoneham constants
+
+**Externally reported:** R74 is an AI-authored repository preprint, pinned at revision `f4d3d1f01d00c57425c684409849053e58e42261`, claiming $\alpha_{b,c}+\alpha_{b,d}$ is $b$-normal whenever $b,c,d\ge2$ and $\gcd(b,c)=\gcd(b,d)=1$. Its displayed text received a separate AI audit; no local source snapshot or independent Lean build was obtained, and this is not specialist validation. The [RQ-12 record](../research/notes/RQ-12-candidate-theorem.md) preserves the report and its limitations. It is not promoted to a verified local theorem.
+
+**Proposed:** T39 asks about fixed finite sums $\sum_{i=1}^r u_i\alpha_{b,c_i}$ for $r\ge3$, positive integer weights and each $c_i$ coprime to $b$. The reduced-denominator survival estimate for weighted truncations remains missing. Normal numbers are not closed under addition; the individual summand theorems do not supply this estimate. Kano's one-series theorem and Vandehey's incomplete-sum results (R75–R76) are background with separate hypotheses.
+
+Sources: [R02, R11–R12, R45, R53, R74–R76](../library/REFERENCES.md). RQ-04/RQ-05 met their reconstruction or obstruction gates; arbitrary-denominator incomplete sums and carry control remain open. Their documented gaps carry into RQ-12 and the [π roadmap](../research/notes/RQ-14-pi-normality-roadmap.md).

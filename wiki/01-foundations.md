@@ -1,6 +1,6 @@
 # 01 · Foundations and notation
 
-[Home](../README.md) · [Next: examples](02-examples.md)
+[Home](../README.md) · [Wiki guide](README.md) · [Next: examples](02-examples.md)
 
 **Status: established definitions; elementary derivations.**
 
@@ -24,6 +24,14 @@ This convention may use the next $k-1$ digits beyond a prefix of length $N$. Cou
 
 For example, a decimal-normal number has limiting frequencies 0.1 for `7`, 0.01 for `37`, and 0.001 for `000`. The order of quantifiers is essential: choose any fixed word and then let N grow.
 
+## Quantifiers and local conventions
+
+For fixed $b$ and $x$, normality means that for every $k\ge1$, every word $w$ of length $k$, and every $\varepsilon>0$, there is $N_0(b,x,k,w,\varepsilon)$ such that $|C_w(N)/N-b^{-k}|<\varepsilon$ for every $N\ge N_0$. The threshold need not be uniform in the length or tolerance. Its negation requires one fixed word and one fixed positive gap occurring at arbitrarily large cutoffs; changing the word with the cutoff does not suffice. [Quantifier audit](../research/notes/FND-12-quantifier-order-audit.md) · [Disproof audit](../research/notes/FND-15-disproving-normality-audit.md)
+
+Lean verifies the canonical digit shift and floor identities (T43), the word/interval count equality (T44), and equivalence with the exact pinned Formal Conjectures definition (T46). The last bridge explicitly assumes $b\ge2$ and treats the upstream empty word. It imports no normality conjecture. [Radix proof record](../research/notes/RQ-14-radix-word-counts.md) · [Compatibility and source revision](../research/notes/RQ-15-compatibility.md)
+
+The counting-endpoint difference above is $O_k(1)$ and hence $o(N)$ for fixed $k$. These notations describe an eventual bound and a ratio limit, respectively; they give no uniformity in growing $k$. The [counting-error audit](../research/notes/FND-09-counting-errors-audit.md) uses the local MIT asymptotics source R89.
+
 ## Exercises
 
 1. Convert $5/8$ to binary using successive multiplication by 2. Answer: 0.101.
@@ -32,4 +40,4 @@ For example, a decimal-normal number has limiting frequencies 0.1 for `7`, 0.01 
 
 ## Sources
 
-[R01, R02, R03](../library/REFERENCES.md). The Wikipedia article is an orientation source, not the authority for advanced proof claims.
+[R01, R02, R03, R83, R89](../library/REFERENCES.md). The Wikipedia article is an orientation source, not the authority for advanced proof claims.

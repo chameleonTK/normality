@@ -1,8 +1,8 @@
 # 06 · Concatenation constructions
 
-[Home](../README.md) · [Next: arithmetic series](07-arithmetic-series.md)
+[Home](../README.md) · [Wiki guide](README.md) · [Next: arithmetic series](07-arithmetic-series.md)
 
-**Established theorems; see linked RQ-01 note for a detailed local reconstruction and its audit limits.**
+**Lean-verified locally:** [T36 concatenation criterion](../research/notes/LEAN-03-concatenation.md) and [T11/T10 Copeland–Erdős and Champernowne](../research/notes/LEAN-03-classical-concatenation.md).
 
 ## Champernowne (1933)
 
@@ -12,7 +12,7 @@ Concatenate positive integers in base b: $C_b=0.(1)_b(2)_b(3)_b\cdots$. This is 
 
 For a strictly increasing positive integer sequence $a_1,a_2,\ldots$ with counting function $A(X)$, assume that for each $\theta<1$, $A(X)\ge X^\theta$ for all sufficiently large X. Its concatenation in base b is b-normal. The prime number theorem gives $A(X)\sim X/\log X$ for primes, so their concatenation is normal.
 
-Proof idea: for fixed k, word w, and ε, count m-digit strings with internal frequency deviating by ε. Partition possible starts into k residue classes; within each class windows are disjoint, so Hoeffding's inequality gives at most $2k b^{(1−δ)m}$ exceptional strings for a positive δ depending on the fixed parameters. Choose $1−δ<γ<θ<1$; exceptional selected digit length is negligible relative to total selected digit length. At most k starts per concatenation boundary are affected, and the unfinished last integer contributes $O(\log n)$ digits against a preceding prefix of length at least order $n\log n$. The detailed proof gives all-prefix control in [RQ-01 proof records](../research/notes/RQ-01-proof-reconstructions.md#6-copeland-e%C5%93rds-theorem).
+Proof idea: for fixed k, word w, and ε, count m-digit strings with internal frequency deviating by ε. Partition possible starts into k residue classes; within each class windows are disjoint, so Hoeffding's inequality gives at most $2k b^{(1−δ)m}$ exceptional strings for a positive δ depending on the fixed parameters. Choose $1−δ<γ<θ<1$; exceptional selected digit length is negligible relative to total selected digit length. At most k starts per concatenation boundary are affected, and the unfinished last integer contributes $O(\log n)$ digits against a preceding prefix of length at least order $n\log n$. The detailed proof gives all-prefix control in [RQ-01 proof records](../research/notes/RQ-01-proof-reconstructions.md#6-copelanderd%C5%91s-theorem).
 
 **Limitation control:** one fixed power-counting bound is insufficient. For example, select base-10 words of length m with leading digit 1, about m/2 forced zeroes, and a free suffix. This yields $A(X)\asymp X^{1/2}$ but the concatenation's lower zero frequency is at least 1/2. Shiokawa (1974), Theorem p. 273 and proof pp. 274–275, constructs a nonnormal concatenation for every fixed integer base $g\ge 2$ and each fixed $0<\theta<1$ with $X^\theta<A(X)<g^2X^\theta$ for all sufficiently large $X$.
 
@@ -30,12 +30,16 @@ and the same aggregate estimate for $n^2+n$. Equivalently, after subtracting $b^
 
 A global counting lower bound is not necessary when selected numerals are individually typical often enough. For a fixed base and fixed word, if the selected sequence has polynomial growth in its index and the indices whose numerals have atypical internal frequency have density zero, then the concatenation is normal. The proof weights bad terms by their $O(\log n)$ digit lengths against total digit length $\gg n\log n$, then controls joins and the unfinished term. This is a local specialization of the Copeland–Erdős/Pollack–Vandehey method, not a novelty claim; the precise statement and proof are in [RQ-02](../research/notes/RQ-02-counting.md).
 
+The verified T36 theorem assumes a strictly increasing sequence of positive integers, an eventual polynomial upper bound in its index, and density-zero atypical indices for every fixed word and every positive tolerance. It controls every digit prefix. T11 then independently proves the required numeral concentration and selected-index density limit; T10 uses consecutive positive integers. The canonical-digit bridge transfers symbolic normality to the encoded real. [T36 scope and evidence](../research/notes/LEAN-03-concatenation.md) · [T11/T10 scope and evidence](../research/notes/LEAN-03-classical-concatenation.md)
+
+These local proofs do not reproduce the Prove2Me proofs. The related pinned R90 archive was source-checked for binary de Bruijn concatenation and concentration, without an external build; its hypotheses differ from T36. Exact external reproduction remains RQ-15.03. [Source comparison](../research/notes/RQ-15-external-audit.md#related-public-source--6-december-2026)
+
 ## Arithmetic functions
 
 Further constructions use arithmetic functions, including Euler's totient and sum-of-divisors functions. The exact permitted functions, multiplicities and ordering must be obtained from the respective paper; it is not valid to assume every arithmetic function produces a normal concatenation.
 
-The full fixed-word concentration argument, density comparison, concatenation-boundary estimate, and interpolation inside the final integer are recorded in [RQ-01 proof records](../research/notes/RQ-01-proof-reconstructions.md#6-copeland-erd%C5%91s-theorem). The Champernowne result is derived as the sequence $a_n=n$ case of that theorem; this does not claim to reproduce Champernowne's original proof. The accessible Copeland–Erdős paper itself outlines part of the block-length extension, which the local proof supplies.
+The full fixed-word concentration argument, density comparison, concatenation-boundary estimate, and interpolation inside the final integer are recorded in [RQ-01 proof records](../research/notes/RQ-01-proof-reconstructions.md#6-copelanderd%C5%91s-theorem). The Champernowne result is derived as the sequence $a_n=n$ case of that theorem; this does not claim to reproduce Champernowne's original proof. The accessible Copeland–Erdős paper itself outlines part of the block-length extension, which the local proof supplies.
 
 **Research transfer:** characterize which counting, concentration and local digit estimates are sufficient for arbitrary prefixes. See RQ-02 and RQ-03 in [agent backlog](../research/AGENT-TODO.md).
 
-Sources: [R02, R06, R07, R08, R25](../library/REFERENCES.md).
+Sources: [R02, R06–R08, R25, R38–R39, R52, R54, R90](../library/REFERENCES.md). The polynomial theorems T12/T37 and sparse-count counterexample T34 retain their text/source status; the T10/T11 verification does not formalize them.
