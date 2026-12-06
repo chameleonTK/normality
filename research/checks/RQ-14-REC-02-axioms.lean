@@ -1,0 +1,11 @@
+import Normality
+
+#print axioms Normality.ApproachesFiniteSet
+#print axioms Normality.ApproachesFiniteSet.of_tendsto_dist
+#print axioms Normality.dist_nsmul_circle_eq_of_small
+#print axioms Normality.circleMul_eventually_mem_of_approaches_finite
+#print axioms Normality.exists_ratCast_of_circleMul_approachesFiniteSet
+#print axioms Normality.exists_ratCast_of_forcedCircleOrbit_approachesFiniteSet
+#print axioms Normality.not_bbp_forcedCircleOrbit_approachesFiniteSet
+#print axioms Normality.isNormalReal_pi_base16_of_bbp_dichotomy
+#print axioms Normality.exists_occursAt_radixDigits_of_denseRange

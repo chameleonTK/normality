@@ -1,6 +1,8 @@
 # RQ-05 — Denominators, rational periods, and digit counts
 
-**Status:** partial, with the exact rational-period reduction, several full-period cases, and a fixed-frequency partial-orbit bound for $q=c^j$ established in RQ-01. Extending incomplete-orbit control to useful denominator sequences beyond fixed powers remains open. No normality criterion for arbitrary denominator sequences is claimed.
+The least return and precise digit-1 discrepancy for the family $q=b^m-1$ are [Lean-verified as T52](LEAN-prefix-and-radix.md#den-01--long-periods-with-biased-initial-digits).
+
+**Status:** complete at the stated obstruction gate. The exact rational-period reduction and several full-period cases are proved, and the fixed-frequency partial-orbit bound for $q=c^j$ is established in RQ-01. A precise varying-modulus counterexample shows that long period alone cannot imply even sublinear partial discrepancy. Extending cancellation to a useful varying-modulus family remains open; no normality criterion for arbitrary denominator sequences is claimed.
 
 ## 1. Fixed parameters and the remainder orbit
 
@@ -88,6 +90,13 @@ Certainly $b^m\equiv1\pmod q$; for $0<d<m$, $0<b^d-1<q$, so no smaller positive 
 \]
 whose period has only one digit $1$ and $m-1$ zeros. As $m\to\infty$, the period grows without bound while the period frequency of digit $1$ tends to zero. This refutes any inference from large multiplicative order alone to balanced digits, much less normality. It is a family of rational periodic expansions, so none of its members is normal.
 
+The same example gives an explicit incomplete-prefix obstruction. Number the digit-start residues from $j=0$. For the one-letter word $w=(1)$, the first $J=m-1$ starts contain no occurrence, so
+\[
+D_{(1)}(b^m-1;m-1)=-\frac{m-1}{b},\qquad
+\frac{|D_{(1)}(b^m-1;m-1)|}{m-1}=\frac1b.
+\]
+Thus no estimate $D_w(q;J)=o(J)$ can hold uniformly over all coprime varying moduli $q$ and all $J\le\operatorname{ord}_q(b)$, even for the fixed base $b$, fixed word $(1)$, and numerator $p=1$. This is an obstruction to a modulus-uniform theorem, not a claim that every varying-modulus sequence fails cancellation; a useful restricted family still requires its own arithmetic hypotheses.
+
 ## 5. Stoneham comparison: base $2$ and base $6$
 
 For $\alpha_{2,3}=\sum_{j\ge1}(3^j2^{3^j})^{-1}$, Bailey–Crandall’s theorem gives normality in base $2$; see R11, Corollary 4.9(i), and the all-prefix reconstruction in [RQ-01](RQ-01-Stoneham.md). The modular orders $\operatorname{ord}_{3^j}(2)=2\cdot3^{j-1}$ are relevant, but the proof also requires fixed-frequency incomplete-orbit cancellation and a tail comparison for every prefix.
@@ -106,7 +115,7 @@ The exact transferable reduction established here is:
 
 > For fixed $b,k,w$, counts of $w$ in a reduced rational expansion with denominator coprime to $b$ are interval counts of the multiplicative orbit $p\langle b\rangle$ modulo $q$. A complete-period estimate follows from a residue-distribution estimate for that orbit; a statement about arbitrary prefixes requires a separate incomplete-orbit estimate.
 
-For fixed powers $q=c^j$ with $c$ coprime to $b$, the RQ-01 Stoneham reconstruction already supplies a nontrivial fixed-frequency estimate uniform over every partial length; Bailey–Crandall’s Theorem 4.6 is the published source-level counterpart under an explicit gcd hypothesis. These estimates underpin the known series result in RQ-04. The remaining RQ-05 question is whether one can extend such control to a useful denominator family beyond fixed powers (for example, a varying prime or composite sequence), or prove a precise obstruction. A sequence of rational approximants still needs estimates at every actual cutoff and a tail/carry comparison before it can yield normality of a limit. The prime/primitive-root full-period counts and rational examples do not supply that extension.
+For fixed powers $q=c^j$ with $c$ coprime to $b$, the RQ-01 Stoneham reconstruction already supplies a nontrivial fixed-frequency estimate uniform over every partial length; Bailey–Crandall’s Theorem 4.6 is the published source-level counterpart under an explicit gcd hypothesis. These estimates underpin the known series result in RQ-04. The obstruction gate is met: the family above proves that no modulus-uniform all-partial-length cancellation estimate follows from period growth alone. A positive result for a restricted varying-modulus family remains open. A sequence of rational approximants still needs estimates at every actual cutoff and a tail/carry comparison before it can yield normality of a limit. The prime/primitive-root full-period counts and rational examples do not supply that extension.
 
 ## 7. Self-audit and source scope
 

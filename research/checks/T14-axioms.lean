@@ -1,0 +1,7 @@
+import Normality
+
+#print axioms Normality.summable_stoneham23Term
+#print axioms Normality.radixOrbit_stoneham23_baseSix_lt
+#print axioms Normality.radixDigits_stoneham23_baseSix_zero
+#print axioms Normality.not_isSimplyNormalReal_stoneham23_baseSix
+#print axioms Normality.not_isNormalReal_stoneham23_baseSix

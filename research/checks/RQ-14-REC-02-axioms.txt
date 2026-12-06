@@ -1,0 +1,11 @@
+'Normality.ApproachesFiniteSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.ApproachesFiniteSet.of_tendsto_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.dist_nsmul_circle_eq_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.circleMul_eventually_mem_of_approaches_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_ratCast_of_circleMul_approachesFiniteSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_ratCast_of_forcedCircleOrbit_approachesFiniteSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Normality.not_bbp_forcedCircleOrbit_approachesFiniteSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isNormalReal_pi_base16_of_bbp_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_occursAt_radixDigits_of_denseRange' depends on axioms: [propext, Classical.choice, Quot.sound]

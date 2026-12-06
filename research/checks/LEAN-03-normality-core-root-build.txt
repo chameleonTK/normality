@@ -1,0 +1,8 @@
+✔ [9083/9090] Built Normality.OrbitDomination (28s)
+✔ [9084/9090] Built Normality.Borel (28s)
+✔ [9085/9090] Built Normality.BasePowers (11s)
+✔ [9086/9090] Built Normality.GridDomination (12s)
+✔ [9087/9090] Built Normality.RationalAffine (5.6s)
+✔ [9088/9090] Built Normality.HotSpot (5.7s)
+✔ [9089/9090] Built Normality (128s)
+Build completed successfully (9090 jobs).

@@ -1,0 +1,13 @@
+'Normality.measureReal_abs_centered_sum_ge_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.card_deviatingFiniteWords_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.atypicalNumeral_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isNormalReal_copelandErdos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isNormalReal_copelandErdos_inclusive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isNormalReal_champernowne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.selectedNumeralCount_at_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.eventually_le_rpow_of_selectedNumeralCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.tendsto_exceptionalIndexDensity_of_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isNormalStream_of_selectedNumeralCount_of_count_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Normality.isNormalReal_of_normalStream' depends on axioms: [propext, Classical.choice, Quot.sound]

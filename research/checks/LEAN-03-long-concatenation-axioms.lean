@@ -1,0 +1,12 @@
+import Normality
+
+#print axioms Normality.groupedPhaseCount_eq_sum_extensions
+#print axioms Normality.tendsto_groupedPhaseFrequency_of_simplyNormal
+#print axioms Normality.eventually_lower_of_simplyNormal_basePow
+#print axioms Normality.isNormalReal_iff_cofinal_simplyNormal_basePowers
+#print axioms Normality.isSimplyNormalReal_of_basePow
+#print axioms Normality.exists_rat_simplyNormal_pow_denominator
+#print axioms Normality.radixDigits_periodic_div_pow_sub_one
+#print axioms Normality.exists_periodic_simplyNormal_prescribed_basePowers
+#print axioms Normality.abs_weightedCount_sub_le_exceptionalMass
+#print axioms Normality.tendsto_weightedCount_of_exceptionalMass

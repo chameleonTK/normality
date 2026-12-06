@@ -1,0 +1,15 @@
+import Normality
+
+#print axioms Normality.abs_weightedCount_sub_le_exceptionalMass
+#print axioms Normality.tendsto_weightedCount_of_exceptionalMass
+#print axioms Normality.mul_halfLength_le_twice_concatenationCutoff
+#print axioms Normality.isNormalStream_of_exceptionalTermDensity
+#print axioms Normality.numeralLength_pos
+#print axioms Normality.isNormalStream_concatenateNumerals_of_exceptionalDensity
+#print axioms Normality.strictMono_concatenationCutoff
+#print axioms Normality.exists_concatenationCutoff_gt
+#print axioms Normality.concatenationTermIndex_spec
+#print axioms Normality.concatenateWords_apply
+#print axioms Normality.internalOccurrenceCount_concatenateWords
+#print axioms Normality.occurrenceCount_cutoff_le_sum_internal_add
+#print axioms Normality.isNormalStream_of_exceptionalTermMass

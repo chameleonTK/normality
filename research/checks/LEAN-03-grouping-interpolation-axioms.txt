@@ -1,0 +1,7 @@
+'Normality.radixDigits_basePow_eq_groupedWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.occursAt_aligned_iff_powerDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.occurrenceCount_grouped_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.IsNormalReal.simplyNormal_basePow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.tendsto_count_div_of_sampled_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.tendsto_realPrefixMean_of_sampled_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.tendsto_complexPrefixMean_of_sampled_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]

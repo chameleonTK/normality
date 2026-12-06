@@ -1,0 +1,275 @@
+{
+  "arithmetic": "Python fractions.Fraction for certified series prefixes",
+  "controls": [
+    {
+      "base": 10,
+      "digits": 512,
+      "generator": "exact periodic expansion 0.333...",
+      "metrics": [
+        {
+          "entropy_per_symbol_in_base_units": -0.0,
+          "k": 1,
+          "observed_words": 1,
+          "starts": 512,
+          "total_variation_from_uniform": 0.9
+        },
+        {
+          "entropy_per_symbol_in_base_units": -0.0,
+          "k": 2,
+          "observed_words": 1,
+          "starts": 511,
+          "total_variation_from_uniform": 0.99
+        },
+        {
+          "entropy_per_symbol_in_base_units": -0.0,
+          "k": 3,
+          "observed_words": 1,
+          "starts": 510,
+          "total_variation_from_uniform": 0.999
+        }
+      ],
+      "name": "rational_1_over_3_base10",
+      "orbit_discrepancy": {
+        "points": 505,
+        "quantization_error_per_point_below": 1e-08,
+        "resolution_digits": 8,
+        "star_discrepancy": 0.66666667,
+        "warning": "computed on finite prefix-quantized orbit points, not exact infinite orbits"
+      },
+      "prefix": "3333333333333333333333333333333333333333333333333333333333333333",
+      "sha256_digits": "fa208fd33608e8a21ed13a7c9a92cdbbd6a936acd1a377f4ac10e9d333113866"
+    },
+    {
+      "base": 10,
+      "digits": 512,
+      "generator": "periodic digits 0123456789",
+      "metrics": [
+        {
+          "entropy_per_symbol_in_base_units": 0.9999867977219691,
+          "k": 1,
+          "observed_words": 10,
+          "starts": 512,
+          "total_variation_from_uniform": 0.0031250000000000167
+        },
+        {
+          "entropy_per_symbol_in_base_units": 0.4999962771730683,
+          "k": 2,
+          "observed_words": 10,
+          "starts": 511,
+          "total_variation_from_uniform": 0.9
+        },
+        {
+          "entropy_per_symbol_in_base_units": 0.33333333333333326,
+          "k": 3,
+          "observed_words": 10,
+          "starts": 510,
+          "total_variation_from_uniform": 0.99
+        }
+      ],
+      "name": "simple_normal_periodic_base10",
+      "orbit_discrepancy": {
+        "points": 505,
+        "quantization_error_per_point_below": 1e-08,
+        "resolution_digits": 8,
+        "star_discrepancy": 0.09876543999999998,
+        "warning": "computed on finite prefix-quantized orbit points, not exact infinite orbits"
+      },
+      "prefix": "0123456789012345678901234567890123456789012345678901234567890123",
+      "sha256_digits": "f8123932114b75354ca16eac61cb920269b37d13c0a1eb76b4d6234c4884182d"
+    },
+    {
+      "base": 10,
+      "digits": 512,
+      "generator": "certified interval for sum 10^(-j!)",
+      "metrics": [
+        {
+          "entropy_per_symbol_in_base_units": 0.023852216046765455,
+          "k": 1,
+          "observed_words": 2,
+          "starts": 512,
+          "total_variation_from_uniform": 0.890234375
+        },
+        {
+          "entropy_per_symbol_in_base_units": 0.020816809937608496,
+          "k": 2,
+          "observed_words": 4,
+          "starts": 511,
+          "total_variation_from_uniform": 0.9743444227005871
+        },
+        {
+          "entropy_per_symbol_in_base_units": 0.01910957519623932,
+          "k": 3,
+          "observed_words": 5,
+          "starts": 510,
+          "total_variation_from_uniform": 0.995
+        }
+      ],
+      "name": "liouville_base10",
+      "orbit_discrepancy": {
+        "points": 505,
+        "quantization_error_per_point_below": 1e-08,
+        "resolution_digits": 8,
+        "star_discrepancy": 0.9831584158415841,
+        "warning": "computed on finite prefix-quantized orbit points, not exact infinite orbits"
+      },
+      "prefix": "1100010000000000000000010000000000000000000000000000000000000000",
+      "sha256_digits": "854530adef56f25958f4f971ff29dff8ddf674e07d95482819e9fa3597e7d6c4"
+    },
+    {
+      "base": 10,
+      "digits": 512,
+      "generator": "ordinary positive integers concatenated",
+      "metrics": [
+        {
+          "entropy_per_symbol_in_base_units": 0.946310916173806,
+          "k": 1,
+          "observed_words": 10,
+          "starts": 512,
+          "total_variation_from_uniform": 0.17539062500000002
+        },
+        {
+          "entropy_per_symbol_in_base_units": 0.9406345911687738,
+          "k": 2,
+          "observed_words": 100,
+          "starts": 511,
+          "total_variation_from_uniform": 0.3244618395303327
+        },
+        {
+          "entropy_per_symbol_in_base_units": 0.8662613261284658,
+          "k": 3,
+          "observed_words": 423,
+          "starts": 510,
+          "total_variation_from_uniform": 0.577
+        }
+      ],
+      "name": "champernowne_base10",
+      "orbit_discrepancy": {
+        "points": 505,
+        "quantization_error_per_point_below": 1e-08,
+        "resolution_digits": 8,
+        "star_discrepancy": 0.17477728198019804,
+        "warning": "computed on finite prefix-quantized orbit points, not exact infinite orbits"
+      },
+      "prefix": "1234567891011121314151617181920212223242526272829303132333435363",
+      "sha256_digits": "448a87b97f3bc0e92f9a1b2cf9e086a4be3961c6d8642f89335c1fe5e7e404dd"
+    },
+    {
+      "base": 10,
+      "digits": 512,
+      "generator": "ordinary primes concatenated",
+      "metrics": [
+        {
+          "entropy_per_symbol_in_base_units": 0.9515833251051061,
+          "k": 1,
+          "observed_words": 10,
+          "starts": 512,
+          "total_variation_from_uniform": 0.22890625
+        },
+        {
+          "entropy_per_symbol_in_base_units": 0.9367424435883476,
+          "k": 2,
+          "observed_words": 95,
+          "starts": 511,
+          "total_variation_from_uniform": 0.2977690802348336
+        },
+        {
+          "entropy_per_symbol_in_base_units": 0.8421508709753048,
+          "k": 3,
+          "observed_words": 374,
+          "starts": 510,
+          "total_variation_from_uniform": 0.626
+        }
+      ],
+      "name": "prime_concatenation_base10",
+      "orbit_discrepancy": {
+        "points": 505,
+        "quantization_error_per_point_below": 1e-08,
+        "resolution_digits": 8,
+        "star_discrepancy": 0.06021476950495053,
+        "warning": "computed on finite prefix-quantized orbit points, not exact infinite orbits"
+      },
+      "prefix": "2357111317192329313741434753596167717379838997101103107109113127",
+      "sha256_digits": "753f16244309e85b7df7faf339990918cc2c4aeac9cb3d86d484e8267496e067"
+    },
+    {
+      "base": 2,
+      "digits": 512,
+      "generator": "certified interval for Stoneham series",
+      "metrics": [
+        {
+          "entropy_per_symbol_in_base_units": 0.9999559719934967,
+          "k": 1,
+          "observed_words": 2,
+          "starts": 512,
+          "total_variation_from_uniform": 0.00390625
+        },
+        {
+          "entropy_per_symbol_in_base_units": 0.9999189048499011,
+          "k": 2,
+          "observed_words": 4,
+          "starts": 511,
+          "total_variation_from_uniform": 0.006360078277886511
+        },
+        {
+          "entropy_per_symbol_in_base_units": 0.9998864053933832,
+          "k": 3,
+          "observed_words": 8,
+          "starts": 510,
+          "total_variation_from_uniform": 0.007843137254901954
+        }
+      ],
+      "name": "stoneham_alpha_2_3_base2",
+      "orbit_discrepancy": {
+        "points": 505,
+        "quantization_error_per_point_below": 0.00390625,
+        "resolution_digits": 8,
+        "star_discrepancy": 0.015996287128712816,
+        "warning": "computed on finite prefix-quantized orbit points, not exact infinite orbits"
+      },
+      "prefix": "0000101010111000111000111000111101101000010010111101101000010010",
+      "sha256_digits": "2bca60e7b46f74e3a38c284ba1849ef008c85285c6d95374dcda5898f54d2ce3"
+    },
+    {
+      "base": 6,
+      "digits": 512,
+      "generator": "same certified real evaluated in base six",
+      "metrics": [
+        {
+          "entropy_per_symbol_in_base_units": 0.971139047981607,
+          "k": 1,
+          "observed_words": 6,
+          "starts": 512,
+          "total_variation_from_uniform": 0.11848958333333331
+        },
+        {
+          "entropy_per_symbol_in_base_units": 0.9521114999567859,
+          "k": 2,
+          "observed_words": 36,
+          "starts": 511,
+          "total_variation_from_uniform": 0.173896499238965
+        },
+        {
+          "entropy_per_symbol_in_base_units": 0.9028796137699328,
+          "k": 3,
+          "observed_words": 187,
+          "starts": 510,
+          "total_variation_from_uniform": 0.31214596949891066
+        }
+      ],
+      "name": "stoneham_alpha_2_3_base6",
+      "orbit_discrepancy": {
+        "points": 505,
+        "quantization_error_per_point_below": 5.953741807651273e-07,
+        "resolution_digits": 8,
+        "star_discrepancy": 0.13250613341512477,
+        "warning": "computed on finite prefix-quantized orbit points, not exact infinite orbits"
+      },
+      "prefix": "0130140430003334251130502130000001243555045432233011500243525320",
+      "sha256_digits": "753fc47933e65deea85bf103e585c004c90f760015d88940040b0d94ae34672c"
+    }
+  ],
+  "digits_per_control": 512,
+  "interpretation": "Finite-prefix diagnostics only; no limiting claim follows.",
+  "python": "3.14.6",
+  "schema": "normality-rq11-v1"
+}

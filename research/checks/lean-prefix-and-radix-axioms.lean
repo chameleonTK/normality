@@ -1,0 +1,24 @@
+import Normality
+
+#print axioms Normality.isNormalStream_iff_of_eq_after_prefix
+#print axioms Normality.occurrenceCount_add_prefix
+#print axioms Normality.abs_occurrenceCount_sub_drop_le
+#print axioms Normality.isNormalStream_iff_drop_prefix
+#print axioms Normality.isNormalStream_iff_prepend_prefix
+#print axioms Normality.radixOrbit_lt_inv_pow_of_zero_run
+#print axioms Normality.truncation_error_of_zero_run
+#print axioms Normality.sum_range_adjacent_pairs
+#print axioms Normality.hasSum_pair_alternating
+#print axioms Normality.radixOrbit_longPeriod_first_return
+#print axioms Normality.radixOrbit_longPeriod_lt_inv_base
+#print axioms Normality.radixDigits_longPeriod_eq_zero
+#print axioms Normality.discrepancy_digit_one_longPeriod
+#print axioms Normality.radixExp_lag
+#print axioms Normality.abs_rectangleAverage_shift_first_le
+#print axioms Normality.abs_rectangleAverage_shift_second_le
+#print axioms Normality.bellardPairedCoefficient_eq
+#print axioms Normality.hasSum_bellard_paired
+#print axioms Nat.factorization_pow
+#print axioms Normality.occurrenceCount_zeroStream_zeroWord
+#print axioms Normality.zeroWord_frequency_ratio
+#print axioms Normality.zeroStream_lengthDependentBound_not_normal

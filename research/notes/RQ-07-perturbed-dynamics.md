@@ -2,6 +2,8 @@
 
 **Status:** complete as an exact reduction and falsification of a decay-only claim. The recurrence is asymptotic to the pure multiplication orbit coded by a weighted forcing series. A nontrivial distribution conclusion still requires that encoded point to be normal; decay by itself is insufficient. No new normality theorem is claimed.
 
+Lean verifies the exact circle identity, geometric tail bound, and equivalence of circle equidistribution (T26). See the [formal proof record](LEAN-03-perturbed-orbit.md).
+
 ## 1. Exact recurrence solution
 
 Fix an integer base $b\ge2$, an initial state $y_0\in[0,1)$, and a real sequence $r(n)$. Consider the circle recurrence

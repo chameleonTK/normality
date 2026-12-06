@@ -1,0 +1,5 @@
+'Normality.summable_stoneham23Term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.radixOrbit_stoneham23_baseSix_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.radixDigits_stoneham23_baseSix_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.not_isSimplyNormalReal_stoneham23_baseSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.not_isNormalReal_stoneham23_baseSix' depends on axioms: [propext, Classical.choice, Quot.sound]

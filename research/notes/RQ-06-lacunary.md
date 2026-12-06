@@ -61,7 +61,7 @@ z_{n+r}\overline{z_n}
 =e\!\left(h(b^{n+r}-b^n)x\right)
 =e\!\left(h(b^r-1)b^n x\right).
 \]
-Thus the shifted correlation is exactly another lacunary exponential sum:
+Thus the shifted correlation is exactly another lacunary exponential sum. [FOU-05](RQ-14-FOU-05-weighted-differencing.md) verifies the exact phase, endpoints and finite weighted bound in Lean.
 \[
 C_{N,r}(h,x)=\sum_{n=0}^{N-r-1}z_{n+r}\overline{z_n}
 =S_{N-r}\bigl(h(b^r-1),x\bigr).

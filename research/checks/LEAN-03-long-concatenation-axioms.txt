@@ -1,0 +1,12 @@
+'Normality.groupedPhaseCount_eq_sum_extensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.tendsto_groupedPhaseFrequency_of_simplyNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.eventually_lower_of_simplyNormal_basePow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isNormalReal_iff_cofinal_simplyNormal_basePowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isSimplyNormalReal_of_basePow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_rat_simplyNormal_pow_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.radixDigits_periodic_div_pow_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_periodic_simplyNormal_prescribed_basePowers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Normality.abs_weightedCount_sub_le_exceptionalMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.tendsto_weightedCount_of_exceptionalMass' depends on axioms: [propext, Classical.choice, Quot.sound]

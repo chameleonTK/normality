@@ -1,0 +1,13 @@
+RQ-15 plan validation structural checks — 3 December 2026 (Asia/Bangkok)
+
+PASS all required document categories and the three RQ15 Lean proof modules exist
+PASS exactly 13 reconciliation rows, RQ-15.01 through RQ-15.13
+PASS source snapshot sizes, SHA-256 hashes and vendor byte identity
+PASS 49 unique theorem rows in one contiguous table; 18 marked Lean-verified
+PASS 12 scoped failure registry entries
+PASS local Markdown/dashboard links, unique dashboard IDs and tab control targets
+PASS all three RQ15 proof modules now imported in root (concurrent T49 integration detected)
+PASS supplementary no-placeholder lexical scan; declaration axiom outputs are authoritative
+PASS final report/review links, fourteen axiom outputs, integrated9069 build and reconciled .05/.06 statuses
+PASS no session-start snapshotted file is missing
+NOTE concurrent existing Lean changes: lean/Normality/PrefixMarginals.lean, lean/Normality.lean; validation itself changed no proof source

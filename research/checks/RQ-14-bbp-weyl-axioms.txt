@@ -1,0 +1,23 @@
+'fourierSubalgebra_separatesPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fourier_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'span_fourier_closure_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.tendsto_probabilityMeasure_iff_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isUniformlyDistributed_of_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isUniformlyDistributedCircle_of_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isNormalReal_iff_isUniformlyDistributedCircle_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Normality.isUniformlyDistributedCircle_iff_fourier_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isUniformlyDistributed_iff_fourier_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.bbpScaledTail_eq_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.abs_bbpScaledTail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.fract_pow_mul_pi_eq_bbpResidue_add_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.norm_bbpFourier_error_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.norm_bbpFourier_mean_error_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.tendsto_bbpFourier_mean_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isUniformlyDistributedCircle_pi16_iff_bbpResidue_fourier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Normality.isNormalReal_pi16_iff_bbpResidue_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.occurrenceCount_eq_sum_extensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isNormalStream_iff_cofinal_wordLengths' depends on axioms: [propext, Classical.choice, Quot.sound]

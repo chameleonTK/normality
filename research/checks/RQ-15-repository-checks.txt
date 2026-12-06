@@ -1,0 +1,15 @@
+RQ-15 repository checks — 2 December 2026 (Asia/Bangkok)
+
+PASS: no file in the session-start project snapshot was deleted.
+PASS: existing Lean source modules were preserved; only root imports changed in this session.
+PASS: local links in changed Markdown and all new RQ-15 notes resolve.
+PASS: dashboard IDs are unique, tab controls resolve, and local links resolve.
+PASS: source snapshot manifest byte counts and SHA-256 hashes match.
+PASS: pinned upstream archive and vendored Lean source are byte-identical.
+PASS: all 12 saved axiom outputs contain only propext, Classical.choice, Quot.sound.
+PASS: saved integrated root build completed successfully (9064 jobs).
+PASS: theorem ledger IDs T01–T47 are unique; 15 rows are locally Lean-verified.
+PASS: git diff --check.
+
+Scope: these are repository/source-identity checks, not a browser visual review or a mathematical proof. The separate proof review and declaration audit are linked from RQ-15 proof notes.
+Concurrent unimported RQ-14 work in BBPResidues.lean, BBPFourier.lean, FourierLimits.lean and CircleIntervals.lean was left untouched. The RQ-15 root build covers the root import graph at its checked checkpoint, not every unimported file in the working tree.

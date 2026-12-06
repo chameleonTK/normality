@@ -1,0 +1,4 @@
+✔ [9089/9092] Built Normality.GroupedDigits (16s)
+✔ [9090/9092] Built Normality.HotSpot (17s)
+✔ [9091/9092] Built Normality (75s)
+Build completed successfully (9092 jobs).

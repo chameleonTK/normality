@@ -1,0 +1,10 @@
+import Normality
+
+#print axioms Normality.prefixCorrelation
+#print axioms Normality.vanDerCorput
+#print axioms Normality.radixExp_lag
+#print axioms Normality.radixExp_vanDerCorput
+#print axioms Normality.empiricalRectangleMeasure
+#print axioms Normality.integral_empiricalRectangleMeasure
+#print axioms Normality.measurePreserving_of_tendsto_empiricalRectangleMeasure
+#print axioms Normality.measurePreserving_circleMul_of_tendsto_empiricalRectangleMeasure

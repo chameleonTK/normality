@@ -1,0 +1,12 @@
+'Normality.prefixCorrelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.vanDerCorput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.radixExp_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.radixExp_vanDerCorput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.empiricalRectangleMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.integral_empiricalRectangleMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.measurePreserving_of_tendsto_empiricalRectangleMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Normality.measurePreserving_circleMul_of_tendsto_empiricalRectangleMeasure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

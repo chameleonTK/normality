@@ -1,0 +1,13 @@
+import Normality
+
+#print axioms Normality.measureReal_abs_centered_sum_ge_le
+#print axioms Normality.card_deviatingFiniteWords_le
+#print axioms Normality.atypicalNumeral_count_bound
+#print axioms Normality.isNormalReal_copelandErdos
+#print axioms Normality.isNormalReal_copelandErdos_inclusive
+#print axioms Normality.isNormalReal_champernowne
+#print axioms Normality.selectedNumeralCount_at_term
+#print axioms Normality.eventually_le_rpow_of_selectedNumeralCount
+#print axioms Normality.tendsto_exceptionalIndexDensity_of_count_bound
+#print axioms Normality.isNormalStream_of_selectedNumeralCount_of_count_bound
+#print axioms Normality.isNormalReal_of_normalStream

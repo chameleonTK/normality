@@ -1,0 +1,9 @@
+import Normality
+
+#print axioms Normality.radixDigits_basePow_eq_groupedWord
+#print axioms Normality.occursAt_aligned_iff_powerDigit
+#print axioms Normality.occurrenceCount_grouped_phases
+#print axioms Normality.IsNormalReal.simplyNormal_basePow
+#print axioms Normality.tendsto_count_div_of_sampled_prefixes
+#print axioms Normality.tendsto_realPrefixMean_of_sampled_prefixes
+#print axioms Normality.tendsto_complexPrefixMean_of_sampled_prefixes

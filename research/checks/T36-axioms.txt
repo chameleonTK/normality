@@ -1,0 +1,15 @@
+'Normality.abs_weightedCount_sub_le_exceptionalMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.tendsto_weightedCount_of_exceptionalMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.mul_halfLength_le_twice_concatenationCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isNormalStream_of_exceptionalTermDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.numeralLength_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isNormalStream_concatenateNumerals_of_exceptionalDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Normality.strictMono_concatenationCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_concatenationCutoff_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.concatenationTermIndex_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.concatenateWords_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.internalOccurrenceCount_concatenateWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.occurrenceCount_cutoff_le_sum_internal_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isNormalStream_of_exceptionalTermMass' depends on axioms: [propext, Classical.choice, Quot.sound]

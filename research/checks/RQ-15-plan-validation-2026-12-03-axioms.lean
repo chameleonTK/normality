@@ -1,0 +1,17 @@
+import Normality.Compatibility
+import Normality.OneSided
+import Normality.PrefixMarginals
+#print axioms Normality.radixDigits_val_eq_digitSeq
+#print axioms Normality.occurrenceCount_eq_upstream
+#print axioms Normality.occurrenceCount_empty
+#print axioms Normality.isNormalReal_iff_upstream
+#print axioms Normality.isAbsolutelyNormal_iff_upstream
+#print axioms NormalNumber.IsNormalInBase.isSimplyNormalInBase
+#print axioms NormalNumber.IsNormalInBase.isRichInBase
+#print axioms Normality.sum_occurrenceCount
+#print axioms Normality.sum_wordFrequency
+#print axioms Normality.tendsto_of_finite_lower_estimates
+#print axioms Normality.isNormalStream_of_eventually_lower
+#print axioms Normality.isNormalStream_iff_eventually_lower
+#print axioms Normality.occurrenceCount_eq_sum_extensions
+#print axioms Normality.isNormalStream_iff_cofinal_wordLengths

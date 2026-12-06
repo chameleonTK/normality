@@ -1,0 +1,15 @@
+import Normality
+
+#print axioms Normality.integral_sq_norm_lacunaryAverage
+#print axioms Normality.ae_isUniformlyDistributedCircle_power
+#print axioms Normality.ae_isAbsolutelyNormal
+#print axioms Normality.isNormalReal_basePow_iff
+#print axioms Normality.isNormalReal_iff_of_common_basePow
+#print axioms Normality.isNormalReal_rat_affine_iff
+#print axioms Normality.isNormalStream_iff_tendsto_blockEntropy
+#print axioms Normality.eventually_gridUnion_mass_le
+#print axioms Normality.eventuallyDominatesOrbitTests_of_gridMass
+#print axioms Normality.isUniformlyDistributedCircle_of_absolutelyContinuous_limits
+#print axioms Normality.radixDigits_ofDigits_eq_of_not_eventually_last
+#print axioms Normality.isNormalStream_of_uniform_eventually_upper
+#print axioms Normality.isNormalStream_of_uniform_limsup
