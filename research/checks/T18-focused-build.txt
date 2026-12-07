@@ -1,0 +1,8 @@
+Focused T18 build · 7 December 2026
+Command from lean/: lake --fail-fast build Normality.FiniteStateCompression Normality.FiniteStateDimension
+Lean pin: leanprover/lean4:v4.35.0
+Mathlib revision: 56a005855ea17e0b0958f73ec801ae140b0a1679
+The following lines are selected from the build output.
+✔ [9159/9160] Built Normality.FiniteStateCompression (107s)
+✔ [9160/9160] Built Normality.FiniteStateDimension (107s)
+Build completed successfully (9160 jobs).

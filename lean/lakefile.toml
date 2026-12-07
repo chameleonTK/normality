@@ -9,3 +9,32 @@ rev = "v4.35.0"
 
 [[lean_lib]]
 name = "Normality"
+
+[[lean_lib]]
+name = "Agafonov"
+roots = [
+  "Agafonov.AgafonovTheorem",
+  "Agafonov.RealNormality",
+  "Agafonov.Becher.A2Plain",
+  "Agafonov.FSD.CompressionCharacterization",
+]
+globs = ["Agafonov.+"]
+
+[[lean_lib]]
+name = "DoobSelection"
+roots = ["DoobSelection.Measure"]
+globs = ["DoobSelection.+"]
+
+[[lean_lib]]
+name = "PaperLib"
+globs = ["PaperLib.+"]
+
+[[lean_lib]]
+name = "ArithmeticHeights"
+srcDir = "R92"
+globs = ["ArithmeticHeights.+"]
+
+[[lean_lib]]
+name = "DiophantineApproximation"
+srcDir = "R92"
+globs = ["DiophantineApproximation.+"]

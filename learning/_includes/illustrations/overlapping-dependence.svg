@@ -1,0 +1,6 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='overlapping-dependence' %}</g>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="24"><text x="294" y="145">1</text><text x="364" y="145">2</text><text x="434" y="145">3</text><text x="504" y="145">4</text><text x="574" y="145">5</text></g>
+<path d="M267 163v12h124v-12 M407 163v12h124v-12 M337 197v12h124v-12 M477 197v12h124v-12"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="20"><text x="329" y="104">[1,2]</text><text x="469" y="104">[3,4]</text><text x="399" y="252">[2,3]</text><text x="539" y="252">[4,5]</text></g>
+</svg>

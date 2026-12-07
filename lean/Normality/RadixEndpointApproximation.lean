@@ -6,6 +6,51 @@ public import Normality.EndpointVisits
 
 namespace Normality
 
+/-- Distance to the full `B`-grid becomes distance to zero after multiplication by `B`.
+The representatives `0 ≤ a < B` include the circle endpoint shared by `0` and `1`. -/
+theorem dist_mul_grid_le_iff {B : ℕ} (hB : 0 < B) (x δ : ℝ) :
+    dist ((((B : ℝ) * x) : ℝ) : UnitAddCircle) 0 ≤ (B : ℝ) * δ ↔
+      ∃ a : ℕ, a < B ∧ dist (x : UnitAddCircle) (((a : ℝ) / (B : ℝ)) : UnitAddCircle) ≤ δ := by
+  have hBR : 0 < (B : ℝ) := Nat.cast_pos.mpr hB
+  have hnear (t ρ : ℝ) : ‖(t : UnitAddCircle)‖ ≤ ρ ↔ ∃ j : ℤ, |t - (j : ℝ)| ≤ ρ := by
+    rw [AddCircle.norm_eq, inv_one, one_mul, mul_one]
+    exact ⟨fun h => ⟨round t, h⟩, fun ⟨j, hj⟩ => (round_le t j).trans hj⟩
+  have hscale (a : ℕ) (q : ℤ) :
+      |(B : ℝ) * x - ((a : ℝ) + (B : ℝ) * (q : ℝ))| =
+        (B : ℝ) * |x - (a : ℝ) / (B : ℝ) - (q : ℝ)| := by
+    calc
+      _ = |(B : ℝ) * (x - (a : ℝ) / (B : ℝ) - (q : ℝ))| := by
+        congr 1
+        field_simp
+        ring
+      _ = _ := by rw [abs_mul, abs_of_pos hBR]
+  rw [dist_zero_right, hnear]
+  constructor
+  · rintro ⟨j, hj⟩
+    let a := (j % (B : ℤ)).toNat
+    have ha : (a : ℤ) = j % (B : ℤ) :=
+      Int.toNat_of_nonneg (Int.emod_nonneg _ (by exact_mod_cast hB.ne'))
+    have haB : a < B := by
+      have hlt : (a : ℤ) < (B : ℤ) := by
+        rw [ha]
+        exact Int.emod_lt_of_pos j (by exact_mod_cast hB)
+      exact_mod_cast hlt
+    refine ⟨a, haB, ?_⟩
+    rw [dist_eq_norm, ← AddCircle.coe_sub, hnear]
+    refine ⟨j / (B : ℤ), (mul_le_mul_iff_right₀ hBR).mp ?_⟩
+    have heq : (a : ℤ) + (B : ℤ) * (j / (B : ℤ)) = j := by
+      rw [ha, Int.emod_add_mul_ediv]
+    have heqR : (a : ℝ) + (B : ℝ) * ((j / (B : ℤ) : ℤ) : ℝ) = (j : ℝ) := by
+      exact_mod_cast heq
+    rwa [← hscale, heqR]
+  · rintro ⟨a, _, ha⟩
+    rw [dist_eq_norm, ← AddCircle.coe_sub, hnear] at ha
+    obtain ⟨q, hq⟩ := ha
+    refine ⟨(a : ℤ) + (B : ℤ) * q, ?_⟩
+    push_cast
+    rw [hscale]
+    exact mul_le_mul_of_nonneg_left hq hBR.le
+
 /-- A visit near a radix endpoint is equivalent to a small rational
 approximation with denominator `b^(n+k)` and numerator congruent to
 `a` modulo `b^k`. The error for the original point is scaled by `b^n`. -/

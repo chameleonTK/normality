@@ -1,0 +1,6 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='continuous-tests' %}</g>
+<path d="M257 235h340 M257 235V67 M270 177C310 80 372 91 420 166S529 220 585 117"/>
+<path d="M303 235V126 M367 235V117 M431 235V181 M495 235V206 M559 235V164" stroke-dasharray="4 5"/>
+<g fill="#171717" stroke="none"><circle cx="303" cy="126" r="5"/><circle cx="367" cy="117" r="5"/><circle cx="431" cy="181" r="5"/><circle cx="495" cy="206" r="5"/><circle cx="559" cy="164" r="5"/></g><text x="427" y="278" fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="23">average f(yₙ)</text>
+</svg>

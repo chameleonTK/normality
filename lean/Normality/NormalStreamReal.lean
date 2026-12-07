@@ -47,20 +47,17 @@ private theorem exists_zero_digit_of_isNormalStream {b : ℕ} {s : ℕ → Fin b
   have hpos : 0 < 1 / (b : ℝ) := by have := h.1; positivity
   exact hpos.ne' (tendsto_nhds_unique ht tendsto_const_nhds)
 
-/-- A normal symbolic stream gives the canonical digits of its real value.
-Normality provides a zero in each tail, so a maximal-digit tail cannot
-introduce a carry into the prefix. -/
-theorem isNormalReal_of_normalStream {b : ℕ} {s : ℕ → Fin b}
-    (hs : isNormalStream b s) : isNormalReal b (Real.ofDigits s) := by
-  have hb := hs.1
+/-- A stream with a nonmaximal digit in each tail is the canonical digit
+stream of its encoded real value. -/
+theorem radixDigits_ofDigits_of_small_digits {b : ℕ} [NeZero b] (hb : 2 ≤ b)
+    (s : ℕ → Fin b) (hsmall : ∀ n, ∃ i, (s (n + i)).val < b - 1) :
+    radixDigits b (Real.ofDigits s) = s := by
   have hb0 : b ≠ 0 := by omega
-  let : NeZero b := ⟨hb0⟩
   let tail (n : ℕ) : ℝ := Real.ofDigits (fun j => s (n + j))
   have hnonneg (n : ℕ) : 0 ≤ tail n := Real.ofDigits_nonneg _
   have hlt (n : ℕ) : tail n < 1 := by
-    obtain ⟨i, hi⟩ := exists_zero_digit_of_isNormalStream
-      ((isNormalStream_iff_drop_prefix s n).1 hs)
-    exact ofDigits_lt_one_of_small_digit hb _ (show (s (n + i)).val < b - 1 by omega)
+    obtain ⟨i, hi⟩ := hsmall n
+    exact ofDigits_lt_one_of_small_digit hb _ hi
   have htail (n : ℕ) : (b : ℝ) * tail n = ((s n).val : ℝ) + tail (n + 1) := by
     have hbR : (b : ℝ) ≠ 0 := by exact_mod_cast hb0
     unfold tail
@@ -80,11 +77,23 @@ theorem isNormalReal_of_normalStream {b : ℕ} {s : ℕ → Fin b}
     | succ n ih =>
       rw [← radixOrbit_add, ih, radixOrbit, pow_one, htail, add_comm, Int.fract_add_natCast]
       exact Int.fract_eq_self.mpr ⟨hnonneg _, hlt _⟩
-  have hdigit : radixDigits b (Real.ofDigits s) = s := by
-    funext n
-    apply Fin.ext
-    rw [radixDigits_val_eq_floor, horbit, htail, add_comm,
-      Nat.floor_add_natCast (hnonneg _), Nat.floor_eq_zero.mpr (hlt _), zero_add]
+  funext n
+  apply Fin.ext
+  rw [radixDigits_val_eq_floor, horbit, htail, add_comm,
+    Nat.floor_add_natCast (hnonneg _), Nat.floor_eq_zero.mpr (hlt _), zero_add]
+
+/-- A normal symbolic stream gives the canonical digits of its real value.
+Normality provides a zero in each tail, so a maximal-digit tail cannot
+introduce a carry into the prefix. -/
+theorem isNormalReal_of_normalStream {b : ℕ} {s : ℕ → Fin b}
+    (hs : isNormalStream b s) : isNormalReal b (Real.ofDigits s) := by
+  have hb := hs.1
+  have hb0 : b ≠ 0 := by omega
+  let : NeZero b := ⟨hb0⟩
+  have hdigit := radixDigits_ofDigits_of_small_digits hb s fun n => by
+    obtain ⟨i, hi⟩ := exists_zero_digit_of_isNormalStream
+      ((isNormalStream_iff_drop_prefix s n).1 hs)
+    exact ⟨i, by omega⟩
   simpa only [isNormalReal, dite_eq_left hb0, hdigit] using hs
 
 end Normality

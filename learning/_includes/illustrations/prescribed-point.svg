@@ -1,0 +1,6 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='prescribed-point' %}</g>
+<path d="M250 185h341 M331 146v78 M511 146v78 M371 155v58 M471 155v58 M402 167v35 M440 167v35"/>
+<circle cx="421" cy="185" r="6" fill="#171717"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="25"><text x="421" y="127">α</text><text x="421" y="266">λ({α}) = 0</text></g>
+</svg>

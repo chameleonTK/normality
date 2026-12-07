@@ -1,0 +1,18 @@
+# T23 integrated root check · 2026-12-07
+# Same toolchain, pinned Mathlib and environment as T23-focused-build.txt. lean/Normality.lean imports Normality.AlgebraicComplexity.
+#
+# A single 'lake build' could not finish inside the 180 s limit per VM shell call (replay 44 s + root compile 153 s on a 3.9 GB VM), and background processes end with the call.
+# The root build was therefore checked in two steps that together cover every job:
+#
+## Step 1 · lake build --no-build (exit 1 only because the root target is out of date)
+✖ [9264/9265] Building Normality
+error: target is out-of-date and needs to be rebuilt
+Replay wall time: 44.43 s wall, 931792 KB
+All 9,264 dependency jobs (Mathlib and every module imported by the root, including Normality.AlgebraicComplexity) replayed as up to date; the sole remaining target is the root module Normality.
+
+## Step 2 · the root module, compiled with Lake's generated command and setup file
+lean Normality.lean -o <out>/Root.olean --setup .lake/build/ir/Normality.setup.json
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:32.93
+	Maximum resident set size (kbytes): 2782556
+EXIT 0
+No errors or warnings were emitted.

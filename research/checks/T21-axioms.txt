@@ -1,0 +1,14 @@
+'Normality.measurable_cantorPoint01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.measurable_cantorPoint02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.cantorPoint02_eq_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.cantorMeasure01_map_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.ae_cantorMeasure02_mem_cantorSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.ae_isNormalReal_cantorMeasure02_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.norm_integral_cantorPhase_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.cantor_weyl_secondMoment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.ae_tendsto_complexPrefixMean_of_secondMoment_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Normality.ae_cantorMeasure01_weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.ae_isNormalReal_cantorMeasure01_of_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.ae_isNormalReal_cantorMeasure02_independent' depends on axioms: [propext, Classical.choice, Quot.sound]

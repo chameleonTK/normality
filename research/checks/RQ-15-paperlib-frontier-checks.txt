@@ -1,0 +1,38 @@
+7 December 2026 · PaperLib frontier follow-up
+
+Lean 4.35.0, arm64-apple-darwin24.6.0, eb6cafb7290e8bd5f2937522d8d804f58f02bafc
+Mathlib v4.35.0, 56a005855ea17e0b0958f73ec801ae140b0a1679
+
+From lean/ with ELAN_HOME set to lean/.elan-home:
+
+lake build +Normality.BBPGeneratingFunction
+Build completed successfully (9049 jobs).
+
+lake build +Normality.BBPEndpointArithmetic
+Build completed successfully (9059 jobs).
+
+lake env lean ../research/checks/GFN-01-axioms.lean
+'Normality.bbp_component_coeff_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.bbp_component_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.bbp_component_euler_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.bbpGeneratingFunction_coeff_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.hasSum_bbpGeneratingFunction_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+lake env lean ../research/checks/HOT-05-grid-axioms.lean
+'Normality.dist_mul_grid_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.bbpGridEndpointHit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Source and control checks:
+Verified 16 exact snapshot blobs, including the license, and the local artifact links.
+The grid equivalence passed 13,968 Python Fraction controls: grid size 1..12, x = j/24 for −48 ≤ j ≤ 48, δ = i/24 for 0 ≤ i ≤ 11. Both distances used min(frac(t), 1 − frac(t)).
+The PaperLib source files were used as research references. The local proof dependency graphs use project modules and Mathlib.
+
+Scoped integration:
+lake build on the 66 imported module targets completed successfully (9274 jobs).
+lake env lean compiled the temporary scoped root with those imports.
+The same eight previously unbuilt T22/T15 modules were excluded as in the T12/T37 check. The checked root emitted pre-existing Agafonov warnings during the target build.
+
+Supplied PDFs opened and source spots checked using pdfinfo and pdftotext:
+R96, 24 pages, sha256 1e2433b26e9d0a5a798867715d7b6a716ff479a2a0b83a1c0e04cfe1ba0640c2
+R97, 19 pages, sha256 5c7dd6fc45a7e940ac51eec446cfb17f5bee1d3c15781b4057e8c22e48b5a3fe
+R98, 44 pages, sha256 70e28ee942f97465088b86b2ade27ef14dcbf74e72fdc17af3b59b02f295dc3e

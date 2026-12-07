@@ -20,6 +20,7 @@ The project defines overlapping block occurrence counts and limiting-frequency n
 - [`Normality/PrefixMarginals.lean`](Normality/PrefixMarginals.lean) proves that frequencies at an unbounded set of word lengths determine all fixed-word frequencies (T49).
 - Tool inspection found Lean 4.35.0, Lake 5.0.0-src, and Mathlib v4.35.0 locally. A name scan found general topological entropy and conditional-probability modules but no direct Weyl-criterion or strong-law module matching these target formulations; no theorem formalization was started from a library theorem.
 - Borel (T02), base-power equivalence (T05), rational-affine invariance (T07), Piatetski–Shapiro (T09/T31) and empirical block entropy (T17) pass the root build. [Proofs and verification](../research/notes/LEAN-03-normality-core.md).
+- T13 verifies normality of the Stoneham series in the construction base for every coprime pair. [Proof and verification](../research/notes/LEAN-03-stoneham-normality.md).
 - T14 verifies that the Stoneham number α₂,₃ fails simple normality in base 6. [Proof and verification](../research/notes/LEAN-03-stoneham-base-six.md).
 - T36 verifies the all-prefix numeral concatenation criterion. T11 and T10 verify Copeland–Erdős and Champernowne using an independent fixed-word concentration estimate. [T36](../research/notes/LEAN-03-concatenation.md) · [T11/T10](../research/notes/LEAN-03-classical-concatenation.md).
 - [`Normality/Compatibility.lean`](Normality/Compatibility.lean) proves exact equivalence with the [unmodified pinned upstream definition](Normality/External/NormalNumber.lean) (T46), including empty words and the explicit b ≥ 2 guard. This is a local source compatibility check, not a full upstream CI reproduction.
@@ -29,6 +30,8 @@ The project defines overlapping block occurrence counts and limiting-frequency n
 - T53 verifies [finite weighted differencing with exact radix lags](../research/notes/RQ-14-FOU-05-weighted-differencing.md). T54 verifies [joint invariance of a given weak rectangular limit](../research/notes/RQ-14-RIG-02-rectangle-limits.md).
 - T55–T57 verify the [finite-attractor exclusion, conditional BBP transfer, and dense-orbit word occurrence](../research/notes/RQ-14-REC-02-finite-attractors.md).
 - T58–T60 verify the [finite endpoint bound, BBP error certificate, and radix approximants](../research/notes/RQ-14-HOT-01-endpoint-visits.md).
+- The 7 December integrated build passed 9,239 jobs and accepted T18, T19, T34 and T38. The combined audit checked 126 public theorems. [Verification](../research/notes/LEAN-03-batch-verification.md).
+- T25 verifies the Gauss map is ergodic and proves joint absolute and continued-fraction normality. [T25 proof and checks](../research/notes/T25-source-map.md).
 - The [coverage audit](../research/notes/LEAN-COVERAGE.md) maps Lean declarations to the theorem ledger and records the boundary of each proof.
 
 ### Run the local setup

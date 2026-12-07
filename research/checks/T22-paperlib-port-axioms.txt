@@ -1,0 +1,17 @@
+# PaperLib Bluhm port · build and axiom audit · 2026-12-07 (evening)
+# Pinned Lean 4.35.0 (aarch64 Linux build of the release) and Mathlib v4.35.0; VM work copy, sources identical to lean/PaperLib.
+✔ [2837/2837] Built PaperLib.Analysis.Convex.TakagiFunction (4.8s)
+✔ [3225/3225] Built PaperLib.Port.TauCetiFourier (2.9s)
+✔ [3231/3231] Built PaperLib.Analysis.Fourier.BluhmGenerator (4.4s)
+✔ [3259/3260] Built PaperLib.Analysis.Fourier.BluhmPrimeKernel (7.1s)
+✔ [3260/3260] Built PaperLib.Analysis.Fourier.BluhmApproximation (9.6s)
+# Text scan of lean/PaperLib: no axiom, sorry or megatheorem declarations.
+
+## #print axioms
+'Fourier.norm_fourier_mul_bluhmPrimeKernel_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.integral_bluhmPrimeKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.support_bluhmPrimeKernel_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.tsupport_bluhmPrimeKernel_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.bluhmPrimeKernel_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.bluhmPrimeKernel_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.exists_mul_div_log_le_card_primeInterval' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='concatenation-boundaries' %}</g>
+<g fill="#c7ecd9"><rect x="205" y="145" width="194" height="55" rx="10"/><rect x="411" y="145" width="194" height="55" rx="10"/></g><path d="M405 105V235M333 87H477M333 97V87M477 97V87M369 54H513M369 64V54M513 64V54"/><g fill="#171717" stroke="none" font-size="21"><text x="268" y="181">Bᵣ</text><text x="476" y="181">Bᵣ₊₁</text><text x="359" y="271">join</text></g>
+</svg>

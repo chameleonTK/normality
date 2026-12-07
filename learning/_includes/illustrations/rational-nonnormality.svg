@@ -1,0 +1,9 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='rational-nonnormality' %}</g>
+<path d="M298 129q42-44 84 0 M374 121l8 8-13 1 M390 129q42-44 84 0 M466 121l8 8-13 1 M482 129q42-44 84 0 M558 121l8 8-13 1"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif">
+<text x="260" y="180" font-size="32">0.1</text><text x="342" y="180" font-size="32">6</text>
+<text x="434" y="180" font-size="32">6</text><text x="526" y="180" font-size="32">6</text><text x="578" y="180" font-size="26">…</text>
+</g>
+<path d="M311 215v12h251v-12"/>
+</svg>

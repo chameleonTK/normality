@@ -1,0 +1,9 @@
+# T22 final: axiom audit (7 December 2026), Lean 4.35.0 / Mathlib v4.35.0
+# lake build Normality.T22: Build completed successfully (9089 jobs)
+'Normality.t22_computable_absolutelyNormal_liouville' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.effX_t22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.TM2Bridge.tm2Computable_of_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.computable_binaryNormalityPrefix_effX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.effX_isAbsolutelyNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.effX_liouville' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_absolutelyNormal_liouville' depends on axioms: [propext, Classical.choice, Quot.sound]

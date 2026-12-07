@@ -1,6 +1,6 @@
 # Learning note — [reading task ID]
 
-[Home](../README.md) · [Reading TODO](../learning/READING-TODO.md)
+[Home](../README.md) · [Reading TODO](../learning/BLOG_TODOS.md#reader-milestones)
 
 - Resource and section read:
 - Three ideas in my own words:

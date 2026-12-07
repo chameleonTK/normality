@@ -1,0 +1,7 @@
+import Normality.BBPGeneratingFunction
+
+#print axioms Normality.bbp_component_coeff_step
+#print axioms Normality.bbp_component_euler
+#print axioms Normality.bbp_component_euler_polynomial
+#print axioms Normality.bbpGeneratingFunction_coeff_cast
+#print axioms Normality.hasSum_bbpGeneratingFunction_pi

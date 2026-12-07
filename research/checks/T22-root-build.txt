@@ -1,0 +1,16 @@
+# T22 root build gate, 7 December 2026 (VM work copy, pinned Lean 4.35.0 / Mathlib v4.35.0)
+# The work copy was synced with lean/Normality/*.lean, including CantorFourier,
+# CantorIndependentBases, CantorSecondMoment, MetricPowerDecay and AlgebraicComplexityVerified.
+#
+# 1. `lake build Normality`, run in two calls because of the 180 s per-call limit, built every
+#    dependency module (9303 of 9305 jobs). The last output lines were:
+#      ✔ [9300/9305] Built Normality.CantorFourier (12s)
+#      ✔ [9301/9305] Built Normality.MetricPowerDecay (12s)
+#      ✔ [9302/9305] Built Normality.CantorSecondMoment (5.1s)
+#      ✔ [9303/9305] Built Normality.CantorIndependentBases (2.0s)
+#    The second call timed out while elaborating the root file itself.
+# 2. The root file `lean/Normality.lean` was then elaborated directly against those oleans:
+#      LEAN_PATH=<packages and work copy> lean Normality.lean
+#      real 2m16s, EXIT 0, no errors and no warnings
+# Focused build: `lake build Normality.T22` reported "Build completed successfully (9089 jobs)".
+# A single uninterrupted `lake build` on the Mac host is still recommended.

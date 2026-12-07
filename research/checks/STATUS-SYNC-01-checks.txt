@@ -1,0 +1,8 @@
+STATUS-SYNC-01 — 6 December 2026 (Asia/Bangkok)
+Checked 230 local links/heading anchors in README.md, CONTINUE.md and dashboard.html.
+Ledger coverage: 41 verified / 14 pending / 5 open or candidate; saved T13 build and 22 axiom outputs agree.
+Learning backlog: 15 / 281 completed pairs; next unchecked topic FND-16.
+Manual Pages workflow is tracked locally; live settings, push and hosted state not queried.
+Dashboard HTML nesting, unique IDs, tab/panel references pass; original CSS and JavaScript preserved exactly.
+Whitespace checks pass. No fresh Lean build or browser visual review performed.
+PASS: all checked local links and anchors resolve.

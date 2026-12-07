@@ -1,0 +1,6 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='exponential-digit-bound' %}</g>
+<path d="M260 239V88 M260 239h335 M585 233l10 6-10 6"/>
+<path d="M274 103C308 170 363 215 421 226S532 236 586 237" stroke-width="3"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif"><text x="432" y="83" font-size="25">2 exp(−2Nε²)</text><text x="573" y="276" font-size="23">N</text></g>
+</svg>

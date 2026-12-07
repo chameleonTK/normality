@@ -1,0 +1,12 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='cylinder-interval' %}</g>
+<path d="M220 190h380 M590 184l10 6-10 6" stroke-width="2"/>
+<path d="M300 190h205" stroke-width="5"/>
+<circle cx="300" cy="190" r="7" fill="#171717"/>
+<circle cx="505" cy="190" r="7" fill="#fff"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif">
+<text x="403" y="137" font-size="28">37</text>
+<text x="300" y="234" font-size="23">0.37</text>
+<text x="505" y="234" font-size="23">0.38</text>
+</g>
+</svg>

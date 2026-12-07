@@ -1,0 +1,55 @@
+⚠ [9076/9120] Replayed ArithmeticHeights.PseudoBasis
+warning: R92/ArithmeticHeights/PseudoBasis.lean:305:22: `FractionalIdeal.spanSingleton_mul_spanSingleton` has been deprecated: use `map_mul`
+warning: R92/ArithmeticHeights/PseudoBasis.lean:306:6: `FractionalIdeal.spanSingleton_one` has been deprecated: use `map_one`
+⚠ [9083/9120] Replayed ArithmeticHeights.Hadamard
+warning: R92/ArithmeticHeights/Hadamard.lean:13:0: 'Mathlib.Data.Sum.Order' has been deprecated: please replace this import by
+
+import Mathlib.Order.Sum.Order
+⚠ [9133/9194] Replayed DiophantineApproximation.FormBaseChange
+warning: R92/DiophantineApproximation/FormBaseChange.lean:140:8: `Matrix.linearIndependent_rows_iff_isUnit` has been deprecated: Use `Matrix.linearIndependent_row_iff_isUnit` instead
+
+Hint: Replace the deprecated name:
+  M̵a̵t̵r̵i̵x̵.̵l̵i̵n̵e̵a̵r̵I̵n̵d̵e̵p̵e̵n̵d̵e̵n̵t̵_̵r̵o̵w̵s̵_̵i̵f̵f̵_̵i̵s̵U̵n̵i̵t̵l̲i̲n̲e̲a̲r̲I̲n̲d̲e̲p̲e̲n̲d̲e̲n̲t̲_̲r̲o̲w̲_̲i̲f̲f̲_̲i̲s̲U̲n̲i̲t̲
+⚠ [9145/9194] Replayed DiophantineApproximation.EvertseLemma
+warning: R92/DiophantineApproximation/EvertseLemma.lean:223:24: `Matrix.linearIndependent_rows_iff_isUnit` has been deprecated: Use `Matrix.linearIndependent_row_iff_isUnit` instead
+
+Hint: Replace the deprecated name:
+  Matrix.linearIndependent_rows̵_iff_isUnit
+⚠ [9170/9194] Built DiophantineApproximation.ModuleCovolume (8.4s)
+warning: R92/DiophantineApproximation/ModuleCovolume.lean:256:41: `Matrix.linearIndependent_rows_iff_isUnit` has been deprecated: Use `Matrix.linearIndependent_row_iff_isUnit` instead
+
+Hint: Replace the deprecated name:
+  M̵a̵t̵r̵i̵x̵.̵l̵i̵n̵e̵a̵r̵I̵n̵d̵e̵p̵e̵n̵d̵e̵n̵t̵_̵r̵o̵w̵s̵_̵i̵f̵f̵_̵i̵s̵U̵n̵i̵t̵l̲i̲n̲e̲a̲r̲I̲n̲d̲e̲p̲e̲n̲d̲e̲n̲t̲_̲r̲o̲w̲_̲i̲f̲f̲_̲i̲s̲U̲n̲i̲t̲
+warning: R92/DiophantineApproximation/ModuleCovolume.lean:432:41: `Matrix.linearIndependent_rows_iff_isUnit` has been deprecated: Use `Matrix.linearIndependent_row_iff_isUnit` instead
+
+Hint: Replace the deprecated name:
+  M̵a̵t̵r̵i̵x̵.̵l̵i̵n̵e̵a̵r̵I̵n̵d̵e̵p̵e̵n̵d̵e̵n̵t̵_̵r̵o̵w̵s̵_̵i̵f̵f̵_̵i̵s̵U̵n̵i̵t̵l̲i̲n̲e̲a̲r̲I̲n̲d̲e̲p̲e̲n̲d̲e̲n̲t̲_̲r̲o̲w̲_̲i̲f̲f̲_̲i̲s̲U̲n̲i̲t̲
+⚠ [9171/9194] Built DiophantineApproximation.ApproximationDomain (3.0s)
+warning: R92/DiophantineApproximation/ApproximationDomain.lean:137:44: `Matrix.linearIndependent_rows_iff_isUnit` has been deprecated: Use `Matrix.linearIndependent_row_iff_isUnit` instead
+
+Hint: Replace the deprecated name:
+  M̵a̵t̵r̵i̵x̵.̵l̵i̵n̵e̵a̵r̵I̵n̵d̵e̵p̵e̵n̵d̵e̵n̵t̵_̵r̵o̵w̵s̵_̵i̵f̵f̵_̵i̵s̵U̵n̵i̵t̵l̲i̲n̲e̲a̲r̲I̲n̲d̲e̲p̲e̲n̲d̲e̲n̲t̲_̲r̲o̲w̲_̲i̲f̲f̲_̲i̲s̲U̲n̲i̲t̲
+✔ [9172/9194] Built DiophantineApproximation.FieldMinima (3.3s)
+✔ [9173/9194] Built DiophantineApproximation.ExponentGrid (2.8s)
+✔ [9174/9194] Built DiophantineApproximation.ApproximationVolume (4.5s)
+✔ [9175/9194] Built DiophantineApproximation.SubspaceKeyInequality (4.5s)
+✔ [9176/9194] Built DiophantineApproximation.SubspaceReduction (5.5s)
+✔ [9177/9194] Built DiophantineApproximation.FieldMinkowski (2.0s)
+✔ [9178/9194] Built DiophantineApproximation.ApproximationRank (2.2s)
+✔ [9179/9194] Built DiophantineApproximation.SubspaceHeightBounds (3.0s)
+✔ [9180/9194] Built DiophantineApproximation.WedgeDomain (3.7s)
+✔ [9181/9194] Built DiophantineApproximation.MinimaBounds (3.8s)
+✔ [9182/9194] Built DiophantineApproximation.ExceptionalSubspace (5.7s)
+✔ [9183/9194] Built DiophantineApproximation.WedgeExponentBound (2.6s)
+✔ [9184/9194] Built DiophantineApproximation.WedgeDomainAt (3.5s)
+✔ [9185/9194] Built DiophantineApproximation.MinimaGrid (2.3s)
+✔ [9186/9194] Built DiophantineApproximation.PenultimateMinimum (8.7s)
+✔ [9187/9194] Built DiophantineApproximation.ParametricSubspace (5.0s)
+✔ [9188/9194] Built DiophantineApproximation.SubspaceTheorem (2.1s)
+✔ [9189/9194] Built DiophantineApproximation.SubspaceAlgebraic (4.1s)
+✔ [9190/9194] Built DiophantineApproximation.LinearFormSubspaces (2.6s)
+✔ [9191/9194] Built DiophantineApproximation.SimultaneousSubspaces (2.6s)
+✔ [9192/9194] Built DiophantineApproximation.RepetitionSubspaces (2.8s)
+✔ [9193/9194] Built DiophantineApproximation.TranscendenceCriterion (3.9s)
+✔ [9194/9194] Built Normality.AlgebraicComplexityVerified (8.1s)
+Build completed successfully (9194 jobs).

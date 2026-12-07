@@ -1,0 +1,5 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='prefix-interpolation' %}</g>
+<path d="M250 185h345 M297 160v52 M550 160v52 M297 126h253 M297 119v14 M550 119v14"/>
+<circle cx="433" cy="185" r="5" fill="#171717"/><g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="24"><text x="297" y="247">Mⱼ</text><text x="433" y="247">N</text><text x="550" y="247">Mⱼ₊₁</text><text x="423" y="105">Gⱼ</text></g>
+</svg>

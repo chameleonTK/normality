@@ -829,7 +829,7 @@ floor+1)^2$ for $N\ge2$. This provides a logarithm-free route to the uniform len
 
 ## 2026-12-06 · T13 opened
 
-- **Scope:** construction-base normality of the Stoneham series for fixed coprime integers (b,cge2). Follow the local RQ-01 reconstruction and Bailey–Crandall R11, Corollary 4.9(i). The T14 base-six result concerns a different base.
+- **Scope:** construction-base normality of the Stoneham series for fixed coprime integers \(b,c\ge2\). Follow the local RQ-01 reconstruction and Bailey–Crandall R11, Corollary 4.9(i). The T14 base-six result concerns a different base.
 - **Starting status:** the radix and Weyl interfaces are verified. The Stoneham series, phase comparison, order estimates, incomplete exponential sums and arbitrary-prefix assembly are not yet available as an integrated Lean proof. Start with the order estimate and its prime-power argument. Keep each nonzero integer frequency fixed before taking a limit.
 
 ## 2026-12-06 · WIKI-SYNC-01 completed locally
@@ -838,3 +838,311 @@ floor+1)^2$ for $N\ge2$. This provides a logarithm-free route to the uniform len
 - Incorporated the concurrent T14 acceptance: the dated wiki snapshot now reflects 40 verified ledger rows, 15 established/derived pending and five open/candidate rows. T13/T38 and π-specific cancellation, endpoint bounds and independent-base transfers retain their open gates. No new theorem or proof-status change arose from the synchronization.
 - Separate read-only scope review identified finite-state proof-reconstruction wording and an inherited anchor error; both were corrected. All 242 local wiki link occurrences across 17 Markdown files, six audit links and explicit source/theorem IDs resolve. The seven-control 512-digit experiment reproduced the saved JSON exactly; whitespace checks passed. [Check record](checks/WIKI-SYNC-01-checks.txt).
 - Read saved build/axiom evidence; no fresh Lean build, external retrieval, upload or publication was performed. CONTINUE.md records the completed task; mathematical work continues under the existing T13/LEAN-03/RQ-14/RQ-15.03 owners.
+
+## 2026-12-06 · T13 verified
+
+- Lean verifies the general Stoneham series in its construction base for coprime \(b,c\ge2\). The proof lifts a fixed modular stride at every prime dividing \(c\), bounds the number of rows near the zero character, and controls the incomplete part of every range. Weyl's criterion applies after the vanishing tail and arbitrary-prefix transfer. The \((2,3)\) specialization is the constant used in T14.
+- The pinned targeted build passed 9,065 jobs and the integrated root build passed 9,106 jobs. All 22 public theorem axiom checks use only the standard Lean foundations. Separate AI proof-scope review covered the algebra, both frequency signs and the prefix bounds. [Proof and checks](notes/LEAN-03-stoneham-normality.md).
+- The ledger now has 41 verified rows and 14 established or derived rows awaiting formalization. T38 remains the broader exponent-gap criterion.
+
+## 2026-12-06 · T38 formalization opened
+
+- **Scope:** Bailey–Crandall’s Theorem 4.8 for fixed coprime integers $b,c\ge2$ and increasing positive exponent sequences. Use the local R11 text and RQ-04 reconstruction. Fix each nonzero frequency before taking the prefix limit.
+- **Starting status:** T13 supplies modular lifting, residue spacing and Fourier bounds. Assign two independent formalization subtasks, the incomplete modular sum bound and the series-to-orbit transfer with arbitrary cutoffs. The growth hypotheses and final theorem still need to be connected to both subtasks.
+
+## 2026-12-06 · STATUS-SYNC-01 opened
+
+- **User-requested scope:** check and update README.md, CONTINUE.md and dashboard.html against the current local research, learning and publication-preflight records. Preserve existing edits and dated history.
+- **Starting status:** T13 is accepted with 41 verified ledger rows and 14 established/derived rows pending; T38 is in progress. Learning remains at 15 of 281 pairs, FND-16 next. The home still describes the initial release and lacks a current checkpoint; the dashboard header and selected status text are stale; the handoff contains an obsolete untracked-workflow claim and historical instructions that need clearer labels.
+- **Boundary:** documentation maintenance only, with saved build evidence rather than a fresh Lean build. No proof-status changes, repository publication or live deployment claim.
+
+## 2026-12-06 · STATUS-SYNC-01 completed locally
+
+- Updated README.md, CONTINUE.md and dashboard.html against the accepted T13 checkpoint (41 verified / 14 pending / five open-or-candidate ledger rows), active T38 work and learning progress (15 of 281 bilingual pairs; FND-16 next). README no longer describes the initial release or an empty local library. The handoff labels superseded checkpoints and corrects the now-tracked workflow and completed HOT-01 pointer. The dashboard includes learning/wiki/release lanes, completes LEAN-01 and leaves LEAN-03/P4 open.
+- **Labelled self-audit:** all 230 local link/anchor occurrences in the three requested files resolve. Ledger/backlog counts, saved 9,106-job T13 build and 22 public axiom outputs agree. Dashboard HTML nesting/IDs/tab references pass; existing CSS and JavaScript are byte-for-byte preserved. Whitespace checks passed. [Audit and limits](notes/STATUS-SYNC-01-audit.md) · [Saved checks](checks/STATUS-SYNC-01-checks.txt).
+- No fresh Lean/Jekyll build, browser visual review, external status refresh or publication action. Existing records and mathematical statuses were preserved. Continue T38 under its existing ownership; FND-16 remains the next learning assignment.
+
+## 2026-12-06 · LEAN-03 drafting batch
+
+- The user requested drafting the established and derived rows before batch verification. [Draft queue](notes/LEAN-DRAFT-QUEUE.md) accounts for all 14 rows from the last 41-row integrated checkpoint. Root integration and final declaration audits remain pending.
+- The [T38 draft](notes/LEAN-03-bailey-crandall.md) compiles in the pinned focused build. Separate AI-assisted scope review checked the residue, growth and prefix interfaces. The proof uses strict increase of the denominator exponents and an eventually nondecreasing gap ratio. The source also assumes nondecreasing denominator increments.
+- T19 uses the [pinned R90 source and local compatibility proof](notes/T19-source-port.md). The selector reads its decision from the preceding-prefix state, the output is infinite and the alphabet is fixed and uniform. The 23-module vendor closure compiles under the local pin, and the diagnostic declaration audit found only the standard foundational axioms. The exact unavailable Prove2Me source is a separate RQ-15.03 dependency.
+- T12, T18, T24, T25, T34 and T37 have supporting drafts recorded in the queue. Their source-specific arithmetic, construction or continuous-reduction gates remain open.
+
+## 2026-12-06 · T34 construction drafting resumed
+
+- T34 fixes an integer base at least two and a real exponent strictly between zero and one. The local R39 source gives the strict counting envelope. The prior draft supplies a numeral zero-run calculation, a real nonnormality criterion, and asymptotic floor-budget bounds.
+- The next proof stage constructs an increasing enumeration, bounds its count at each sufficiently large real cutoff, and shows that the prescribed runs occupy a positive share of its digit stream. Band arithmetic and enumeration have disjoint owners. Use focused Lean diagnostics while drafting and retain the combined acceptance gate.
+
+## 2026-12-06 · T34 full statement drafted
+
+- The band budgets enumerate a strictly increasing sequence of positive integers. Its inclusive count satisfies both strict bounds at every sufficiently large real cutoff. A fixed-length all-zero word violates normality after the numeral-run and boundary estimates. The base and counting endpoint match R39 p. 273. The construction gives a different proof of that theorem. [Proof and review](notes/LEAN-03-shiokawa.md).
+- The pinned focused build passed 9,063 jobs. A separate AI-assisted scope review checked the source endpoint, fixed-word limit and canonical digit transfer. The 234 finite endpoint controls are auxiliary checks. T34 joins T19 and T38 as a full-statement draft pending the integrated batch.
+
+## 2026-12-06 · T25 measure and frequency bridge drafted
+
+- The Gauss-map modules prove inverse-branch mass summation and full measure preservation. The frequency module proves the word/cylinder and Birkhoff average identities, then intersects the conditional fixed-word limits with the absolutely normal set. The pinned focused build passed 9,059 jobs. Separate AI-assisted review checked endpoints and the probability transfer. [Proof scope and sources](notes/T25-source-map.md).
+- T25 requires the almost-everywhere cylinder-frequency theorem. Gauss ergodicity and pointwise ergodic convergence are still open in the formalization. The pinned library search found related norm convergence and general ergodic definitions.
+
+## 2026-12-06 · T06 specification and boundary cases opened
+
+- Read the local Schmidt R51 scan, printed p. 299. The theorem prescribes a partition of the integer bases at least two, with all positive-common-power classes wholly on one side. Use the verified T05 base-power equivalence for necessity and T01/T02 for the two extreme partitions. Mixed partitions still need Schmidt’s independent construction.
+
+## 2026-12-06 · T06 necessary condition and extreme cases drafted
+
+- Lean proves the common-power equivalence relation on allowed bases and closure of a normal-base spectrum under its classes. Rationals realize the empty prescription and almost every real realizes the full prescription. The pinned focused build passed with 9,059 jobs. Schmidt’s mixed-spectrum construction remains open. [Source and proof scope](notes/T06-source-map.md).
+
+## 2026-12-06 · T18 pinned-source migration probe
+
+- The readily available R90 archive has the source for both compression entry points. A scratch-only compatibility build under Lean 4.35.0 reached 56 of 72 fresh modules on the full-alphabet route and 14 of 18 on the binary route. Initial repairs were confirmed in isolation. The root proofs and local binary model bridge still need compilation. [Files, diagnostics and next remedies](notes/T18-source-map.md#lean-4350-compatibility-probe--6-december-2026).
+
+## 2026-12-06 · T23 combinatorial reduction opened
+
+- R18 Theorem 1 and its proof on pp. 558–559 extract repeated prefixes from a bounded-complexity subsequence, then use the stammering transcendence criterion (Theorem 5). Begin with a fully symbolic fixed-length count and the repetition estimate. The arithmetic Subspace Theorem step remains independent.
+
+## 2026-12-07 · T23 repetition reduction drafted
+
+- The finite factor count gives a repeated word among bounded starts. If the original shift is small, Lean composes equalities to obtain a larger shift with a common segment of length at least half the original rounded down. Cofinal low-complexity lengths then give unbounded repeat periods with bounded relative preperiod. The pinned focused build passed 9,048 jobs. The Subspace Theorem consequence for irrational canonical expansions remains open. [Proof scope](notes/T23-source-map.md).
+
+## 2026-12-07 · T21 Cantor-measure interface opened
+
+- R67 uses fair independent ternary digits zero and one. The usual Cantor probability uses zero and two. Formalize their measure transport and the equivalence of their fixed-base normality events using T07. Cassels’s Fourier estimate for independent bases remains a separate input.
+
+## 2026-12-07 · T21 Cantor-measure transport drafted
+
+- Lean defines the fair product law and the ternary zero-one and zero-two pushforwards. The latter is supported on the usual Cantor set and is the scaling of the former by two. T07 transfers the fixed-base almost-everywhere normality event in both directions. The pinned focused build passed 9,059 jobs. Cassels’s cancellation estimate remains open in the formalization. [Scope and source](notes/T21-source-map.md).
+
+## 2026-12-07 · T18 full statement drafted
+
+- Both upstream proof roots compile under the project pin. The license and exact 86-module extension are recorded from the local R90 archive. The local bridges identify the normality predicates, exact finite records, prefix rates and the binary dimension endpoint. [Source and proof scope](notes/T18-source-map.md).
+- The focused repository build passed 9,160 jobs. The two upstream endpoints use the three usual foundational axioms. Separate AI-assisted scope review checked the recorder and losslessness conventions, both treatments of the zero prefix, and the liminf transfer. The integrated build and final public declaration audit remain part of batch acceptance. [Build excerpt](checks/T18-focused-build.txt).
+
+## 2026-12-07 · T16 discrepancy assembly opened
+
+- R16 defines the count on arbitrary time segments and half-open spatial intervals. The final proof assembles separate bounds for adjacent time segments and adjacent spatial intervals. Formalize these count identities and the transfer from the source's square-root bound to absolute normality. The construction with the explicit constant remains a separate obligation.
+
+## 2026-12-07 · T22 approximation interface opened
+
+- R17's source uses integer multiples close to integers and an effective nested dyadic interval construction. Draft the exact shift between its integer-multiple definition and Mathlib's Liouville predicate, together with the unique-point argument for shrinking closed intervals. The simultaneous effective Liouville and discrepancy refinement remains separate.
+
+## 2026-12-07 · T15 output and correctness interface opened
+
+- R15 produces digit prefixes, with separate mathematical-operation and elementary-operation bounds. Draft the canonical binary prefix interface for the pinned Turing-machine model and the equivalence between all-base simple normality and absolute normality used in the source. The refinement algorithm and bit-cost analysis remain separate.
+
+## 2026-12-07 · T15, T16 and T22 supporting proofs drafted
+
+- **T15:** the canonical binary prefix, unary-size polynomial-time target, computability transfer, and all-base simple-normality equivalence pass the 9,061-job focused build. The source's algorithm and bit-cost simulation remain. [Scope](notes/T15-source-map.md).
+- **T16:** the signed interval discrepancy is additive over either adjacent time segments or adjacent half-open spatial intervals. The square-root count-error bound implies absolute normality when established in every base. The focused build passed 9,051 jobs. The explicit bound's simultaneous construction remains. [Scope](notes/T16-source-map.md).
+- **T22:** Mathlib's Liouville predicate agrees with the source approximation convention, and shrinking nested closed intervals give a unique point. The focused build passed 2,305 jobs. The effective discrepancy and Liouville refinement remains. [Scope](notes/T22-source-map.md).
+- Every pending row now has scoped Lean code. Four full statements have focused builds. The ten remaining full-statement proofs, integrated root build and combined public axiom audit remain open. [Draft queue](notes/LEAN-DRAFT-QUEUE.md).
+
+## 2026-12-07 · Integrated Lean checkpoint opened
+
+- The user requested the integrated build and combined axiom audit for the current code. Integrate all 24 newly drafted modules through their dependencies and audit their public theorems, the shared changes and the vendored dependency graph. The starting ledger has 41 accepted rows, four full-statement drafts and ten partial drafts. Preserve the learning work.
+
+## 2026-12-07 · Current Lean batch integrated
+
+- The pinned root build passed 9,239 jobs with all 24 new modules. The combined audit checked 126 public theorems and 4,492 transitive declaration dependency sets, accepting only the standard foundational axioms.
+- T18, T19, T34 and T38 now meet their full-statement gates. Separate AI-assisted scopes are recorded. Ten rows have checked supporting proofs and retain their exact missing inputs. This brings accepted coverage to 45 ledger rows. [Build, audit and scope](notes/LEAN-03-batch-verification.md).
+
+## 2026-12-07 · T25 metric proof resumed
+
+- The integrated baseline includes Gauss measure preservation, cylinder measurability and a conditional existence result. The remaining inputs are pointwise ergodic convergence and Gauss-map ergodicity.
+- The public Fractal Geometry project supplies a pointwise ergodic proof in one Lean module. The direct shell GitHub API request failed DNS resolution. The read-only GitHub connector retrieved the module and Apache-2.0 license. Begin with an isolated pinned compatibility check before reusing it.
+
+## 2026-12-07 · T25 verified
+
+- Lean proves Gauss-map ergodicity from inverse-branch distortion and Lebesgue density. The unmodified R91 pointwise ergodic theorem transfers this to each fixed cylinder. The countable intersection yields a jointly absolutely normal and continued-fraction normal point. Separate AI-assisted scope review passed. [Proof record](notes/T25-source-map.md).
+- The pinned root build passed 9,243 jobs. All 29 public axiom checks and 108 transitive declaration checks passed. The ledger now records 46 verified rows and nine awaiting full formalization.
+
+## 2026-12-07 · T37 quadratic digit estimates resumed
+
+- Start with T37 because its fixed-word arithmetic estimate supports the polynomial concatenation route in T12. Fix the base, word length and word before the limit. The integrated baseline checks the reduction from the Nakai–Shiokawa main term. The source's digit-length bands, periodic interval counts and exponential-sum estimates are independent obligations.
+- Consulted the local R52, pp. 272 and 276–278. For the two integer quadratics, begin with additive-character orthogonality over a complete residue system. The incomplete intervals and the leading-digit bands still require separate estimates.
+
+## 2026-12-07 · T37 supporting proofs checked
+
+- The pinned focused build checks the exact residue-window count, quadratic character sum bounds, the deterministic main term for legal window starts and the integer rounding bound for complete and clipped inverse cells. The empty-word case follows from the deterministic estimate. [Focused build](checks/T37-focused-build.txt)
+- The separate AI-assisted scope review checked the endpoints, normalization, leading zeros, gcd factor and inverse-width argument. The remaining Lean tasks are to bound the finite weighted frequency sum, instantiate the high-position cell partition, and sum across radix powers. T37 and T12 remain open. [Proof checkpoint](notes/T37-quadratic-discrepancy.md)
+- The integrated build and combined axiom audit are deferred to the completed batch. Accepted coverage remains 46 ledger rows, with nine awaiting full formalization.
+
+## 2026-12-07 · T37 finite frequency estimate resumed
+
+- Keep the base and word fixed. Starting from the checked complete-period Fourier discrepancy, bound the divisor-weighted frequency sum uniformly in the modulus. Use the local R52 discussion and the direct position split recorded in the T37 note. Final integration, axiom checks and acceptance records remain deferred.
+
+## 2026-12-07 · T37 full statement checked in the focused build
+
+- The small-modulus Fourier error sums over complete periods with a bounded remainder. The large-modulus proof partitions the exact cutoff, uses the inverse-width telescope on complete cells and checks one or two clipped cells. The two error sums prove the fixed-word main term with linear error for (n^2) and (n^2+n). [Proof and scope](notes/T37-quadratic-discrepancy.md) · [Focused build](checks/T37-positions-focused-build.txt)
+- Continue T12 with the quadratic specialization. Its polynomial growth and boundary ratios are available from the aggregate transfer theorem. The general fixed-word arithmetic input for arbitrary integer-valued polynomials remains open.
+- The full root build, combined axiom audit and ledger acceptance are deferred to the completed proof batch.
+
+## 2026-12-07 · T12 quadratic cases and general transfer checked
+
+- Lean proves the normality of the two quadratic concatenations in every construction base. The general transfer now derives increase and growth on a tail from positive integer values of a nonconstant polynomial. Removing the initial terms preserves aggregate frequency convergence, and restoring their digits preserves normality.
+- The remaining T12 premise is the arithmetic convergence of the aggregate word frequencies for arbitrary polynomials in the source scope. [Proof checkpoint](notes/T12-polynomial-concatenation.md) · [Focused build](checks/T12-focused-build.txt)
+
+## 2026-12-07 · T12 general polynomial arithmetic resumed
+
+- Fix the base, word and word length. The two quadratic cases and the increasing-tail transfer already pass focused checks. Consult local R08 and R52 for the polynomial sum step. For convergence alone, aim to cover the digit positions away from both ends by repeated finite differencing with a lag scale chosen from the radix modulus. Control the remaining digit positions by counting them and then shrinking their proportion.
+
+## 2026-12-07 · T12 full statement checked in a focused build
+
+- Repeated forward differences reduce each central-scale polynomial phase to an affine phase. A finite set of circle Fourier tests controls the interval counts on every prefix. Only a bounded number of digit positions lie outside the scales selected for each tolerance. Their error and the incomplete-window correction are negligible compared with total digit length.
+- The full Lean theorem proves normality in every construction base for positive integer-valued, nonconstant real polynomials. The proof restores any finite initial non-increasing segment. [Focused build](checks/T12-general-focused-build.txt)
+- The integrated build, combined axiom audit and ledger acceptance remain deferred to the completed batch.
+
+## 2026-12-07 · T06 cross-base estimate resumed
+
+- R51 and R09 are available locally. R09 Lemmas 3.15–3.17 reduce the discrepancy bound for restricted-digit extensions to cosine products at independent base powers. Formalize the prime exponent witness for independence and the finite Fourier averaging step. The uniform decay of the cosine products and the simultaneous mixed-spectrum construction remain separate inputs.
+
+## 2026-12-07 · T06 supporting statements checked
+
+- Lean verifies the prime-exponent characterization of common powers, the finite digit-factor expansion, the even-alphabet cosine product bound and the mean-square averaging step. [T06 proof checkpoint](notes/T06-source-map.md) · [Focused build](checks/T06-schmidt-focused-build.txt)
+- The next missing input is the uniform decay estimate for cosine products at independent base powers. The mixed-spectrum construction and the remaining six partial theorem rows stay open.
+
+## 2026-12-07 · T06 prime-power counting resumed
+
+- Resume the local R51 §2 chain with Hilfssatz 1. The preceding Lean checkpoint supplies prime-exponent witnesses, finite restricted-digit averaging and the pointwise cosine bound from good pairs. Fix the two multiplicatively independent bases. First formalize the uniform prime-power congruence multiplicity using the pinned lifting-the-exponent lemmas. Uniform cosine decay and the mixed-spectrum construction remain unfinished.
+
+## 2026-12-07 · T06 prime-power and pair bounds checked
+
+- Focused Lean checks cover lifting the exponent at odd primes and at two, congruence-fiber multiplicity for normalized progressions, the exponential count of residues with too few good digit pairs, and stripping radix powers along one minimizing-prime index class. The high-quotient identities cover both zero runs and maximal-digit runs. [Proof checkpoint](notes/T06-source-map.md) · [Focused build](checks/T06-prime-pairs-focused-build.txt)
+- The remaining cross-base step is the uniform estimate across all minimizing-prime index classes and all digit cutoffs. The mixed-spectrum construction remains open. The integrated build and combined axiom audit remain deferred.
+
+## 2026-12-07 · T06 uniform class estimate resumed
+
+- Continue R51 Hilfssatz 3 with fixed independent bases. Partition normalized terms by a prime with bounded residual valuation and an index congruence. The prior focused build supplies the one-class progression identity, the unordered fiber bound, and the exceptional-pair counts.
+
+## 2026-12-07 · T06 uniform cross-base decay checked
+
+- Pinned Lean checks establish the normalized residue multiplicity, the logarithmic good-pair count, the uniform digit-cutoff estimate, and the power saving for the infinite cosine products at every positive prefix length. Constants are fixed with the two independent bases, before the cutoff and multiplier vary. [Proof checkpoint](notes/T06-source-map.md) · [Focused build](checks/T06-decay-focused-build.txt)
+- A separate AI agent implemented the single-block cutoff comparison and checked the two affected pair positions under decrement. The construction of a real with the prescribed mixed spectrum remains open.
+
+## 2026-12-07 · T06 prescribed spectra verified
+
+- Verified Schmidt's exact spectrum theorem for every set of radix bases closed under common positive powers. The proof combines uniform cross-base decay, finite simultaneous Weyl estimates, and a nested-cell schedule. Every fixed admitted test converges at all prefixes. Each excluded common-power class has a recurring canonical digit obstruction. [Proof and scope review](notes/T06-source-map.md#7-december-2026--full-spectrum-theorem-verified)
+- The pinned focused build passed 9,084 jobs and the integrated root build passed 9,264 jobs. All 109 public T06 theorem axiom checks use only standard Lean foundations. Separate AI-assisted reviews checked the decay and the full statement against the local sources. The ledger now records 47 verified rows, eight established or derived rows awaiting acceptance, and five open or candidate rows. [Root build](checks/T06-root-build.txt) · [Axiom output](checks/T06-axioms.txt)
+
+## 2026-12-07 · T23 arithmetic gap resumed
+
+- **Task and starting status.** T23 (LEAN-03): for each fixed integer base $b\ge2$, the canonical radix expansion of every irrational algebraic real has factor complexity with $p(k)/k\to+\infty$. Ledger status E, local proof "repetition reduction drafted", review box open. The untracked `lean/Normality/FactorComplexity.lean` is imported by the root and proves `exists_long_repeat_of_factorComplexity_le` and `exists_unbounded_repetitions_of_frequently_factorComplexity_le`. Unrelated tracked edits and untracked drafts in the working tree are preserved; the learning site is out of scope.
+- **Assumptions.** The digits are `radixDigits b x`, the canonical expansion of `Int.fract x` (no terminal run of $b-1$), numbered from zero. The integer part is discarded. Divergence is the real-valued statement `Tendsto (fun k => (p k : ℝ) / k) atTop atTop`; Adamczewski–Bugeaud state it as $\liminf p(n)/n=+\infty$, which is equivalent. The base is fixed throughout. Sources: R18 Theorems 1 and 5 and the proof of Theorem 1 (local PDF, pp. 6–13 of the extracted text); R65 Theorem 2.1 for context only.
+- **Plan.** Reuse the two repetition declarations, prove the canonical-digit bridge from matching digit windows to the small linear form $|b^a(b^p-1)x-M|<b^{-w}$, and prove the equivalence between real-ratio divergence and the eventual bounds $p(k)>\kappa k$. The Subspace Theorem consequence is not expected to be available in Mathlib v4.35.0; if no audited Lean source exists, state the missing arithmetic input as an explicit hypothesis and keep T23 open.
+
+## 2026-12-07 · T22 resumed (computable absolutely normal Liouville number)
+
+- **Initial status.** Ledger T22: E, "approximation and nested interval interface drafted", review open. `lean/Normality/LiouvilleApproximation.lean` (imported by the root) proves `liouville_iff_integerMultiple` and `existsUnique_mem_shrinking_intervals`. No Fourier, discrepancy, search or computability component exists.
+- **Source state.** R17 (local PDF) read at the opening theorem, §2 (Definitions 1–3, Lemma 4, Definition 5, Lemma 6), §3 (Lemmas 7–13) and §4 (Definition 14, Algorithm 4.1, Verification 4.2). The construction depends on Lemma 4, Bluhm's Fourier-decay estimate for measures supported on \(E(m,k)\). R17 cites it from Bluhm (Ark. Mat. 36 (1998), Lemma 3.2) and does not prove it. That paper is not in `library/`; the user was notified. Lemma 7 is cited from Becher–Slaman and rests on LeVeque's inequality (Kuipers–Niederreiter, Theorem 2.4).
+- **Assumptions.** Acceptance requires a single real that is (i) computable, in the project's sense `hasComputableBinaryPrefixes` (Mathlib TM2 model, unary length input, canonical binary output), (ii) Liouville in Mathlib's sense, and (iii) `isAbsolutelyNormal`. Bases and word lengths stay fixed before each prefix limit. Dyadic intervals are closed for the Liouville condition and half-open for digit output, as in R17 §4.1; endpoints are handled through irrationality of the limit.
+- **Session constraint.** At the user's request this session writes Lean without compiling it. Another model will build. Every new declaration is recorded as unbuilt until a pinned build and `#print axioms` output exist.
+
+## 2026-12-07 · T15 resumed (polynomial-time binary prefixes)
+
+- **Initial status.** Ledger T15: E, "digit prefix and runtime interface drafted", review open. `lean/Normality/EffectiveNormality.lean` (imported by the root) defines `binaryNormalityPrefix`, `hasPolyTimeBinaryPrefixes`, `hasComputableBinaryPrefixes` and proves `hasComputableBinaryPrefixes_of_polyTime` and `isAbsolutelyNormal_iff_simplyNormal_in_all_bases`.
+- **Assumptions.** Acceptance requires one absolutely normal real with a `Turing.TM2ComputableInPolyTime` witness for its canonical binary prefixes from unary length input. Computable output alone does not close T15. Arithmetic-operation counts (R15 Theorem 4.3), operand bit lengths and machine-simulation cost are tracked separately. R26 is an alternative only with a checked computation-model bridge. Same no-compile constraint as T22.
+
+## 2026-12-07 · T23 handoff note
+
+- The T23 conditional theorem, bridges and evidence files are recorded in the [T23 note](notes/T23-source-map.md#7-december-2026--canonical-digit-bridge-and-conditional-theorem). A separate AI-assisted proof-scope review agreed with the scope: `StammeringTranscendenceCriterion` is a faithful, true consequence of R18 Theorem 5 at β = b; the conditional theorem states exactly T23; the bridges are correctly indexed; 4κ and 1 + 1/(3κ) are valid parameters. Following its note, the module docstring now says the criterion carries the entire Subspace Theorem input. After that edit, the focused build (9,050 jobs), the 19-entry axiom audit (standard axioms only) and the 9,264-job replay were re-run and passed. The direct root-module compile was not re-run after the docstring edit (it exceeded the per-call limit and was then stopped), so [the root record](checks/T23-root-build.txt) describes the run before that edit. T23 stays open.
+
+## 2026-12-07 · T22/T15 shared drafts written without compilation
+
+- At the user's request no Lean was compiled; another model will build. New unbuilt modules: [BlockDiscrepancy.lean](../lean/Normality/BlockDiscrepancy.lean) (R15 Lemmas 3.1, 3.3, Corollary 3.2), [RadixIntervalRefinement.lean](../lean/Normality/RadixIntervalRefinement.lean) (R15 Lemma 3.4; endpoint-safe canonical digit and binary-prefix extraction for irrational points of closed radix intervals) and [LiouvilleAssembly.lean](../lean/Normality/LiouvilleAssembly.lean) (R17 Definition 14, irrationality from absolute normality, Liouville from Definition 14 intervals, nested-interval assembly, arithmetic core of Bluhm (8)). All three are imported by the root. [Audit script](checks/T22-T15-axioms.lean), not yet run.
+- Bluhm (1998) and (2000) were supplied by the user and added as R93/R94. Bluhm Lemma 3.2 = R17 Lemma 4 is the main T22 mathematical dependency.
+- A separate AI-assisted proof-scope review (read-only) found no mathematical error and no over-claim. It flagged one definite compile issue (an undetermined `k` in the binary-prefix rewrite), several fragile spots and two over-strong docstrings; all were fixed before the files were finalized. It added two T22 obligations: a decidable Liouville certificate for the search (Definition 14 over a whole interval is only semi-decidable), and stage/prefix bookkeeping.
+- Both tasks stay open. Exact obligations are in the [T22 note](notes/T22-source-map.md#7-december-2026--assembly-shared-refinement-lemmas-and-the-bluhm-dependency) and the [T15 note](notes/T15-source-map.md#7-december-2026--shared-discrepancy-and-refinement-lemmas-cost-model-separated).
+- The connection to the Mac dropped during the record updates; the edits were applied after it reconnected. Two temporary note fragments and three identical `-1.lean` duplicates (created when the desktop app saved delivered files) are in `_to_delete/` because deletion is not enabled in the project folder.
+
+## 2026-12-07 · T22 limit transfer drafted (no compilation)
+
+- New unbuilt module [R17LimitTransfer.lean](../lean/Normality/R17LimitTransfer.lean), imported by the root. It contains: grid-interval control implies uniform distribution and, via Wall, normality; the counting cores of R17 Lemma 12 (closeness with \(E\) exceptional indices, intervals kept away from 0 and 1); R17 Lemma 13 in count form; and the T22 reduction `existsUnique_absolutelyNormal_liouville_of_grid`. The [audit script](checks/T22-T15-axioms.lean) now lists its 11 public theorems.
+- R17 Lemma 7 is covered by the already verified `finite_fourier_tests_control_arc` / `finite_fourier_tests_control_prefix`.
+- Condition 2.1 cannot follow from Mathlib's Chebyshev constants for primes in [M, 2M], but does for (M, 4M]; the formalization will use E(m,k) with primes in [m, 4m). [Note](notes/T22-source-map.md#7-december-2026-continued--limit-transfer-and-the-t22-reduction)
+- T22 stays open: (A) construction and stage existence (Lemmas 8–11, Bluhm Lemma 3.2), (B) computability.
+
+## 2026-12-07 · T22 Bluhm primes drafted (no compilation)
+
+- New unbuilt module [BluhmPrimes.lean](../lean/Normality/BluhmPrimes.lean), imported by the root. It contains an explicit Chebyshev lower bound for primes in (M, 4M] from Mathlib's θ bounds, R17 Definition 3 with primes in [m, 4m) (`bluhmSet`), and the link from `bluhmSet` to R17 Definition 14. The [audit script](checks/T22-T15-axioms.lean) lists three more theorems. T22 stays open. [Note](notes/T22-source-map.md#bluhm-primes-and-support-7-december-2026-unbuilt)
+
+## 2026-12-07 · T22 Bluhm bump drafted (no compilation)
+
+- New unbuilt module [BluhmBump.lean](../lean/Normality/BluhmBump.lean), imported by the root: \(\int_{-R}^{R}F_R=1\), \(c_0=1\), \(\lvert c_n\rvert\le1\). Four more theorems added to the [audit script](checks/T22-T15-axioms.lean).
+- Source issue recorded: Bluhm's \(F_R\) is \(C^1\), not \(C^2\) as stated. The coefficient decay \(\lvert c_n\rvert\le n^{-2}R^{-2}\) still holds by integration by parts on the support (constant about 0.15). [Note](notes/T22-source-map.md#bluhm-bump-7-december-2026-unbuilt)
+- T22 stays open. Next: the coefficient decay, Bluhm (5) and (9), Step 1.
+
+## 2026-12-07 · T22 bump decay and Bluhm Step 1 drafted (no compilation)
+
+- New unbuilt modules [BluhmBumpDecay.lean](../lean/Normality/BluhmBumpDecay.lean) and [BluhmStepOne.lean](../lean/Normality/BluhmStepOne.lean), imported by the root. They give \(\lVert c_n\rVert\le1/(n^2R^2)\) by interval integration by parts, Bluhm (5) as the definition of \(\hat g_M\), the divisor-count bound, Bluhm (8) for \(P_M\), and the large-\(k\) decay (9). The [audit script](checks/T22-T15-axioms.lean) lists ten more theorems.
+- T22 stays open. Remaining for Lemma 3.2: coefficient identification for the periodic \(g_M\), the eventual prime count, Steps 2–3. [Note](notes/T22-source-map.md#bump-decay-and-bluhm-step-1-7-december-2026-unbuilt)
+
+## 2026-12-07 · T12 and T37 integration resumed
+
+- Both full statements have prior focused builds. T12 fixes the construction base and assumes a nonconstant polynomial with positive integer values at the positive integer inputs. T37 fixes the base and word and uses inclusive natural cutoffs for the two quadratic numeral sequences, including the empty word. Integrate the full statements in the root, repeat the pinned build and audit the public theorem dependencies. Preserve the separate T22/T15 drafts and the learning website.
+
+## 2026-12-07 · T12 and T37 verified
+
+- Integrated the exact polynomial concatenation normality theorem and quadratic word-count asymptotic. The pinned focused build passed 9,081 jobs. The integrated check passed 9,273 imported-target jobs and compiled a temporary root excluding the eight unbuilt T22/T15 imports.
+- All 89 public theorem axiom checks list only standard Lean foundations. Separate AI-assisted review confirmed both theorem scopes. The ledger records 49 Lean-verified rows, six established or derived rows awaiting acceptance and five open or candidate rows. [Evidence](notes/T12-polynomial-concatenation.md#integrated-verification--7-december-2026)
+
+## 2026-12-07 · RQ-15 PaperLib source audit started
+
+- User requested a reuse assessment of `google-deepmind/formal-papers`. Compare pinned source declarations with the current Lean ledger and open proof obligations. Local Git access to GitHub failed at DNS resolution. The public GitHub connector provides source access for this audit.
+
+- Source-checked revision `91adefe6461210c45db016e24d90cbff62062886`. T22 has a direct candidate for the local Bluhm kernel interface. RQ-06 has a general Davenport–Erdős–LeVeque implementation. Compared the declarations with R17 Lemma 4, including the logarithmic envelope, support endpoints and normalization. Five source files and the license were saved and verified by Git blob ID. No project import or Lean build was performed. [Audit](notes/RQ-15-paperlib-audit.md) · [R95](../library/REFERENCES.md#bluhm-sources-for-r17-lemma-4--7-december-2026).
+
+## 2026-12-07 · RQ-14/RQ-15 PaperLib frontier follow-up started
+
+- User requested a wider search of the root and dated repositories, local source downloads, and application to open π routes or established Lean backlog results. Compare exact theorem hypotheses with DEN, FRC, HOT, RIG, GFN and T15–T24. Keep source-level evidence distinct from local proof acceptance.
+
+- Saved ten exact PaperLib Lean files under R95. GFN-01's BBP generating-function identity and π evaluation, and HOT-05's grid equivalences, passed the two scoped builds and 7 axiom checks. The 9,274-job target build and temporary root compilation passed with the eight earlier T22/T15 drafts excluded. The HOT discrepancy inequality and DEN benchmark were applied at text level. [Proof obligations](notes/RQ-15-paperlib-frontier.md) · [Check record](checks/RQ-15-paperlib-frontier-checks.txt).
+- User supplied R96–R98. Opened and identified all three files; BOURGAIN.pdf is the full 19-page article. Read R96 Theorem 6 and Corollaries 13/16, R97 Theorem 6 and R98 Theorems 1.1/2.7. Added a DEN complete-cycle application outside an explicit exceptional set of primes, a T24 all-base reduction constraint and a Cantor separation control for FRC-02. These are text-level applications. [Bibliography](../library/REFERENCES.md#paperlib-frontier-follow-up--7-december-2026).
+
+## 2026-12-07 (evening) · T22 drafts built; PaperLib Bluhm estimate ported
+
+- **Initial status for this session:** T22 open; the eight drafts were unbuilt and excluded from the scoped root build; PaperLib R95 had been source-checked but not built. Target: one witness with `isAbsolutelyNormal x ∧ Liouville x ∧ hasComputableBinaryPrefixes x`.
+- **Builds.** All eight drafts build in the pinned environment (VM work copy; package artifacts mirrored locally because the shared-folder mount caps open files). Four kinds of fixes were needed. All 42 audited theorems depend only on `propext`, `Classical.choice` and `Quot.sound`. [Builds](checks/T22-T15-focused-builds.txt) · [Axioms](checks/T22-T15-axioms.txt)
+- **Bluhm estimate.** Assessed the PaperLib port first, as instructed. `TakagiFunction` and the three Bluhm modules compile unchanged except for imports. TauCeti's 52-module dependency closure was replaced by a 270-line selection, keeping four decay lemmas and the derivative identity verbatim and re-proving the two real-valuedness lemmas. R17 Lemma 4 (`Fourier.norm_fourier_mul_bluhmPrimeKernel_sub_le`) and the kernel facts use only the standard axioms. Compatibility (prime window, Fourier convention, strict support, positive localized mass instead of Lemma 6's equality, enlarged logarithmic envelope) is recorded in the [source map](notes/T22-source-map.md#7-december-2026-evening--drafts-built-r17-lemma-4-ported-from-paperlib). The [port](../lean/PaperLib/README.md) is added to `lean/lakefile.toml` as library `PaperLib`.
+- **T22 stays open.** Remaining: the second moment under ψ·g_{M,k} (R17 Lemmas 8–10), Lemmas 7 and 11, Algorithm 4.1 with decidable tests and termination, the limit through the built reduction theorem, and the `TM2Computable` witness.
+
+## 2026-12-07 · T21 cancellation resumed
+
+- Fix a base multiplicatively independent of three and a nonzero Fourier frequency before the prefix limit. Reuse the checked fair-bit pushforwards and T06 cosine-product decay. The outstanding inputs are the Fourier bound for the Cantor law, the metric cancellation step and the simultaneous conclusion.
+
+## 2026-12-07 (late evening) · T22: absolutely normal Liouville number, non-effective
+
+- **Initial status for this session:** T22 open; R17 Lemma 4 ported; Lemmas 7–11, the stage search and the limit unformalized.
+- **Result:** four new modules prove `Normality.exists_absolutelyNormal_liouville : ∃ x, isAbsolutelyNormal x ∧ Liouville x`, with the witness the common point of the nested dyadic intervals `stI`. Each module compiled in the pinned environment, and 13 audited theorems use only the standard axioms. [Axioms](checks/T22-bugeaud-axioms.txt) Added to `lean/Normality.lean`. The full root build was not run here; please run it on the Mac host.
+- **Method:** second moment against \(\varphi g_{M,k}\); Markov selection of one point; a strict Liouville certificate with denominator \(2^mP\); window sums over cube blocks clipped to stage ranges; the normality limit through `schmidt_isNormalReal_of_stages`. Details are in the [source map](notes/T22-source-map.md).
+- **T22 stays open:** the construction uses `Classical.choose` and a non-explicit constant, so `hasComputableBinaryPrefixes` is not proved for the witness. The missing statements and a selection-rule plan are recorded.
+
+## 2026-12-07 · T21 verified
+
+- The fair ternary digit product gives the Cantor cosine bound. Schmidt's uniform estimate gives a power-saving second moment. Polynomially spaced prefixes and interpolation yield almost-everywhere cancellation at every prefix. Rational scaling and countable intersections give simultaneous normality for the usual Cantor law in every admissible base. Separate AI-assisted review matched the scope to Cassels.
+- Focused build passed 9,081 jobs. The full pinned root build passed 9,297 jobs and all 12 public theorem axiom checks used standard foundations. The ledger now has 50 verified rows and five established or derived rows awaiting formalization. [Proof and checks](notes/T21-source-map.md#7-december-2026--cancellation-and-simultaneous-normality)
+
+## 2026-12-07 · T23 arithmetic integration resumed
+
+- The canonical digit, bounded preperiod and frequency-divergence bridges are already checked. Fix the integer base (b\ge2) and an irrational algebraic real. Retrieve the recorded R92 revision, inspect only the transitive source needed for the integer-base stammering criterion, and audit it against pinned Lean and Mathlib before transferring its result to the local theorem.
+
+## 2026-12-07 (night) · T22: effective witness
+
+- **Initial status for this session:** non-effective `exists_absolutelyNormal_liouville` proved; no decidable selection rule.
+- **Result:** four new modules (`R17FourierCounts`, `R17Effective`, `R17EffectiveLimit`, `R17EffectivePrefix`, about 1,500 lines) define an effective, level-adaptive bounded search. They prove that its limit `effX` is absolutely normal and Liouville, and that `binaryNormalityPrefix effX n = effPrefix n` for an executable `effPrefix`. All audited theorems use the standard axioms. [Axioms](checks/T22-effective-axioms.txt) The new modules are added to the root `lean/Normality.lean`; please run the root build on the Mac host.
+- **T22 stays open:** `Computable effPrefix` and the `Computable → TM2Computable` bridge are not yet proved. `t22_of_computable_bridge` states exactly this reduction.
+
+## 2026-12-07 (late night) · T22: computability of the witness's prefixes
+
+- `R17EffectivePrimrec` proves `Primrec effState` and `computable_binaryNormalityPrefix_effX`, using the standard axioms only. [Axioms](checks/T22-effective-axioms.txt)
+- **T22 stays open:** the remaining statement is the bridge from `Computable` to `TM2Computable` with unary input and Boolean output. `t22_of_bridge` derives the full T22 target from it. The plan is in the [source map](notes/T22-source-map.md).
+
+## 2026-12-07 (final) · T22 complete
+
+- **Initial status for this session:** T22 reduced, through `t22_of_bridge`, to the bridge `Computable → TM2Computable`.
+- **Result:** `TM2BridgeCode` and `TM2Bridge` (about 550 lines) prove `tm2Computable_of_computable`. `Normality.T22` proves `t22_computable_absolutelyNormal_liouville` and `effX_t22` for the single witness `effX`. All audited theorems use only `propext`, `Classical.choice` and `Quot.sound`. [Axioms](checks/T22-final-axioms.txt)
+- **Gates:** the focused `lake build Normality.T22` passes. The root gate passed in two parts because of the VM's 180 s limit: all dependency modules built, then `lean Normality.lean` exited 0. [Root build](checks/T22-root-build.txt) A single `lake build` on the Mac host is recommended.
+- **T22 marked complete.**
+
+## 2026-12-07 · T23 verified
+
+- Recovered and pinned the R92 transitive source closure for the integer-base stammering theorem. The four compatibility edits address imports, a declaration-name collision and fractional-ideal simplification. Lean checked the exact criterion bridge and unconditional canonical factor complexity theorem.
+- The focused build passed 9,194 jobs. The full root build passed 9,449 jobs. Four transitive axiom checks used standard foundations. Separate AI-assisted review confirmed the mathematics and scope. The ledger now has 52 Lean-verified rows and three established or derived rows awaiting formalization. [Proof and checks](notes/T23-source-map.md#7-december-2026--unconditional-theorem-verified)

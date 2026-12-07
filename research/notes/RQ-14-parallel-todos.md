@@ -67,6 +67,7 @@ $$R_n=\sum_{j=0}^{n}\sum_r c_r\frac{16^{n-j}\bmod(8j+r)}{8j+r},\qquad T_n=\sum_{
 - [x] **HOT-03.** The same domination factor applies to every fixed radix-grid union. The invariant-limit argument gives the Piatetski–Shapiro implication (T09/T31). [Proof and checks](LEAN-03-normality-core.md#t09t31--uniform-cylinder-domination).
 - [ ] **HOT-04.** Formalize the strong criterion with $\liminf_{k\to\infty}\limsup_{N\to\infty}$ along each infinite stream's nested cylinders. Verify it first on the source's Stoneham example before specializing a π criterion. (R37 Theorem 3.5 and §4.)
 - [x] **HOT-05.** T59 completes the finite gate with an exact integer certificate for the candidate endpoint count at fixed hexadecimal length. A sublinear count for each fixed cell or a common hot-spot constant remains an independent estimate. [Proof and controls](RQ-14-HOT-01-endpoint-visits.md).
+- [ ] **HOT-05 quantitative follow-up.** Use the [PaperLib closed-arc estimate](RQ-15-paperlib-frontier.md#hot-05--a-fourier-bound-for-the-existing-endpoint-certificate) on the scaled residue phase. Port the estimate or reproduce its proof and bound the frequency-weighted aggregate independently of T48's cancellation hypothesis.
 
 **Open for π.** Prove the true visit bound at all required intervals or all relevant shrinking chains. A bound for one fixed length can be retained as a smaller result.
 
@@ -77,13 +78,14 @@ $$R_n=\sum_{j=0}^{n}\sum_r c_r\frac{16^{n-j}\bmod(8j+r)}{8j+r},\qquad T_n=\sum_{
 - [ ] **DEN-03.** Separate base-prime factors from the reduced denominator. Prove the known complete-cycle estimate in one prime or prime-power family using the multiplicative order. (DEN-02, RQ-05.)
 - [ ] **DEN-06.** Use the residue recurrence to verify that the period for $1/(b^m-1)$ is exactly $m$, with no earlier repeated start. (DEN-02.)
 - [ ] **DEN-04.** Verify a partial-cycle exponential-sum lemma for one fixed-prime-support family, including its dependence on the cutoff, modulus and frequency. Reproduce one Stoneham proof input before attempting a wider family. (DEN-03, R11 or R76.)
+- The [prime-modulus completion benchmark](RQ-15-paperlib-frontier.md#den-0305--prime-modulus-benchmark-and-the-cost-of-completing-a-partial-orbit) makes the needed twisted sums explicit and gives the range in which a square-root bound yields a saving. The varying-modulus BBP phase still requires its own estimate.
 - [ ] **DEN-05.** Split the relevant BBP/alternative denominator set into the family covered by the lemma and its complement. Derive the exact error term contributed by the complement and preserve partial orbit endpoints. (DEN-04, BBP-04 or BEL-03.)
 
 **Open for π.** Control the full varying-modulus phase or construct a new truncation family with a negligible complement. An Artin-prime support theorem for a different number is a control with an additional missing transfer.
 
 ## GFN, RIG and FRC · Special functions and ergodic transfer
 
-- [ ] **GFN-01 · Ready.** For one BBP coefficient $1/(8n+r)$, prove the coefficient recurrence and the formal power-series differential identity $(8z D+r)f(z)=1/(1-z)$. (R28, R56 §5.)
+- [x] **GFN-01.** Prove the coefficient recurrence for $1/(8n+r)$ and the formal power-series identity $(1-z)(8zD+r)f(z)=1$ for $r>0$. The same module identifies the full rational BBP generating function and proves evaluation at $1/16$ gives π. [Lean](../../lean/Normality/BBPGeneratingFunction.lean) · [PaperLib comparison](RQ-15-paperlib-frontier.md#backlog-and-related-approaches).
 - [ ] **GFN-02.** Establish an exact π special value and check one stated G-function criterion for its series, with hypotheses and denominators recorded. (GFN-01, BBP-03, R56 Theorem 5.2.)
 - [ ] **GFN-03.** Formulate a candidate arithmetic consequence of that differential equation on a finite block of coefficients or residues. Check whether it yields an all-prefix estimate for the evaluated number. (GFN-02.)
 - [x] **RIG-01.** For the average over $0\le m<M$, $0\le n<N$ of $f(T_a^mT_b^n x)$, prove that shifting the $m$ index changes the mean by at most $2\|f\|_\infty/M$. Derive the symmetric $n$ bound. (Finite telescoping and commutation.) [Verified proof](LEAN-prefix-and-radix.md).

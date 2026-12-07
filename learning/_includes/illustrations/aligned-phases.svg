@@ -1,0 +1,4 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='aligned-phases' %}</g>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="26"><text x="290" y="132">0</text><text x="360" y="132">0</text><text x="430" y="132">1</text><text x="500" y="132">1</text><text x="570" y="132">0</text></g><path d="M265 155v11h120v-11 M405 155v11h120v-11 M335 195v11h120v-11 M475 195v11h120v-11"/><text x="430" y="270" fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="23">phases 1,3,… / 2,4,…</text>
+</svg>

@@ -1,0 +1,15 @@
+# T22 non-effective R17 construction: axiom audit (7 December 2026)
+# Lean 4.35.0, Mathlib v4.35.0; modules R17SecondMoment, R17GoodPoint, R17Stage, R17Construction
+'Normality.exists_absolutelyNormal_liouville' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_absolutelyNormal_liouville_stI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isNormalReal_of_mem_stI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.stI_block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.stage_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_stage_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.liouville_near_bluhm_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.windowFreq_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_bluhmDensity_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_bluhmTheta_le_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.sum_sum_rpow_neg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_pos_forall_lt_one_of_sum_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.integral_mul_norm_sum_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]

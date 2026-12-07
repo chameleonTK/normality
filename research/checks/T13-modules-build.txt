@@ -1,0 +1,2 @@
+✔ [9065/9065] Built Normality.StonehamCancellation (19s)
+Build completed successfully (9065 jobs).

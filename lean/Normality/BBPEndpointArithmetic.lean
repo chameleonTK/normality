@@ -53,6 +53,18 @@ theorem bbpEndpointHit_iff (n k a : ℕ) :
   rw [mul_comm ((min r (d - r) : ℤ) : ℝ)]
   norm_cast
 
+/-- Checking all endpoints of a fixed hexadecimal grid is equivalent to one
+circle distance test at the correspondingly scaled BBP residue. -/
+theorem bbpGridEndpointHit_iff (n k : ℕ) :
+    (∃ a : ℕ, a < 16^k ∧ bbpEndpointHit n k a = true) ↔
+      dist ((((16 : ℝ)^k * bbpResidue n) : ℝ) : UnitAddCircle) 0 ≤
+        (16 : ℝ)^k * (1 / (15 * ((n : ℝ) + 1)^2)) := by
+  simp only [bbpEndpointHit_iff]
+  have h := (dist_mul_grid_le_iff (B := 16^k) (by positivity) (bbpResidue n)
+    (1 / (15 * ((n : ℝ) + 1)^2))).symm
+  push_cast at h
+  exact h
+
 /-- The error budget for a fixed radix cell counts each start at most once,
 including when its two endpoint neighborhoods overlap. -/
 def bbpCellEndpointCount (starts : Finset ℕ) (k a : ℕ) : ℕ :=

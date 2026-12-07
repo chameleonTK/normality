@@ -1,0 +1,5 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='borel-fixed-base' %}</g>
+<path d="M247 107h105v63H247z M247 203h105v63H247z M355 140l74 46 M355 234l74-46 M429 187h57 M477 180l9 7-9 7"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="23"><text x="299" y="148">S₁ / J₁</text><text x="299" y="244">S₂ / J₂</text><text x="541" y="194">C / N</text><text x="541" y="237">→ p</text></g>
+</svg>

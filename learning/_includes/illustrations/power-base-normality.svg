@@ -1,0 +1,4 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='power-base-normality' %}</g>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif"><text x="315" y="125" font-size="31">b</text><text x="435" y="125" font-size="31">↔</text><text x="555" y="125" font-size="31">bᵐ</text><text x="435" y="254" font-size="24">r = 0, …, m−1</text></g><path d="M290 166h58 M370 166h58 M450 166h58 M530 166h58 M319 177v28 M399 177v28 M479 177v28 M559 177v28"/>
+</svg>

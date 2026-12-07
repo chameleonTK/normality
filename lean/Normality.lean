@@ -10,6 +10,7 @@ import Normality.Wall
 import Normality.RationalOrbits
 import Normality.FourierCharacters
 import Normality.BBP
+import Normality.BBPGeneratingFunction
 import Normality.BBPOrbit
 import Normality.FiniteAttractors
 import Normality.Compatibility
@@ -44,6 +45,45 @@ import Normality.Concatenation
 import Normality.ConcatenationGrowth
 import Normality.ClassicalConcatenation
 import Normality.StonehamBaseSix
+import Normality.StonehamCancellation
+import Normality.BasePrescription
+import Normality.SchmidtSpectrum
+import Normality.BaileyCrandall
+import Normality.CantorIndependentBases
+import Normality.ConcatenationAggregate
+import Normality.ContinuedFractionNormality
+import Normality.GaussErgodicity
+import Normality.EffectiveNormality
+import Normality.BlockDiscrepancy
+import Normality.RadixIntervalRefinement
+import Normality.FactorComplexity
+import Normality.AlgebraicComplexityVerified
+import Normality.FiniteStateCompression
+import Normality.FiniteStateDimension
+import Normality.LiouvilleApproximation
+import Normality.LiouvilleAssembly
+import Normality.R17LimitTransfer
+import Normality.R17SecondMoment
+import Normality.R17GoodPoint
+import Normality.R17Stage
+import Normality.R17Construction
+import Normality.R17FourierCounts
+import Normality.R17Effective
+import Normality.R17EffectiveLimit
+import Normality.R17EffectivePrefix
+import Normality.R17EffectivePrimrec
+import Normality.TM2BridgeCode
+import Normality.TM2Bridge
+import Normality.T22
+import Normality.BluhmPrimes
+import Normality.BluhmBump
+import Normality.BluhmBumpDecay
+import Normality.BluhmStepOne
+import Normality.QuadraticNumeralCounts
+import Normality.QuadraticConcatenation
+import Normality.PolynomialDigitCounts
+import Normality.QuantitativeDiscrepancy
+import Normality.Shiokawa
 
 /-!
 Root module for the Normality formalization library.

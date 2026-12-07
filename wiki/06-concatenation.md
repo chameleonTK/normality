@@ -42,4 +42,4 @@ The full fixed-word concentration argument, density comparison, concatenation-bo
 
 **Research transfer:** characterize which counting, concentration and local digit estimates are sufficient for arbitrary prefixes. See RQ-02 and RQ-03 in [agent backlog](../research/AGENT-TODO.md).
 
-Sources: [R02, R06–R08, R25, R38–R39, R52, R54, R90](../library/REFERENCES.md). The polynomial theorems T12/T37 and sparse-count counterexample T34 retain their text/source status; the T10/T11 verification does not formalize them.
+Sources: [R02, R06–R08, R25, R38–R39, R52, R54, R90](../library/REFERENCES.md). [T34 verifies the construction](../research/notes/LEAN-03-shiokawa.md) with the inclusive real cutoff and a fixed zero-word obstruction. [T12 verifies polynomial concatenation normality](../research/notes/T12-polynomial-concatenation.md) in every fixed construction base. [T37 verifies the fixed-word logarithmic main term with linear error](../research/notes/T37-quadratic-discrepancy.md) for squares and for \(n^2+n\).

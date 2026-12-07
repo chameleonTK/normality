@@ -24,8 +24,6 @@ exclude:
   - README.md
   - BLOG_TODOS.md
   - LOGS.md
-  - READING-TODO.md
-  - PILOT.md
   - content
   - templates
   - tests

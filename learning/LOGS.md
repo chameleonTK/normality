@@ -1,6 +1,10 @@
 # Learning blog session log
 
-[Backlog](BLOG_TODOS.md) · [Curriculum](READING-TODO.md)
+[Backlog](BLOG_TODOS.md) · [Reader milestones](BLOG_TODOS.md#reader-milestones)
+
+This is chronological history. Earlier next steps, session boundaries and build
+counts describe their dated revisions; use [the current backlog](BLOG_TODOS.md#progress-and-resumption)
+for the active assignment.
 
 ## 2026-12-04 · BLOG-01 opened and completed
 
@@ -26,7 +30,7 @@
 - **BLOG-03 and BLOG-05.** Built 32 static HTML pages, including both indexes and labs, and checked 806 relative references, translation links and fragments. A clean second build matched the local preview byte-for-byte. In the browser under a simulated /normality/ project path, verified an English article, the same Thai article via its language link, the solution disclosure, Thai lab states, and the 390-pixel mobile layout. The mobile contents menu now folds below the article heading. This was a technical and mathematical self-audit. No participant results were collected.
 - **BLOG-04.** Four automated tests passed, covering overlapping and absent blocks, normalization of whitespace and hexadecimal letters, and rejection of invalid input. In the Thai lab, confirmed that 000 produces two occurrences of 00, that 0102 triggers a base-2 validation message, and that the π preset switches to decimal and yields 49 complete two-digit starts.
 - **BLOG-06.** Added a manually dispatched [Pages workflow](../.github/workflows/learning-pages.yml). Parsed its YAML and checked that the designated artifact contains only the generated site and runtime assets. The workflow is prepared locally and has not run on GitHub.
-- **BLOG-08 and BLOG-09.** Prepared the [bilingual pilot protocol and live smoke test](PILOT.md). BLOG-08 remains open for authentic undergraduate observations and revisions. BLOG-09 remains open pending authorization to publish and a live deployment to verify.
+- **BLOG-08 and BLOG-09.** Prepared the [bilingual pilot protocol and live smoke test](README.md#undergraduate-reading-pilot). BLOG-08 remains open for authentic undergraduate observations and revisions. BLOG-09 remains open pending authorization to publish and a live deployment to verify.
 
 ## 2026-12-04 · BLOG-08 and BLOG-09 preflight resumed
 
@@ -35,7 +39,7 @@
 
 ### Preflight results
 
-- **BLOG-08.** Rehearsed the mathematical answer key with exact interval endpoints, overlapping counts, the base-power example and the balanced-prefix control. Clarified the Thai base-4-to-base-8 solution by naming base 64 as the intermediate step. Added an observation sheet in [PILOT.md](PILOT.md). Participant observations and any resulting revisions are pending.
+- **BLOG-08.** Rehearsed the mathematical answer key with exact interval endpoints, overlapping counts, the base-power example and the balanced-prefix control. Clarified the Thai base-4-to-base-8 solution by naming base 64 as the intermediate step. Added an observation sheet in [pilot protocol](README.md#undergraduate-reading-pilot). Participant observations and any resulting revisions are pending.
 - **BLOG-09.** Added `--site-url` to [check.py](check.py). Under a simulated project URL, verified all 32 pages and both runtime assets against the local build. Confirmed that it rejects a stale Thai article and a missing lab script. The 806 internal-reference checks and all four lab tests passed again. A live deployment remains pending authorization.
 
 ## 2026-12-04 · BLOG-10 opened
@@ -48,7 +52,7 @@
 - **Editorial scope.** Rewrote the Thai homepage, article titles and text, navigation, captions, and lab prompts. Used the question-led exposition and worked examples in the user's [entropy](https://chameleontk.github.io/understanding-information-entropy/), [π](https://chameleontk.github.io/pi-is-transcendental/), and [SHAP](https://chameleontk.github.io/understanding-shap/) essays as style references. Expanded all fourteen articles in both languages, with independently structured treatments, displayed equations, intralanguage reading links and bilingual worked checkpoints. Both home illustrations now begin with 3.1415.
 - **Mathematical self-audit.** Checked fixed-base and fixed-word quantifiers, canonical endpoints, overlap counting, all-prefix versus subsequential limits, Stoneham's incomplete sums, the common domination multiplier, the constructive square-checkpoint schedule, and the difference between empirical and asymptotic claims. Reused local theorem and source records for the named results. Exact small controls passed for nonleading concatenation windows, Stoneham's reduced phase identity, and the BBP modular signs and tail coefficient estimate. The BBP bound applies to coefficients with j ≥ 1, sufficient for all tails used in the reduction. The learning text labels the open pointwise Fourier and recurrence inputs separately from the verified implications.
 - **Verification.** Both builds produced the same 32 pages and assets byte-for-byte. The static checker followed 900 relative references and verified the five visible SVG digit labels and accessible description on both homepages. The four lab tests passed. Chrome rendered the Thai Champernowne article and showed its section links and checkpoint. The browser session did not complete a fresh interactive walkthrough of the final build.
-- **Next ready work.** [BLOG-08](PILOT.md) awaits participant observations. BLOG-09 awaits an authorized deployment and a live URL. [Manuscripts](content/) · [Build and preview](README.md).
+- **Next ready work.** [BLOG-08](README.md#undergraduate-reading-pilot) awaits participant observations. BLOG-09 awaits an authorized deployment and a live URL. [Manuscripts](content/) · [Build and preview](README.md).
 
 ## 2026-12-05 · BLOG-10 follow-up opened
 
@@ -115,7 +119,7 @@
 
 - **Assignment and assumptions.** First rewritten pair: positional notation in one fixed integer base b ≥ 2, with ordinary place-value arithmetic as the only prerequisite. Write English and Thai in separate writing passes; compare mathematical scope after both are drafted. No other topic is started.
 - **Files.** `_posts/en/2026-12-05-fnd-01-place-value.md` and `_posts/th/2026-12-05-fnd-01-place-value.md`, initially `published: false`, using the current post template, layouts and illustration system. Preserve legacy posts and unrelated uncommitted research/site work.
-- **Source starting points.** Local R02/R34, Bugeaud (2012), chapter 4 opening, equation (4.1), printed p. 78 (PDF p. 96); `wiki/01-foundations.md`; `research/notes/RQ-14-radix-word-counts.md`; L00.1 in `READING-TODO.md`. Recheck the local full text before citing it; finite arithmetic examples will be independently derived here.
+- **Source starting points.** Local R02/R34, Bugeaud (2012), chapter 4 opening, equation (4.1), printed p. 78 (PDF p. 96); `wiki/01-foundations.md`; `research/notes/RQ-14-radix-word-counts.md`; L00.1 in the [reader milestones](BLOG_TODOS.md#reader-milestones). Recheck the local full text before citing it; finite arithmetic examples will be independently derived here.
 - **Gate.** Both posts need a familiar opening question, gradual notation, worked examples, a solved checkpoint, exact sources, one shared topic pose, and a labelled editorial/proof audit. Run root/subpath Jekyll builds, artifact checks and the existing lab tests. Native Chrome/private-tab inspection remains excluded after the previous automatic approval rejection; browser QA is conditional on an isolated authorized surface. Keep all work local.
 
 ### FND-01 English writing pass completed
@@ -449,3 +453,1048 @@
 - **Review:** [separate reviewer](../research/notes/LEARN-foundations-next-review.md) cleared both versions after correcting the checkpoint's unsupported exact `1/j` error to an upper bound. Exact count gaps and threshold controls passed; draft math/date/XML and shared-figure parity checks passed. The standalone diagram and distinct pose were rasterized and inspected.
 - **Acceptance:** root and `/normality` builds/checks passed **34 pages / 958 internal links**; all four lab tests passed. Both versions ready locally after review, date 2026-12-06. A draft QA assertion initially expected a date without its valid timezone timestamp; the corrected full-ISO assertion passed. Browser/mobile/MathJax visual acceptance remains unverified under the existing access limitation.
 - **Handoff:** fifteen of 281 topic pairs complete; **266 pairs (532 individual posts) remain**. FND-16 is next. No new source access gap, publication or research/Lean status change; EMP-03 remains open.
+
+## 2026-12-06 · LEARN-DOCS-01 opened
+
+- **User request:** recheck Markdown files in learning/ and merge obsolete session documents where possible.
+- **Scope and assumptions:** audit the five top-level guides plus the post template and 30 article files. Preserve all article content, stable topic/milestone IDs, evidence limits, pilot/release gates and dated history. Keep three distinct records: site guide, curriculum/backlog and session log.
+- **Starting status:** reviewing references and stale handoffs. Merge the older reader milestones into BLOG_TODOS.md and the pilot/release protocol into README.md, then remove the two superseded files only after their content and incoming links are accounted for. FND-16 remains the next writing assignment; this maintenance task changes no proof status.
+
+### LEARN-DOCS-01 completed locally
+
+- **Consolidation:** moved all 35 L00–L07 reader milestones into [BLOG_TODOS.md](BLOG_TODOS.md#reader-milestones), and the full pilot, observation sheet, terminology table and live-release checks into [README.md](README.md#undergraduate-reading-pilot). Removed the superseded `READING-TODO.md` and `PILOT.md` and their Jekyll exclusion entries. README.md, BLOG_TODOS.md and LOGS.md are now the three top-level Markdown records; article sources and the post template remain separate.
+- **Stale guidance:** replaced the backlog's obsolete zero-progress/FND-01-only handoff and legacy-retention instruction with the current checkpoint and authorized retirement status. README.md points to the backlog for changing writing progress. Historical session entries remain dated history; pilot questions are explicitly gated on the current articles covering their prerequisites.
+- **Self-audit:** compared the moved text against a pre-edit snapshot; all 281 topic rows, 35 reader milestones, pilot/release content and 30 article hashes are preserved. Repaired incoming documentation links, including the stale Copeland–Erdős section target in CONTINUE.md. Local file/section links and whitespace checks passed. This is a documentation audit, not a mathematical proof or external-source revalidation.
+- **Acceptance and handoff:** root and `/normality` Jekyll builds/checks passed **34 pages / 958 internal links** each; all four lab tests passed. No new article or research/Lean status change. Next writing assignment remains **FND-16**; participant feedback and an authorized live deployment remain pending. CONTINUE.md refreshed.
+
+## 2026-12-06 · GitHub Pages deployment preflight
+
+- **Request and scope.** The user requested step-by-step deployment help for `learning/`. Inspected the existing Jekyll settings, Git remote and manually triggered `.github/workflows/learning-pages.yml`; the workflow is untracked locally. No publication action was performed.
+- **Verified locally.** `BUNDLE_GEMFILE="$PWD/learning/Gemfile" bundle exec jekyll build --source learning --destination /tmp/normality-pages-preflight --baseurl /normality` succeeded. `python3 learning/check_jekyll.py --output /tmp/normality-pages-preflight --baseurl /normality` passed 281 topic checks, 34 pages and 958 internal links. `node --test learning/tests/lab.test.mjs` passed all four tests.
+- **Next deployment action.** Open `https://github.com/chameleonTK/normality/settings/pages` and select GitHub Actions as the publishing source. Review publication changes before committing/pushing the required sources and workflow, then run the existing manual workflow. GitHub settings, the remote revision, hosted rendering and LEARN-RELEASE-01 remain unverified. Expected default address: `https://chameleonTK.github.io/normality/`.
+
+## 2026-12-07 · FND-16 opened
+
+- **Scope and sources.** One fixed positive-length word and its half-open interval in a fixed integer base. Checked T43–T44, RQ-14 F1 and Bugeaud, Theorem 4.14, the interval displayed in its proof. The intended files are `_posts/en/2026-12-07-fnd-16-cylinder-interval.md` and `_posts/th/2026-12-07-fnd-16-cylinder-interval.md`. FND-03 and FND-05 are complete. Draft the languages in separate passes before reviewing the pair.
+
+### FND-16 English writing pass complete
+
+- Drafted an unpublished post beginning with decimal 37. It recovers the prefix from the floor and checks a binary leading-zero example. Thai authorship and the paired artifact gate follow.
+
+### FND-16 Thai writing pass complete
+
+- Drafted independently from a binary partition, with a ternary boundary checkpoint. Both drafts are ready for the editorial self-audit.
+
+### FND-16 completed locally
+
+- [English](_posts/en/2026-12-07-fnd-16-cylinder-interval.md) · [Thai](_posts/th/2026-12-07-fnd-16-cylinder-interval.md) · [Editorial self-audit](../research/notes/fnd-16-cylinder-interval-audit.md). Root and /normality checks passed 36 pages and 1024 links each, plus all four digit-lab tests. 16 of 281 pairs are complete. Next ready: EXA-01.
+
+## 2026-12-07 · EXA-01 opened
+
+- **Scope and sources.** Rational expansions in a fixed integer base have only finitely many different words of any given length, with a bound independent of that length. Read T01, its proof record and Bugeaud Theorem 4.17, p. 91 (PDF p. 109). FND-02 and FND-11 are complete. Intended drafts: `_posts/en/2026-12-07-exa-01-rational-nonnormality.md` and `_posts/th/2026-12-07-exa-01-rational-nonnormality.md`.
+
+### EXA-01 English writing pass complete
+
+- Draft uses decimal 1/6 to motivate the uniform bound on the number of distinct words. It keeps the selected missing word fixed at every cutoff. Thai writing and paired verification follow.
+
+### EXA-01 Thai writing pass complete
+
+- Draft opens with the two binary starts of 1/3, then uses terminating binary 5/8 to test what happens when the cycle is zero. Both drafts now enter the paired review.
+
+### EXA-01 completed locally
+
+- [English](_posts/en/2026-12-07-exa-01-rational-nonnormality.md) · [Thai](_posts/th/2026-12-07-exa-01-rational-nonnormality.md) · [Editorial self-audit](../research/notes/exa-01-rational-nonnormality-audit.md). Root and /normality checks passed 38 pages and 1088 links each, plus all four digit-lab tests. 17 of 281 pairs are complete. Next ready: EXA-02.
+
+## 2026-12-07 · EXA-02 opened
+
+- **Scope and sources.** Prove simple normality and pair-count failure for the same alternating binary expansion. Checked FA-04 and RQ-08 §2 against the definitions in FND-10 and FND-11, both complete. Intended drafts: `_posts/en/2026-12-07-exa-02-alternating-binary.md` and `_posts/th/2026-12-07-exa-02-alternating-binary.md`.
+
+### EXA-02 English writing pass complete
+
+- Draft derives all-cutoff counts from parity and covers the two legitimate pair-count endpoints. Thai writing and pair verification follow.
+
+### EXA-02 Thai writing pass complete
+
+- Draft groups digits by quotient and remainder on division by two, and counts a start at the final position explicitly. Both drafts are ready for the paired review.
+
+### EXA-02 completed locally
+
+- [English](_posts/en/2026-12-07-exa-02-alternating-binary.md) · [Thai](_posts/th/2026-12-07-exa-02-alternating-binary.md) · [Editorial self-audit](../research/notes/exa-02-alternating-binary-audit.md). Root and /normality checks passed 40 pages and 1148 links each, plus all four digit-lab tests. 18 of 281 pairs are complete. Next ready: EXA-03.
+
+## 2026-12-07 · EXA-03 opened
+
+- **Scope and sources.** An infinite set of digit positions can have natural density zero. Checked the sparse-position argument in RQ-08 §2 and the published FND-08 prerequisite. The examples use triangular and power-of-two positions so the zero-density count can be proved directly. Intended drafts: `_posts/en/2026-12-07-exa-03-infinite-density-zero.md` and `_posts/th/2026-12-07-exa-03-infinite-density-zero.md`.
+
+### EXA-03 English writing pass complete
+
+- Draft locates an arbitrary cutoff between powers of two, obtains its exact count and proves an upper bound tending to zero. Thai writing follows.
+
+### EXA-03 Thai writing pass complete
+
+- Draft constructs successive groups ending in a single 1, derives the triangular-position count and bounds all intermediate cutoffs. Shared figure illustrates the English sequence, with an explicit Thai caption.
+
+### EXA-03 completed locally
+
+- [English](_posts/en/2026-12-07-exa-03-infinite-density-zero.md) · [Thai](_posts/th/2026-12-07-exa-03-infinite-density-zero.md) · [Editorial self-audit](../research/notes/exa-03-infinite-density-zero-audit.md). Root and /normality checks passed 42 pages and 1204 links each, plus all four digit-lab tests. 19 of 281 pairs are complete. Next ready: EXA-04.
+
+## 2026-12-07 · EXA-04 opened
+
+- **Scope and sources.** Use periodic ternary examples where all three digit densities exist and are positive but differ. Adapt the distinction in RQ-08 §§1–2 and use the completed criterion in FND-10. Intended drafts: `_posts/en/2026-12-07-exa-04-positive-unequal-densities.md` and `_posts/th/2026-12-07-exa-04-positive-unequal-densities.md`.
+
+### EXA-04 English writing pass complete
+
+- Draft uses the period 0012 and bounds the partial-period error by 3/N. Thai writing follows.
+
+### EXA-04 Thai writing pass complete
+
+- Draft uses the period 01222 with the squeeze argument over arbitrary cutoffs and a checkpoint where only one digit meets the uniform target.
+
+### EXA-04 completed locally
+
+- [English](_posts/en/2026-12-07-exa-04-positive-unequal-densities.md) · [Thai](_posts/th/2026-12-07-exa-04-positive-unequal-densities.md) · [Editorial self-audit](../research/notes/exa-04-positive-unequal-densities-audit.md). Root and /normality checks passed 44 pages and 1260 links each, plus all four digit-lab tests. 20 of 281 pairs are complete. Next ready: EXA-05.
+
+## 2026-12-07 · EXA-05 opened
+
+- **Scope and sources.** Prove irrationality and zero-digit density one for the factorial-position series from RQ-08 §2.1. Consulted the canonical-expansion convention, the periodicity proof in EXA-01 and Bugeaud, Appendix A, Theorem A.3. EXA-01 and FND-08 are complete. Intended drafts: `_posts/en/2026-12-07-exa-05-sparse-irrational.md` and `_posts/th/2026-12-07-exa-05-sparse-irrational.md`.
+
+### EXA-05 English writing pass complete
+
+- Draft derives the factorial gap and uses the geometric upper bound on the nonzero share. Thai writing follows.
+
+### EXA-05 Thai writing pass complete
+
+- Draft contradicts a proposed period by choosing one factorial gap longer than the period. It controls the proportion using the last two factorial factors and counts the intervening zeros in the checkpoint.
+
+### EXA-05 completed locally
+
+- [English](_posts/en/2026-12-07-exa-05-sparse-irrational.md) · [Thai](_posts/th/2026-12-07-exa-05-sparse-irrational.md) · [Editorial self-audit](../research/notes/exa-05-sparse-irrational-audit.md). Root and /normality checks passed 46 pages and 1320 links each, plus all four digit-lab tests. 21 of 281 pairs are complete. Next ready: EXA-07.
+
+## 2026-12-07 · EXA-07 opened
+
+- **Scope and sources.** Any finite base-b digit prefix extends to a canonical rational expansion by appending zeros. Reviewed FA-01, the zero-tail construction in the wiki and EXA-01. EXA-06 waits for DIO-03, which in turn needs DIO-02. Intended drafts: `_posts/en/2026-12-07-exa-07-nonnormal-continuation.md` and `_posts/th/2026-12-07-exa-07-nonnormal-continuation.md`.
+
+### EXA-07 English writing pass complete
+
+- Draft recovers the rational from the prefix's integer value and bounds the share of zeros for every later cutoff.
+
+### EXA-07 Thai writing pass complete
+
+- Draft uses a balanced binary prefix and a ternary checkpoint that preserves leading zeros. Both language drafts state that a finite-prefix test has the same input on the constructed extension.
+
+### EXA-07 completed locally
+
+- [English](_posts/en/2026-12-07-exa-07-nonnormal-continuation.md) · [Thai](_posts/th/2026-12-07-exa-07-nonnormal-continuation.md) · [Editorial self-audit](../research/notes/exa-07-nonnormal-continuation-audit.md). Root and /normality checks passed 48 pages and 1376 links each, plus all four digit-lab tests. 22 of 281 pairs are complete. Next ready: EXA-09.
+
+## 2026-12-07 · EXA-09 opened
+
+- **Scope and sources.** Complete-stage balance can conceal a persistent gap at intervening cutoffs. Checked FA-10 and RQ-08 §2.4. FND-07 and FND-12 are complete. EXA-08 needs STR-01 and CON-01. Intended drafts: `_posts/en/2026-12-07-exa-09-balanced-endpoints.md` and `_posts/th/2026-12-07-exa-09-balanced-endpoints.md`.
+
+### EXA-09 English writing pass complete
+
+- Draft uses doubled runs and computes two subsequential limits, 1/3 and 1/2. Thai writing follows.
+
+### EXA-09 Thai writing pass complete
+
+- Draft triples run lengths and obtains the intermediate limit 1/4 with full-stage balance 1/2. Both versions identify the same failure of all-prefix convergence.
+
+### EXA-09 completed locally
+
+- [English](_posts/en/2026-12-07-exa-09-balanced-endpoints.md) · [Thai](_posts/th/2026-12-07-exa-09-balanced-endpoints.md) · [Editorial self-audit](../research/notes/exa-09-balanced-endpoints-audit.md). Root and /normality checks passed 50 pages and 1436 links each, plus all four digit-lab tests. 23 of 281 pairs are complete. Next ready: EXA-10.
+
+## 2026-12-07 · EXA-10 opened
+
+- **Scope and sources.** Construct a binary expansion containing every finite word whose single-digit frequency of 1 tends to zero. Checked the universal-insertion control in RQ-14 REC-05 and the scope of T57. FND-08 and FND-11 are complete. Intended drafts: `_posts/en/2026-12-07-exa-10-universal-words-zero-density.md` and `_posts/th/2026-12-07-exa-10-universal-words-zero-density.md`.
+
+### EXA-10 English writing pass complete
+
+- Draft bounds the fraction separately during padding and word insertion, with padding sized by cumulative word length. Thai writing follows.
+
+### EXA-10 Thai writing pass complete
+
+- Draft uses powers of two for the padding and a bound from the previous stage that applies at each point of the new one. Both drafts keep every designated word contiguous.
+
+### EXA-10 completed locally
+
+- [English](_posts/en/2026-12-07-exa-10-universal-words-zero-density.md) · [Thai](_posts/th/2026-12-07-exa-10-universal-words-zero-density.md) · [Editorial self-audit](../research/notes/exa-10-universal-words-zero-density-audit.md). Root and /normality checks passed 52 pages and 1500 links each, plus all four digit-lab tests. 24 of 281 pairs are complete. Next ready: PRO-01.
+
+## 2026-12-07 · PRO-01 opened
+
+- **Scope and sources.** One fixed-base probability model with independent uniform digits. Check its finite joint probabilities and explain what is random. Consulted the local Borel scan, RQ-01 §1, and the cylinder calculation in FND-16. FND-05 is the row's prerequisite and is complete. Intended drafts: `_posts/en/2026-12-07-pro-01-uniform-random-digits.md` and `_posts/th/2026-12-07-pro-01-uniform-random-digits.md`.
+
+### PRO-01 English writing pass complete
+
+- Draft starts with independent fair choices, then recovers arbitrary finite joint probabilities by counting cylinders. Thai writing follows.
+
+### PRO-01 Thai writing pass complete
+
+- Draft introduces independence through a fair three-sector wheel, then derives the same product rule from the uniform-point model. Both drafts distinguish digit independence from dependence of overlapping word events.
+
+### PRO-01 completed locally
+
+- [English](_posts/en/2026-12-07-pro-01-uniform-random-digits.md) · [Thai](_posts/th/2026-12-07-pro-01-uniform-random-digits.md) · [Editorial self-audit](../research/notes/pro-01-uniform-random-digits-audit.md). Root and /normality checks passed 54 pages and 1558 links each, plus all four digit-lab tests. 25 of 281 pairs are complete. Next ready: PRO-02.
+
+### Writing checkpoint after PRO-01
+
+- Ten new bilingual pairs passed the editorial gate. The backlog now contains 25 complete pairs and 256 remaining. EXA-06 awaits DIO-03, EXA-08 awaits STR-01 and CON-01, EXA-11 awaits INF-01, and EXA-12 awaits CON-01. PRO-02 is the first ready unchecked row.
+- Rebuilt the local preview and verified 54 pages and 1,558 internal links at both the root and `/normality`. All four lab tests passed. The new inline SVGs passed XML and language-pair equality checks. The standalone raster preview omitted strokes, so it did not establish a visual check. Browser layout and MathJax rendering remain unverified.
+
+## 2026-12-07 · LEARN-EDITORIAL-02 opened
+
+- **Request.** Review the ten pairs written on 7 December for independent Thai exposition, one central subject per file, and gradual introduction from background.
+- **Scope.** Read all twenty article bodies, their questions and answers, and compare the paired examples and reasoning. Improve pacing where formulas arrive before a concrete calculation. Record a per-topic editorial self-audit under research/notes/ and rerun the two site checks after revisions.
+
+### LEARN-EDITORIAL-02 completed locally
+
+- **Result.** All ten reviewed pairs have independent Thai exposition and one central subject per language file. The [per-topic review](../research/notes/LEARN-EDITORIAL-02-post-requirements.md) records concrete differences between the two language versions and explains the scope of each topic.
+- **Revisions.** Slowed the introductions in both versions of EXA-05, EXA-10 and PRO-01 with concrete calculations before the general notation. Added a separate construction section in EXA-05. Clarified the Thai question in FND-16 and the base, motivating question and wording in EXA-03.
+- **Verification.** Both root and /normality builds passed 54 pages and 1,562 internal links. Four lab tests and git diff --check passed. Structural checks confirmed twenty separate article files, ten pairs, background-first sections and solved checkpoints. This is an editorial self-audit. Reader comprehension and browser rendering remain unverified. Writing progress stays at 25 of 281 pairs. PRO-02 is next.
+
+## 2026-12-07 · PRO-02 opened
+
+- **Scope.** Complete only this English/Thai pair. Derive the expected occurrence count using indicators and a finite-average proof of additivity, including overlapping windows and both counting endpoints. PRO-01 and FND-05 are complete.
+- **Source review.** Read RQ-01 §1 and its counting convention. Inspected Hoeffding (1963), printed p. 13/PDF p. 2, for the sum/mean setting in (1.1)–(1.2). The file is an image scan, so the page was rendered and read. Its independent-sum hypotheses are retained as source context. The overlapping-count formula and finite additivity proof will be derived here. Reuse the checked finite digit probabilities in PRO-01 and Bugeaud's prefix interval formula.
+- **Files.** `_posts/en/2026-12-07-pro-02-expected-word-count.md` and `_posts/th/2026-12-07-pro-02-expected-word-count.md`. Draft English first, close that pass, then author Thai from its own example. Drafts remain hidden during review.
+
+### PRO-02 English writing pass complete
+
+- Draft begins with all eight three-bit outcomes, defines an indicator only after the concrete mean, and proves finite additivity by exchanging finite sums. Contains both counting endpoints and a solved 101 checkpoint. English draft hidden. Close this pass before Thai authorship.
+
+### PRO-02 separate Thai writing pass complete
+
+- Thai begins by counting all 27 three-digit ternary outcomes and the five that contain 22. It develops a score-table interpretation and proves the formula by counting marked entries by columns. English uses binary 00 and exchanges two finite sums. Both retain one subject, introduce notation after the motivating example and include distinct solved checkpoints. Shared figure shows two overlapping binary matches with a new mascot pose. Pair review and artifact verification follow.
+
+### PRO-02 completed locally
+
+- **Deliverables.** [English](_posts/en/2026-12-07-pro-02-expected-word-count.md) · [Thai](_posts/th/2026-12-07-pro-02-expected-word-count.md) · [Self-audit](../research/notes/pro-02-expected-word-count-audit.md). One subject per article, with distinct language-specific examples and proof presentations, gradual background and solved checkpoints.
+- **Mathematical review.** The indicator proof handles overlap without an independence assumption on indicators. All-start and contained-window expectations include short prefixes and zero starts. Exact enumeration passed 1,370 cases, both opening distributions and both checkpoints.
+- **Artifact checks.** Root and /normality builds passed 56 pages and 1,626 internal links each. All four lab tests passed. Draft math markup, date, section IDs, solution and shared valid SVG checks passed. Browser rendering and reader comprehension remain unverified.
+- **Handoff.** 26 of 281 pairs complete, 255 remaining. PRO-03 is next. Completed only PRO-02 under the one-pair instruction. No new source-access gap arose. Research proof statuses were not changed.
+
+## 2026-12-07 · PRO-03 opened
+
+- **Scope.** Explain how overlapping word indicators can be dependent and partition the starts into disjoint-window classes. PRO-02 is complete. Source locators are RQ-01 §1 and §6, plus the checked PRO-01 finite joint probabilities. The proposed pair is `2026-12-07-pro-03-overlapping-dependence.md` in each language. English and Thai will be written separately. Continue the ready backlog pair by pair under the user's expanded instruction.
+
+### PRO-03 English writing pass complete
+
+- English opens with the positive dependence of adjacent 00 matches, contrasts incompatible 01 matches, and proves full mutual independence inside one residue list. Thai authorship follows in its own pass.
+
+### PRO-03 completed locally
+
+- [English](_posts/en/2026-12-07-pro-03-overlapping-dependence.md) · [Thai](_posts/th/2026-12-07-pro-03-overlapping-dependence.md) · [Self-audit](../research/notes/pro-03-overlapping-dependence-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 58 pages and 1,688 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 27 of 281 pairs complete. Next ready is PRO-04.
+
+## 2026-12-07 · PRO-04 opened
+
+- **Scope.** Define variance as the mean squared deviation and prove Chebyshev's inequality, with an independent-digit count as the application. PRO-01 is complete; PRO-02 and PRO-03 are available for clarification. Source is Hoeffding (1963), §1 p. 13, equation (1.5), reused from the inspected local scan. Intended files are `2026-12-07-pro-04-variance-chebyshev.md` in both languages. Begin English, then author Thai separately.
+
+### PRO-04 English writing pass complete
+
+- English starts with the four two-toss counts, defines the squared-error average, proves the inequality and derives the independent-digit variance using vanishing cross terms. Thai writing begins separately.
+
+### PRO-04 separate Thai writing pass complete
+
+- Thai begins with a one-draw ternary score and computes its variance directly before general notation. Distinct ternary checkpoint. Both versions derive cross-term cancellation only under independence. Exact controls passed.
+
+### PRO-04 completed locally
+
+- [English](_posts/en/2026-12-07-pro-04-variance-chebyshev.md) · [Thai](_posts/th/2026-12-07-pro-04-variance-chebyshev.md) · [Self-audit](../research/notes/pro-04-variance-chebyshev-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 60 pages and 1,750 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 28 of 281 pairs complete. Next ready is PRO-05.
+
+## 2026-12-07 · PRO-05 opened
+
+- **Scope.** Prove the first Borel–Cantelli lemma by a tail-union bound. Source checked in Bugeaud Appendix C.1, Lemma C.1, printed pp. 234–235/PDF pp. 252–253, full local text. PRO-04 is complete. Define infinitely many occurrences and probability-zero exceptions gradually. Intended pair: `2026-12-07-pro-05-borel-cantelli.md`.
+
+### PRO-05 English writing pass complete
+
+- English starts with inspections and geometric failure bounds, defines the infinite-occurrence event, proves the tail-union bound and illustrates square cutoffs. Thai authorship follows separately.
+
+### PRO-05 separate Thai writing pass complete
+
+- Thai starts with telescoping inspection probabilities and introduces the tail event after this explicit count. English uses geometric tails. Both prove the lemma without independence, retain outcome-dependent cutoffs and distinguish the square subsequence from all prefixes. Exact series controls passed.
+
+### PRO-05 completed locally
+
+- [English](_posts/en/2026-12-07-pro-05-borel-cantelli.md) · [Thai](_posts/th/2026-12-07-pro-05-borel-cantelli.md) · [Self-audit](../research/notes/pro-05-borel-cantelli-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 62 pages and 1,810 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 29 of 281 pairs complete. Next ready is PRO-06.
+
+## 2026-12-07 · PRO-06 opened
+
+- **Scope.** Establish the strong law for one residue class of disjoint word windows. Read RQ-01 §1. Reconstruct the Bernoulli strong law from the now-published Chebyshev and Borel–Cantelli tools, including interpolation, so the probability-one conclusion has a complete argument. Add PRO-04 and PRO-05 as explicit reader prerequisites alongside PRO-03. This uses existing checked sources Hoeffding p. 13 and Bugeaud Lemma C.1. Intended pair: `2026-12-07-pro-06-disjoint-window-law.md`.
+
+### PRO-06 English writing pass complete
+
+- English proves the Bernoulli law using square test counts, countably many tolerances and a monotone squeeze, then applies it to a fixed residue list. Thai writing follows separately.
+
+### PRO-06 separate Thai writing pass complete
+
+- Thai starts with ternary 01 tests and proves interpolation by bounding the additional centered score, while English uses monotone squeezing. Both control a countable tolerance family on one probability-one set, then apply the law to a single fixed word/residue. Exact interpolation controls passed.
+
+### PRO-06 completed locally
+
+- [English](_posts/en/2026-12-07-pro-06-disjoint-window-law.md) · [Thai](_posts/th/2026-12-07-pro-06-disjoint-window-law.md) · [Self-audit](../research/notes/pro-06-disjoint-window-law-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 64 pages and 1,878 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 30 of 281 pairs complete. Next ready is PRO-07.
+
+## 2026-12-07 · PRO-07 opened
+
+- **Scope.** Assemble the fixed-base normality proof from disjoint-list laws and a countable family of words. PRO-05, PRO-06 and FND-12 are complete. Recheck Borel's primary scan pp. 260–261/PDF pp. 14–15 and RQ-01 §1. The modern proof below follows the local reconstruction and uses the published probability tools. Intended pair: `2026-12-07-pro-07-borel-fixed-base.md`.
+
+### PRO-07 English writing pass complete
+
+- English distinguishes the one-word recombination and the countable-word step. It uses J_r(N) explicitly, avoids zero denominators at small N, and checks a seven-start binary pair. Thai writing follows independently.
+
+### PRO-07 separate Thai writing pass complete
+
+- Thai develops decimal 37 first, uses the seven-start weights as a concrete recombination before the all-words step, and links the fixed-length quantifier. Both proofs unite a finite residue family and then a countable word family. Exact partition controls passed.
+
+### PRO-07 completed locally
+
+- [English](_posts/en/2026-12-07-pro-07-borel-fixed-base.md) · [Thai](_posts/th/2026-12-07-pro-07-borel-fixed-base.md) · [Self-audit](../research/notes/pro-07-borel-fixed-base-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 66 pages and 1,949 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 31 of 281 pairs complete. Next ready is PRO-08.
+
+## 2026-12-07 · PRO-08 opened
+
+- **Scope.** One additional countable union over integer bases on the same interval measure. PRO-07 and FND-13 are complete. Source rechecked in Borel p. 261 and RQ-01 §1. Keep every fixed-word limit within its fixed base. Intended pair: `2026-12-07-pro-08-almost-every-absolute.md`.
+
+### PRO-08 English writing pass complete
+
+- English keeps one uniform point throughout, defines measurable fixed-base exceptions and takes their countable union. It retains separate fixed-base cutoffs and extends the measure statement to the real line by integer translates. Thai writing follows separately.
+
+### PRO-08 separate Thai writing pass complete
+
+- Thai motivates by rereading the same point in different bases and assembles failure sets directly. Both versions explain measurability and countable-base scope, retain fixed parameters in each limit and include distinct solved checkpoints. Proof self-audit passed.
+
+### PRO-08 completed locally
+
+- [English](_posts/en/2026-12-07-pro-08-almost-every-absolute.md) · [Thai](_posts/th/2026-12-07-pro-08-almost-every-absolute.md) · [Self-audit](../research/notes/pro-08-almost-every-absolute-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 68 pages and 2,009 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 32 of 281 pairs complete. Next ready is PRO-09.
+
+## 2026-12-07 · PRO-09 opened
+
+- **Scope.** Explain the logical difference between measure-one and membership of a specified point. Read FA-03 and RQ-01 §1. Reuse the checked probability-one normality statement and prove singleton measure zero directly. PRO-07 is complete. Intended pair: `2026-12-07-pro-09-prescribed-point.md`.
+
+### PRO-09 English writing pass complete
+
+- English begins with zero as a concrete exceptional point, proves the singleton/complement example and states a sufficient pointwise error estimate with explicit all-large-N scope. Thai writing follows independently.
+
+### PRO-09 separate Thai writing pass complete
+
+- Thai begins with binary 1/3 and its missing word, then builds the singleton and complement argument. Both versions preserve both directions of the logical limitation and show an independently proved all-prefix bound would suffice. Self-audit and exact controls passed.
+
+### PRO-09 completed locally
+
+- [English](_posts/en/2026-12-07-pro-09-prescribed-point.md) · [Thai](_posts/th/2026-12-07-pro-09-prescribed-point.md) · [Self-audit](../research/notes/pro-09-prescribed-point-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 70 pages and 2,069 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 33 of 281 pairs complete. Next ready is PRO-10.
+
+## 2026-12-07 · PRO-10 opened
+
+- **Scope.** Derive the two-sided Bernoulli/Hoeffding bound for one independent digit count. Reuse Hoeffding Theorem 2, p. 16/PDF p. 5, rendering the primary scan to check constants and hypotheses. Include the exponential-score argument and prove its Bernoulli exponential-mean estimate, with the calculus step signposted. PRO-03 and PRO-04 are complete. Intended pair: `2026-12-07-pro-10-exponential-digit-bound.md`.
+
+### PRO-10 English writing pass complete
+
+- English compares a 100-bit example with Chebyshev before the formal bound. It proves the exponential-mean lemma by bounded logarithmic curvature, factors independent scores, optimizes the parameter and handles the other tail via 1−Y. Thai writing follows separately.
+
+### PRO-10 separate Thai writing pass complete
+
+- Thai starts with an excess count of decimal 7, introduces the exponential score before its single-score lemma, and proves the same bound with the steps in that teaching order. English introduces the lemma first. Both signpost calculus, handle p=0/1 and verify independence. Exact binomial and numerical lemma/checkpoint controls passed.
+
+### PRO-10 completed locally
+
+- [English](_posts/en/2026-12-07-pro-10-exponential-digit-bound.md) · [Thai](_posts/th/2026-12-07-pro-10-exponential-digit-bound.md) · [Self-audit](../research/notes/pro-10-exponential-digit-bound-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 72 pages and 2,137 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 34 of 281 pairs complete. Next ready is PRO-11.
+
+## 2026-12-07 · PRO-11 opened
+
+- **Scope.** Partition starts of one fixed word and derive a two-sided concentration bound by a union bound, tracking class sizes. PRO-10 is complete. Consulted RQ-01 §6 and Hoeffding Theorem 2. Intended pair: `2026-12-07-pro-11-overlapping-word-bound.md`. Use the all-start convention with N+k−1 available digits and state conversion to contained windows.
+
+### PRO-11 English writing pass complete
+
+- English starts with binary pairs, proves the total-to-class threshold implication and derives a bound with the exact largest class size and a looser all-N form. Thai writing follows separately.
+
+### PRO-11 separate Thai writing pass complete
+
+- Thai starts with ternary triples and first explains the deterministic threshold implication numerically, then introduces the exact class sizes and probability bound. Both versions handle empty classes and contained-word endpoints. Exact small distributions and the threshold implication passed.
+
+### PRO-11 completed locally
+
+- [English](_posts/en/2026-12-07-pro-11-overlapping-word-bound.md) · [Thai](_posts/th/2026-12-07-pro-11-overlapping-word-bound.md) · [Self-audit](../research/notes/pro-11-overlapping-word-bound-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 74 pages and 2,199 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 35 of 281 pairs complete. Next ready is PRO-12.
+
+## 2026-12-07 · PRO-12 opened
+
+- **Scope.** Explain the square-cutoff schedule and the interpolation inequality for counts with unit-bounded increments. Consulted RQ-01 §1, RQ-06 §2, the checked Chebyshev statement and Bugeaud Lemma C.1. PRO-04, PRO-05 and FND-09 are complete. Intended pair: `2026-12-07-pro-12-square-interpolation.md`. Keep this topic centered on the all-prefix transfer, extending the specialized use in PRO-06.
+
+### PRO-12 English writing pass complete
+
+- English opens with positions 100, 114 and 121, obtains square convergence using fixed tolerances, then states and proves a deterministic unit-increment count rule. Thai writing follows separately.
+
+### PRO-12 separate Thai writing pass complete
+
+- Thai starts at 100 and 120 digits, proves the deterministic transfer first and then obtains its square premise probabilistically. English develops the square premise first. Both require unit-bounded increments and a fixed target, with distinct error-rate checkpoints. Exact interpolation controls passed.
+
+### PRO-12 completed locally
+
+- [English](_posts/en/2026-12-07-pro-12-square-interpolation.md) · [Thai](_posts/th/2026-12-07-pro-12-square-interpolation.md) · [Self-audit](../research/notes/pro-12-square-interpolation-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 76 pages and 2,267 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 36 of 281 pairs complete. Next ready is ORB-01.
+
+## 2026-12-07 · ORB-01 opened
+
+- **Scope.** Fractional parts as representatives modulo one and shortest circle distance, including negative numbers and crossing the cut. FND-01 is complete. Read Bugeaud ch. 1 opening and the notation locator; consult the circle-distance convention in the local perturbed-orbit note without importing its further theorem. Intended pair: `2026-12-07-orb-01-fractional-circle.md`.
+
+### ORB-01 English writing pass complete
+
+- English begins with a wrapped move from 0.98 to 0.02, defines floor and negative fractional parts, then proves the representative-independent shortest-arc formula. Thai writing follows separately.
+
+### ORB-01 separate Thai writing pass complete
+
+- Thai starts with walking backward past zero, develops floor for negatives before addition, then teaches the two possible paths on the circle. Distinct negative-number checkpoint. Exact arithmetic controls passed for fractional parts, addition and circle distance.
+
+### ORB-01 completed locally
+
+- [English](_posts/en/2026-12-07-orb-01-fractional-circle.md) · [Thai](_posts/th/2026-12-07-orb-01-fractional-circle.md) · [Self-audit](../research/notes/orb-01-fractional-circle-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 78 pages and 2,325 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 37 of 281 pairs complete. Next ready is ORB-02.
+
+## 2026-12-07 · ORB-02 opened
+
+- **Scope.** Define interval visit frequencies and uniform distribution modulo one. ORB-01 and FND-07 are complete. Read Bugeaud Definition 1.1, p. 1/PDF p. 19. Keep every test interval fixed in the prefix limit, and use periodic examples to show why a few balanced intervals do not suffice. Intended pair: `2026-12-07-orb-02-uniform-distribution.md`.
+
+### ORB-02 English writing pass complete
+
+- English starts with quarter/three-quarter alternation, defines one fixed interval's count, states all-prefix convergence and gives a four-point checkpoint. Thai writing follows separately.
+
+### ORB-02 separate Thai writing pass complete
+
+- Thai starts with decimal positions 0.1 and 0.6, then introduces interval counts before the target proportion. Both versions keep intervals fixed before limits, use half-open endpoints, and give distinct periodic checkpoints. Exact interval controls passed.
+
+### ORB-02 completed locally
+
+- [English](_posts/en/2026-12-07-orb-02-uniform-distribution.md) · [Thai](_posts/th/2026-12-07-orb-02-uniform-distribution.md) · [Self-audit](../research/notes/orb-02-uniform-distribution-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 80 pages and 2,389 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 38 of 281 pairs complete. Next ready is ORB-03.
+
+## 2026-12-07 · ORB-03 opened
+
+- **Scope.** Exact equality of all-start word counts and radix-orbit cell visits, at every finite cutoff. FND-04 and FND-16 are complete. Consulted T43–T44, RQ-14 F1 and Bugeaud Theorem 4.14 proof, p. 89/PDF p. 107. Intended pair: `2026-12-07-orb-03-word-interval-count.md`.
+
+### ORB-03 English writing pass complete
+
+- English starts with a decimal pair shifted from positions 3–4 and proves indicator equality before summing. Boundary example uses binary 1/2 and its exact adjacent cells. Thai writing follows separately.
+
+### ORB-03 separate Thai writing pass complete
+
+- Thai follows the orbit of binary 1/4 and its 00 tail, develops the position offset explicitly, then sums the event identity. English starts from an interior decimal pair. Both use all starts below N with correct half-open endpoints and explicit contained-word conversion. Exact rational event checks passed.
+
+### ORB-03 completed locally
+
+- [English](_posts/en/2026-12-07-orb-03-word-interval-count.md) · [Thai](_posts/th/2026-12-07-orb-03-word-interval-count.md) · [Self-audit](../research/notes/orb-03-word-interval-count-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 82 pages and 2,457 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 39 of 281 pairs complete. Next ready is ORB-04.
+
+## 2026-12-07 · ORB-04 opened
+
+- **Scope.** Approximate an arbitrary half-open interval from inside and outside by fixed radix cells; prove the two-boundary-cell error and the correct limit order. ORB-02 and FND-16 are complete. Read Bugeaud Theorem 4.14 proof p. 90/PDF p. 108 and RQ-01 §2. Intended pair: `2026-12-07-orb-04-radix-grid-approximation.md`.
+
+### ORB-04 English writing pass complete
+
+- English approximates decimal [0.23,0.67), defines inner and outer unions and proves the fixed-grid tolerance argument. Its checkpoint treats both endpoints in one cell. Thai writing follows separately.
+
+### ORB-04 separate Thai writing pass complete
+
+- Thai begins with a dyadic eighth grid, explains the endpoint cells before the tolerance proof, and uses a two-cell straddling checkpoint. English uses a decimal grid and a one-cell checkpoint. Both retain fixed-grid convergence before arbitrary refinement. Exact rational grid controls passed.
+
+### ORB-04 completed locally
+
+- [English](_posts/en/2026-12-07-orb-04-radix-grid-approximation.md) · [Thai](_posts/th/2026-12-07-orb-04-radix-grid-approximation.md) · [Self-audit](../research/notes/orb-04-radix-grid-approximation-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 84 pages and 2,521 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 40 of 281 pairs complete. Next ready is ORB-05.
+
+## 2026-12-07 · Probability and orbit writing checkpoint
+
+- **Completed this run.** Fourteen new bilingual pairs, PRO-03–12 and ORB-01–04, totaling 28 new article files and fourteen shared illustrations with topic-specific poses. Each pair was authored in separate English and Thai passes, reviewed and checked before the next pair began. PRO-06 now explicitly lists the completed PRO-04 and PRO-05 tools used in its self-contained proof.
+- **Final verification.** Root and /normality builds passed 84 pages and 2,521 internal links each. All four digit-lab tests passed. All fourteen new pairs passed metadata/track, source-pair, date, math-markup, solution and shared well-formed SVG checks in both builds. Exact mathematical controls are described in each topic audit. A checkpoint rounding value in PRO-10 and a figure index in PRO-06 were corrected before these final builds. git diff --check passed.
+- **Source finding.** The supplied Bugeaud p. 90 display reverses the inner/outer count inequality. This was confirmed visually. ORB-04 uses the correct inclusion ordering, with the exact finding in its [audit](../research/notes/orb-04-radix-grid-approximation-audit.md).
+- **Current progress.** 40 of 281 pairs complete, 241 remaining. ORB-05 is next. PRO-13 waits for FOU-07. Browser/mobile/MathJax visual review and reader comprehension remain unverified. Local editorial and mathematical self-audits do not change research proof statuses.
+
+## 2026-12-07 · ORB-05 opened
+
+- **Scope.** Prove both directions of Wall's fixed-base characterization by combining the completed exact-count and interval-grid lessons. ORB-03 and ORB-04 are complete. Read Maxfield (1953), Theorem 5 and one-dimensional attribution, p. 193; Bugeaud (2012), Theorem 4.14, pp. 89–90; and the local proof record. Wall's thesis remains deferred as previously directed. Preserve the corrected inclusion ordering recorded in ORB-04. Intended pair: `2026-12-07-orb-05-wall-characterization.md`.
+
+### ORB-05 English writing pass complete
+
+- English motivates with decimal 37, states the equivalence and assembles the cell/grid direction before the converse. It checks binary 1/3 and the n=0 versus n=1 convention. Thai authorship follows separately.
+
+### ORB-05 separate Thai writing pass complete
+
+- Thai starts with binary 1/4 and proves the orbit-to-word direction first. English starts with decimal 37 and proves the grid direction first. Both retain the fixed-base scope and corrected inclusion order, and distinguish source checking from the modern local proof assembly. Exact controls passed.
+
+### ORB-05 completed locally
+
+- [English](_posts/en/2026-12-07-orb-05-wall-characterization.md) · [Thai](_posts/th/2026-12-07-orb-05-wall-characterization.md) · [Self-audit](../research/notes/orb-05-wall-characterization-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 86 pages and 2,589 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 41 of 281 pairs complete. Next ready is ORB-06.
+
+## 2026-12-07 · ORB-06 opened
+
+- **Scope.** Define anchored interval discrepancy and distinguish frequency from count normalization. ORB-02 and FND-09 are complete. Consult local Bugeaud discrepancy definitions and notation, cross-checking the R05/R16 starting locators through the bibliography. Reconstruct the endpoint examples and the fixed-grid equivalence to uniform distribution. Intended pair: `2026-12-07-orb-06-star-discrepancy.md`.
+
+### ORB-06 English writing pass complete
+
+- English begins with two midpoint samples, defines the anchored supremum and its count normalization, proves the two-endpoint comparison and fixed-grid equivalence to uniform distribution. Thai writing follows independently.
+
+### ORB-06 separate Thai writing pass complete
+
+- Thai opens with a left-endpoint sample and a supremum approached from the right, develops count versus frequency units before the interval comparison, then proves the fixed-grid step. English uses midpoint samples. Exact staircase controls and solved checkpoints passed.
+
+### ORB-06 completed locally
+
+- [English](_posts/en/2026-12-07-orb-06-star-discrepancy.md) · [Thai](_posts/th/2026-12-07-orb-06-star-discrepancy.md) · [Self-audit](../research/notes/orb-06-star-discrepancy-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 88 pages and 2,655 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 42 of 281 pairs complete. Next ready is ORB-07.
+
+## 2026-12-07 · ORB-07 opened
+
+- **Scope.** Introduce empirical measures and weak convergence through continuous tests, specializing the target to uniform measure. ORB-02 is complete. Read Bugeaud Theorem 1.2, pp. 1–2/PDF pp. 19–20, and the local continuous-test formulations. Prove the uniform-target equivalence through fixed-grid approximation and continuous boundary ramps; do not transfer arbitrary discontinuous tests for general measures. Intended pair: `2026-12-07-orb-07-continuous-tests.md`.
+
+### ORB-07 English writing pass complete
+
+- English introduces continuous height scores, empirical measure and the uniform-target equivalence, then proves both directions with a fixed grid and continuous ramps. Thai writing follows independently.
+
+### ORB-07 separate Thai writing pass complete
+
+- Thai introduces weighted observations before weak convergence, teaches the ramp direction first and then the cell approximation. English presents the directions in the reverse order. Both restrict the indicator conclusion to the uniform target and state the fixed-test quantifier. Exact ramp and numerical test-function controls passed.
+
+### ORB-07 completed locally
+
+- [English](_posts/en/2026-12-07-orb-07-continuous-tests.md) · [Thai](_posts/th/2026-12-07-orb-07-continuous-tests.md) · [Self-audit](../research/notes/orb-07-continuous-tests-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 90 pages and 2,719 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 43 of 281 pairs complete. Next ready is ORB-08.
+
+## 2026-12-07 · ORB-08 opened
+
+- **Scope.** Explain why small circle distance need not preserve interval indicators, and derive the boundary-strip count comparison. ORB-01 and ORB-03 are complete. Consulted T58, the RQ-14 HOT-01 boundary convention and the continuous-test lesson. Use a counterexample of arbitrary close sequences, then a conditional equidistribution transfer with explicit boundary-frequency control. Intended pair: `2026-12-07-orb-08-boundary-control.md`.
+
+### ORB-08 English writing pass complete
+
+- English begins with two sequences approaching 1/2 from opposite sides, derives the boundary-strip count bound and proves the uniform-sequence transfer by fixed-strip limits. Thai writing follows separately.
+
+### ORB-08 separate Thai writing pass complete
+
+- Thai starts with close points straddling the circle cut, rather than an interior boundary. It derives the same strip bound by separating the early indices. Both versions justify endpoint singleton frequency zero under uniform distribution and keep strip width fixed before the prefix limit. Exact controls passed.
+
+### ORB-08 completed locally
+
+- [English](_posts/en/2026-12-07-orb-08-boundary-control.md) · [Thai](_posts/th/2026-12-07-orb-08-boundary-control.md) · [Self-audit](../research/notes/orb-08-boundary-control-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 92 pages and 2,783 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 44 of 281 pairs complete. Next ready is ORB-09.
+
+## 2026-12-07 · ORB-09 opened
+
+- **Scope.** A dense radix orbit hits the open interior of every positive-length word cell, giving occurrence of every word. ORB-03 is complete. Read the T57/REC-05 note and Bugeaud Definition 4.19 and ensuing density remark, p. 92/PDF p. 110. Explain the positive-length interior and distinguish qualitative occurrence from frequency. Intended pair: `2026-12-07-orb-09-dense-word-occurrence.md`.
+
+### ORB-09 English writing pass complete
+
+- English opens with an interior subinterval for binary 01 and proves the arbitrary-word statement. A finite-tail argument explains arbitrarily late occurrence without any frequency claim. Thai writing follows separately.
+
+### ORB-09 separate Thai writing pass complete
+
+- Thai opens with the ternary word 02 and its interior arc, while English uses binary 01. Both explain why the full range of words, including leading zeros and extreme cells, has positive interior. Checkpoints avoid boundary equality explicitly. Exact cell controls passed.
+
+### ORB-09 completed locally
+
+- [English](_posts/en/2026-12-07-orb-09-dense-word-occurrence.md) · [Thai](_posts/th/2026-12-07-orb-09-dense-word-occurrence.md) · [Self-audit](../research/notes/orb-09-dense-word-occurrence-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 94 pages and 2,843 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 45 of 281 pairs complete. Next ready is ORB-10.
+
+## 2026-12-07 · ORB-10 opened
+
+- **Scope.** Build a dense radix orbit whose visits to a fixed positive-length interval have limiting frequency zero. ORB-02, ORB-09 and EXA-10 are complete. Reuse each language's proved universal-word zero-density construction and prove directly that every open arc contains a radix cell whose word appears. Source context is Bugeaud p. 92 and the REC-05 counterexample. Intended pair: `2026-12-07-orb-10-density-without-frequency.md`.
+
+### ORB-10 English writing pass complete
+
+- English reuses its cumulative-word-length padding and proves a dyadic cell fits inside every open arc. It then identifies the zero-frequency half-interval exactly by digit one. Thai writing follows independently.
+
+### ORB-10 separate Thai writing pass complete
+
+- Thai reuses its exponential-padding construction and proves the wrong half-interval frequency before proving density. English uses the cumulative-length padding and reverses that presentation order. Both refer to a single canonical binary number and justify density directly. Exact controls passed.
+
+### ORB-10 completed locally
+
+- [English](_posts/en/2026-12-07-orb-10-density-without-frequency.md) · [Thai](_posts/th/2026-12-07-orb-10-density-without-frequency.md) · [Self-audit](../research/notes/orb-10-density-without-frequency-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 96 pages and 2,911 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 46 of 281 pairs complete. Next ready is ORB-11.
+
+## 2026-12-07 · ORB-11 opened
+
+- **Scope.** State and prove a deterministic finite-prefix bound for count cutoffs with relatively small gaps; derive its asymptotic use and compare with the geometric-gap control. FND-09 and EXA-09 are complete. Read the local long/prefix interpolation record and RQ-06 §2; source context reuses the checked counting conventions. Intended pair: `2026-12-07-orb-11-prefix-interpolation.md`.
+
+### ORB-11 English writing pass complete
+
+- English motivates with a short relative gap, states a finite estimate, proves it by centered increments and only then takes limits. The checkpoint uses cubic cutoffs. Thai writing follows separately.
+
+### ORB-11 separate Thai writing pass complete
+
+- Thai motivates with 10,000 to 10,050 versus doubled cutoffs and uses a quadratic-plus-linear checkpoint. English uses a cubic schedule. Both prove the finite estimate before the asymptotic consequence and state the sufficient, rather than necessary, role of small relative gaps. Exact controls passed.
+
+### ORB-11 completed locally
+
+- [English](_posts/en/2026-12-07-orb-11-prefix-interpolation.md) · [Thai](_posts/th/2026-12-07-orb-11-prefix-interpolation.md) · [Self-audit](../research/notes/orb-11-prefix-interpolation-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 98 pages and 2,975 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 47 of 281 pairs complete. Next ready is BAS-01.
+
+## 2026-12-07 · BAS-01 opened
+
+- **Scope.** Regroup canonical digits into aligned blocks of fixed length m to obtain the same real number in base b^m. FND-11 is complete. Read the grouping identity in the local Long/base-power record and consult the Bugeaud base-power definitions, plus the R48 source locator. Preserve leading zeros inside groups and distinguish the aligned starts from all starts. Intended pair: `2026-12-07-bas-01-power-base-grouping.md`.
+
+### BAS-01 English writing pass complete
+
+- English begins with binary pairs and base four, proves equality at finite partial sums, then verifies canonicity. It explicitly leaves the phase-frequency issue to BAS-02. Thai writing follows separately.
+
+### BAS-01 separate Thai writing pass complete
+
+- Thai opens with decimal pairs becoming base-100 digits and works ternary-to-base-nine groups, while English uses binary-to-four/eight. Both prove equality by finite sums before limits, preserve canonical expansions and state the alignment limitation. Exact grouping controls passed.
+
+### BAS-01 completed locally
+
+- [English](_posts/en/2026-12-07-bas-01-power-base-grouping.md) · [Thai](_posts/th/2026-12-07-bas-01-power-base-grouping.md) · [Self-audit](../research/notes/bas-01-power-base-grouping-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 100 pages and 3,035 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 48 of 281 pairs complete. Next ready is BAS-02.
+
+## 2026-12-07 · Orbit and grouping writing checkpoint
+
+- **Completed this run.** Eight new bilingual pairs, ORB-05–11 and BAS-01, totaling sixteen article files and eight shared illustrations with topic-specific poses. Each pair was drafted in separate English and Thai passes, self-audited and verified before the next topic began. The Thai treatments use their own motivating examples, teaching orders and checkpoints.
+- **Coverage.** Wall's equivalence, star discrepancy and normalization, weak convergence through continuous tests, endpoint control, dense-orbit word occurrence, a dense nonuniform orbit, general prefix interpolation, and the canonical grouping identity for power bases.
+- **Verification.** Final root and /normality builds each passed 100 pages and 3,035 internal links. All four lab tests passed. All eight new pairs passed metadata/track, language pairing, dates, math markup, solution disclosures and matching well-formed SVG checks. Exact mathematical controls and source locators are recorded in each topic's audit. git diff --check passed. Browser typography/MathJax and reader comprehension remain unverified.
+- **Handoff.** 48 of 281 pairs complete, 233 remaining. BAS-02 is next and must resolve the aligned-phase frequency issue explicitly. The original Wall thesis remains deferred as previously directed; accessible Maxfield/Bugeaud passages were used with the limitation stated. No new source acquisition was needed in this run. This editorial work changes no research proof status.
+
+## 2026-12-07 · BAS-02 opened
+
+- **Scope.** Prove that full overlapping normality gives the correct frequency along each aligned phase, with no assumption that a fixed phase is already normal. Read Niven–Zuckerman (1951), §§1–3, pp. 103–109, and the local base-power reconstruction. Use a finite-window mean-square proof of the phase statement, with all-window averages derived from normality. PRO-04 is complete and is added as an explicit reader prerequisite for its variance calculation. Intended pair: `2026-12-07-bas-02-aligned-phases.md`.
+
+### BAS-02 English writing pass complete
+
+- English opens with binary 0011, derives finite-window square averages from normality at fixed longer lengths, bounds the phase by the full nonnegative sum and removes smoothing before enlarging the window. Thai authorship follows independently.
+
+### BAS-02 separate Thai writing pass complete
+
+- Thai starts with 0110 and word 11, removes finite smoothing before teaching its mean-square estimate, and explicitly separates the auxiliary uniform word list from the prescribed stream. English teaches the estimates in the other order. Both keep H fixed before N and then enlarge H. Exact finite-window controls passed.
+
+### BAS-02 completed locally
+
+- [English](_posts/en/2026-12-07-bas-02-aligned-phases.md) · [Thai](_posts/th/2026-12-07-bas-02-aligned-phases.md) · [Self-audit](../research/notes/bas-02-aligned-phases-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 102 pages and 3,103 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 49 of 281 pairs complete. Next ready is BAS-03.
+
+## 2026-12-07 · BAS-03 opened
+
+- **Scope.** Prove both directions of equivalence between normality in b and in b^m, using the completed phase lemma for the forward direction and finite residue-orbit recombination for the reverse. BAS-02 and ORB-05 are complete. Read Maxfield Theorem 3, p. 190, Schmidt (1960) Theorem 1(A), pp. 661–662 and RQ-01 §7. Intended pair: `2026-12-07-bas-03-power-base-normality.md`.
+
+### BAS-03 English writing pass complete
+
+- English proves the normal-to-power direction by decomposing grouped starts into phases modulo the longer word length, then proves the converse by interval preimages and orbit recombination. Thai writing follows separately.
+
+### BAS-03 separate Thai writing pass complete
+
+- Thai begins with base nine/three and proves the orbit-preimage direction first. English begins with base eight/two and proves the aligned-word direction first. Both keep the exponent fixed, preserve canonical grouping and give distinct solved checkpoints. Exact preimage and phase-count controls passed.
+
+### BAS-03 completed locally
+
+- [English](_posts/en/2026-12-07-bas-03-power-base-normality.md) · [Thai](_posts/th/2026-12-07-bas-03-power-base-normality.md) · [Self-audit](../research/notes/bas-03-power-base-normality-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 104 pages and 3,171 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 50 of 281 pairs complete. Next ready is BAS-04.
+
+## 2026-12-07 · BAS-04 opened
+
+- **Scope.** Use a common positive power to transfer normality and give exact prime-exponent checks for dependence. BAS-03 is complete. Reused Schmidt (1960), Theorem 1(A), pp. 661–662, with source definition of r~s. Intended pair: `2026-12-07-bas-04-common-power-bases.md`.
+
+### BAS-04 English writing pass complete
+
+- English opens with 4 and 8 through 64, proves the common-power transfer and then develops the exact prime-exponent test. Thai writing follows independently.
+
+### BAS-04 separate Thai writing pass complete
+
+- Thai begins with 9 and 27 through 729 and teaches the arithmetic test before the transfer proof. English begins with 4 and 8 and teaches the transfer first. Both require positive exponents and distinguish prime support from proportional exponent vectors. Exact controls passed.
+
+### BAS-04 completed locally
+
+- [English](_posts/en/2026-12-07-bas-04-common-power-bases.md) · [Thai](_posts/th/2026-12-07-bas-04-common-power-bases.md) · [Self-audit](../research/notes/bas-04-common-power-bases-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 106 pages and 3,231 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 51 of 281 pairs complete. Next ready is BAS-05.
+
+## 2026-12-07 · BAS-05 opened
+
+- **Scope.** Show that binary normality does not universally imply decimal normality, using exact independence of the bases and Schmidt Theorem 1(B). BAS-04 is complete. Read Schmidt p. 661 and FA-05. The deep separation theorem is source-checked as a theorem statement; this explanatory post will not claim a reconstruction of its full proof. Intended pair: `2026-12-07-bas-05-binary-decimal-separation.md`.
+
+### BAS-05 English writing pass complete
+
+- English begins with the power-of-two family, proves independence from ten by prime 5 and applies the source-checked separation theorem. It explicitly distinguishes the theorem statement from local deductions. Thai writing follows separately.
+
+### BAS-05 separate Thai writing pass complete
+
+- Thai begins with the shared-factor question and derives the need for a genuine separation theorem. English starts from the power-of-two family. Both use Schmidt's existence statement at its checked source scope, avoid inferring an individual's status and include distinct checkpoints. Arithmetic controls passed.
+
+### BAS-05 completed locally
+
+- [English](_posts/en/2026-12-07-bas-05-binary-decimal-separation.md) · [Thai](_posts/th/2026-12-07-bas-05-binary-decimal-separation.md) · [Self-audit](../research/notes/bas-05-binary-decimal-separation-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 108 pages and 3,291 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 52 of 281 pairs complete. Next ready is BAS-06.
+
+## 2026-12-07 · BAS-06 opened
+
+- **Scope.** State the exact allowable normal-base prescription and explain its required dependence closure. BAS-05 is complete. Read Becher–Slaman Theorem 5 and Schmidt's 1962 Satz p. 299 in the local full texts. Preserve source theorem versus local arithmetic deductions and avoid inferring computability for arbitrary prescriptions. Intended pair: `2026-12-07-bas-06-prescribed-base-sets.md`.
+
+### BAS-06 English writing pass complete
+
+- English begins with the impossible 4/8 prescription, proves closure necessity and uses the exact source theorem for sufficiency. It distinguishes arbitrary prescriptions from computable membership access. Thai writing follows separately.
+
+### BAS-06 separate Thai writing pass complete
+
+- Thai starts from an impossible 9/27/3 request and develops the base-six class example; English starts with 4/8 and uses the union of the 2 and 3 classes. Both state necessity locally, attribute sufficiency to the exact primary theorem and preserve relative computability. Source and arithmetic self-audits passed.
+
+### BAS-06 completed locally
+
+- [English](_posts/en/2026-12-07-bas-06-prescribed-base-sets.md) · [Thai](_posts/th/2026-12-07-bas-06-prescribed-base-sets.md) · [Self-audit](../research/notes/bas-06-prescribed-base-sets-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 110 pages and 3,355 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 53 of 281 pairs complete. Next ready is BAS-07.
+
+## 2026-12-07 · BAS-07 opened
+
+- **Scope.** Prove Long's criterion that simple normality in an unbounded collection of positive power bases forces full base-b normality. BAS-02 and FND-10 are complete. Read Long Theorems 1–2, pp. 1164–1165, and the local internal-phase proof record. Use fixed grouping length first, control crossing starts and arbitrary prefixes, and only then enlarge the tested exponent. Intended pair: `2026-12-07-bas-07-unbounded-powers.md`.
+
+### BAS-07 English writing pass complete
+
+- English proves internal counts at a fixed tested exponent, bounds boundary-crossing starts and transfers complete-group bounds to every prefix before enlarging the exponent. The primary source identifies the author as Calvin T. Long. Thai writing follows separately.
+
+### BAS-07 separate Thai writing pass complete
+
+- Thai motivates with a two-digit word inside a ten-digit group, then develops the same fixed-group proof using a distinct boundary-tolerance checkpoint. Both preserve the order of limits and distinguish simple power-base tests from full normality. Exact internal-extension controls passed.
+
+### BAS-07 completed locally
+
+- [English](_posts/en/2026-12-07-bas-07-unbounded-powers.md) · [Thai](_posts/th/2026-12-07-bas-07-unbounded-powers.md) · [Self-audit](../research/notes/bas-07-unbounded-powers-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 112 pages and 3,419 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 54 of 281 pairs complete. Next ready is BAS-08.
+
+## 2026-12-07 · BAS-08 opened
+
+- **Scope.** Construct a periodic rational passing simple normality at any prescribed finite list of power bases while failing full normality. BAS-07 and EXA-02 are complete. Read Long Theorem 2 p. 1165 and the local finite-set construction. Use L = lcm of the positive tested exponents and the periodic list of all length-L words. Intended pair: `2026-12-07-bas-08-finite-power-counterexample.md`.
+
+### BAS-08 English writing pass complete
+
+- English constructs the periodic base-B digit cycle, computes tested divisor-slot counts and handles arbitrary grouped prefixes. It gives the exact binary 00011011 control. Thai writing follows separately.
+
+### BAS-08 separate Thai writing pass complete
+
+- Thai starts from base-four/eight tests and develops a 384-bit checkpoint for exponents 2 and 3, while English uses the small binary 1/2-exponent control. Both preserve period alignment, canonical digits and all-prefix limits. Exact full-period counts passed.
+
+### BAS-08 completed locally
+
+- [English](_posts/en/2026-12-07-bas-08-finite-power-counterexample.md) · [Thai](_posts/th/2026-12-07-bas-08-finite-power-counterexample.md) · [Self-audit](../research/notes/bas-08-finite-power-counterexample-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 114 pages and 3,484 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 55 of 281 pairs complete. Next ready is BAS-09.
+
+## 2026-12-07 · BAS-09 opened
+
+- **Scope.** Explain the admissible set of positive power exponents at which one number can be simply normal, with exact theorem hypotheses. BAS-07 is complete. Read the R22 primary theorem before drafting. Keep this distinct from full-normality dependence classes and preserve any special base or finiteness condition. Intended pair: `2026-12-07-bas-09-simple-power-sets.md`.
+
+### BAS-09 English writing pass complete
+
+- English derives divisor closure by finite block expansion and arbitrary-cutoff interpolation, derives the finite-or-all restriction from BAS-07, then states the exact simultaneous primary theorem for primitive bases. It distinguishes source-checked sufficiency from the local necessity proof. Thai writing follows separately.
+
+### BAS-09 separate Thai writing pass complete
+
+- Thai begins with the independently chosen base-three/nine prescription, derives divisor closure from splitting digit slots, then separates infinite-set necessity from deep simultaneous existence. Both articles state the exact primitive-base quantifiers and reject lcm closure. Self-audit found the Thai existence sentence could suggest uniqueness; clarified explicitly that the theorem asserts existence, not uniqueness.
+
+- Verification caught Markdown stripping the initial TeX delimiters in BAS-09. Converted both drafts to the site's established double-dollar delimiters and reran both builds before completion.
+
+### BAS-09 completed locally
+
+- [English](_posts/en/2026-12-07-bas-09-simple-power-sets.md) · [Thai](_posts/th/2026-12-07-bas-09-simple-power-sets.md) · [Self-audit](../research/notes/bas-09-simple-power-sets-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 116 pages and 3,542 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 56 of 281 pairs complete. Next ready is BAS-10.
+
+## 2026-12-07 · BAS-10 opened
+
+- **Scope.** Prove the primitive-root decomposition by gcd of prime exponents, identify common-power classes by that unique root, and deduce exact coverage for absolute normality. BAS-04 and FND-13 are complete. Consulted RQ-14 parallel-todos BAS-02/BAS-05 and the roadmap coverage row; formal research obligations remain open there, so this learning reconstruction will not close them or claim a Lean build. Intended pair: `2026-12-07-bas-10-primitive-base-coverage.md`.
+
+### BAS-10 English writing pass complete
+
+- English moves from a hypothetical base-16 result to the gcd construction, proves uniqueness and common-power classification, then deduces primitive-base coverage for absolute normality. The local formal research tasks remain open. Thai writing follows separately.
+
+### BAS-10 separate Thai writing pass complete
+
+- Thai starts by asking whether prime bases alone suffice, compares 36 and 12, then develops the gcd formula, uniqueness and exact coverage. English begins with base-16 transfer and uses different decomposition examples/checkpoint. Both keep the primitive/composite distinction explicit. Self-audit and exact decomposition controls passed for bases 2 through 10000 and all displayed examples; no formal research checkbox is changed.
+
+### BAS-10 completed locally
+
+- [English](_posts/en/2026-12-07-bas-10-primitive-base-coverage.md) · [Thai](_posts/th/2026-12-07-bas-10-primitive-base-coverage.md) · [Self-audit](../research/notes/bas-10-primitive-base-coverage-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 118 pages and 3,602 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 57 of 281 pairs complete. Next ready is STR-01.
+
+## 2026-12-07 · Base-change writing checkpoint
+
+- **Completed in order:** BAS-02–10, nine English/Thai pairs (eighteen posts), each authored in separate language passes and verified before the next pair began. Each topic has its own shared illustration, distinct mascot pose, solved checkpoint and self-audit. Thai examples and explanations were independently developed.
+- **Source and prerequisite repairs:** BAS-02 explicitly adds PRO-04 for the variance proof. R10's bibliography locator now distinguishes Maxfield's all-powers simple-normality criterion from Schmidt's fixed/common-power equivalence. BAS-05/06/09 label the deep existence implications as source-checked, without claiming a reconstructed sufficiency proof. BAS-10 does not close the separate formal research obligations.
+- **Final verification:** rebuilt the local preview and the /normality variant; each passed 118 pages / 3,602 internal links, alongside the 281-topic dependency/source check. All four lab tests passed at every pair gate. Aggregate checks passed for eighteen new source files and their generated pages: paired metadata, publication/date display, generated math delimiters, valid identical bilingual SVGs, self-audit files and 57 completed backlog rows. Exact mathematical controls are documented in individual audits. The BAS-09 delimiter failure was fixed and both builds rerun successfully. Git whitespace check passed.
+- **Limits and next:** browser/mobile/MathJax visual rendering and hosted release remain unverified. No publication, push, research-ledger status change or fresh Lean build was performed for this writing run. Total 57 of 281 pairs complete, 224 remaining. Next ready: STR-01, changing finitely many digits preserves normality.
+
+## 2026-12-07 · STR-01 opened
+
+- **Scope:** finite substitutions at unchanged coordinates preserve normality. Prerequisites FND-05/FND-09 are complete. Read T50, RQ-15.06 in LEAN-prefix-and-radix, and the edit-window proof record. Consult the local Szüsz–Volkmann primary text §0.9 p. 401 for the broader source statement; reconstruct only the finite-substitution case here. Files: `2026-12-07-str-01-finite-digit-changes.md` in both language directories. Self-audit; no new formal build or research-status change.
+
+### STR-01 English writing pass complete
+
+- English develops the typo question, bounds affected starts by kM, transfers every fixed-word limit and checks canonical expansions. Rendered/read the local primary scan: printed p. 401 is PDF p. 4 (PDF p. 3 is printed p. 400). Thai follows in its own pass.
+
+### STR-01 separate Thai writing pass complete
+
+- Thai starts at a binary seventh-digit edit, develops the damage bound and uses distinct position/checkpoint examples. Self-audit checked boundary starts, fixed k before N, symmetry, canonical tails and the scope of substitutions. Exhaustive binary one-edit controls through length six passed. Both drafts are reviewed; enable only for the local verification build below.
+
+### STR-01 completed locally
+
+- [English](_posts/en/2026-12-07-str-01-finite-digit-changes.md) · [Thai](_posts/th/2026-12-07-str-01-finite-digit-changes.md) · [Self-audit](../research/notes/str-01-finite-digit-changes-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 120 pages and 3,662 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 58 of 281 pairs complete. Next ready is STR-02.
+
+## 2026-12-07 · STR-02 opened
+
+- **Scope:** deletion of a fixed finite prefix via the exact split of start counts. STR-01 is complete. Source: T50 / RQ-15.06 in LEAN-prefix-and-radix, exact count identity and discrepancy at most d. The broader primary context is Szüsz–Volkmann §0.9 p. 401, read in this session. Files: `2026-12-07-str-02-delete-finite-prefix.md`. Author English then Thai; no zero-density shift assumption.
+
+### STR-02 English writing pass complete
+
+- English distinguishes deletion from aligned substitutions, derives the exact long-interval split, obtains d rather than 2d and treats N < d explicitly. Thai follows separately.
+
+### STR-02 separate Thai writing pass complete
+
+- Thai uses a four-digit reading shift and a separate two-digit checkpoint. Self-audit checked overlapping windows beyond the cutoff, N < d, d = 0, the sharp d bound and the fixed-shift hypothesis. Exhaustive binary indicator splits passed for d=0..5 and N=0..6. Enable reviewed pair for both local builds.
+
+### STR-02 completed locally
+
+- [English](_posts/en/2026-12-07-str-02-delete-finite-prefix.md) · [Thai](_posts/th/2026-12-07-str-02-delete-finite-prefix.md) · [Self-audit](../research/notes/str-02-delete-finite-prefix-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 122 pages and 3,720 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 59 of 281 pairs complete. Next ready is STR-03.
+
+## 2026-12-07 · STR-03 opened
+
+- **Scope:** prepend any fixed valid finite digit word to a normal stream; prove the reverse-shift transfer with constants and crossing-boundary starts. STR-02 is complete. Read local T50/RQ-15.06 and its fixed-shift proof. Source context remains Szüsz–Volkmann §0.9 p. 401, locally read. Files: `2026-12-07-str-03-prepend-finite-prefix.md`. This is conditional normal-tail transfer, not yet a construction of a known normal tail.
+
+### STR-03 English writing pass complete
+
+- English begins with a repetitive decimal prefix, proves the direct count with early/crossing starts included and derives the digit-series value including leading zeros. Thai follows independently.
+
+### STR-03 separate Thai writing pass complete
+
+- Thai motivates with a hundred-zero prefix, uses independent 04 and 101 value examples, and explains the join before the limit. Self-audit includes early/crossing starts in A, handles N < d and d = 0, checks canonical tails and the conditional normal-tail hypothesis. Fixed-prefix bounds and rational value controls passed. Enable reviewed pair for verification.
+
+### STR-03 completed locally
+
+- [English](_posts/en/2026-12-07-str-03-prepend-finite-prefix.md) · [Thai](_posts/th/2026-12-07-str-03-prepend-finite-prefix.md) · [Self-audit](../research/notes/str-03-prepend-finite-prefix-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 124 pages and 3,778 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 60 of 281 pairs complete. Next ready is STR-04.
+
+## 2026-12-07 · STR-04 opened
+
+- **Scope:** the finite combinatorial incidence bound: one edited coordinate affects at most k starts, and finitely many observed edits give a k-times-count bound. This isolates the finite lemma before STR-05's density argument, without repeating a normality transfer proof. FND-05 complete. Sources T41–T42 and LEAN-03-edit-windows, whose injection is read directly. Files: `2026-12-07-str-04-one-edit-windows.md`.
+
+### STR-04 English writing pass complete
+
+- English focuses on the finite lemma, beginning with an edit beyond the last counted start. It gives the exact clipped interval, the edit/offset injection and count comparison, with no asymptotic transfer. Thai follows separately.
+
+### STR-04 separate Thai writing pass complete
+
+- Thai develops a length-four sliding-window example before clipped starts and the beyond-cutoff warning. English begins with a length-three boundary example. Both distinguish affected windows from actual word-count changes and provide the finite injection without a normality assumption. Exact clipped-interval and two-edit injection controls passed for N=1..8, k=1..6. Self-audit checked one-based versus local zero-based endpoints and k=0 separately.
+
+### STR-04 completed locally
+
+- [English](_posts/en/2026-12-07-str-04-one-edit-windows.md) · [Thai](_posts/th/2026-12-07-str-04-one-edit-windows.md) · [Self-audit](../research/notes/str-04-one-edit-windows-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 126 pages and 3,836 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 61 of 281 pairs complete. Next ready is STR-05.
+
+## 2026-12-07 · STR-05 opened
+
+- **Scope:** zero-density substitutions in aligned digit streams preserve full fixed-base normality. STR-04 and FND-08 complete. Reuse the read primary Szüsz–Volkmann §0.9 p. 401 and local T08 / LEAN-03-edit-windows / RQ-10 §2. Prove shifted cutoff E(N+k)/N tends to zero for fixed k before the frequency transfer; distinguish substitutions from insertions. Files: `2026-12-07-str-05-zero-density-substitutions.md`.
+
+### STR-05 English writing pass complete
+
+- English motivates with square-position edits, proves the shifted-cutoff factorization and epsilon bound, and distinguishes sufficient density zero from necessary conditions. Thai follows separately.
+
+### STR-05 separate Thai writing pass complete
+
+- Thai starts from powers-of-two edits, proves their bound at every L and distinguishes actual changes from allowed positions. English uses square positions. Both establish shifted density before normality transfer, preserve fixed-k quantifiers, cover canonical output, and show zero density is sufficient rather than necessary. Exact square/power-of-two counting controls passed for L=1..10000 and the fixed-k shifted-factor bounds passed. Self-audit complete; enable pair for verification.
+
+### STR-05 completed locally
+
+- [English](_posts/en/2026-12-07-str-05-zero-density-substitutions.md) · [Thai](_posts/th/2026-12-07-str-05-zero-density-substitutions.md) · [Self-audit](../research/notes/str-05-zero-density-substitutions-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 128 pages and 3,896 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 62 of 281 pairs complete. Next ready is STR-06.
+
+## 2026-12-07 · Digit-edit writing checkpoint
+
+- **Completed in order:** STR-01–05, five English/Thai pairs (ten posts). Each pair was authored in separate language passes, mathematically and editorially self-audited, and verified before starting the next topic. Each has a separate illustration and mascot pose shared by its two language versions, a solved checkpoint and an audit under research/notes/.
+- **Scope and sources:** read T50/RQ-15.06, T41/T42, the edit-window and density-transfer proof records, RQ-10 §2, and the corresponding finite injection in EditBounds.lean. Rendered/read the existing Szüsz–Volkmann primary scan at §0.9, printed p. 401 / PDF p. 4. No new download was needed. Its broader edit relation is distinguished from the aligned-substitution proofs here. Finite prefix shifts use exact count splits, not an assumed zero-density disagreement set.
+- **Editorial verification:** Thai explanations use independent motivations and checkpoints. Each post develops one result from concrete context through notation and counting. Checked fixed k before N, all-prefix bounds, crossing windows, initial boundaries, d = 0, N < d, canonical digit tails and sufficient versus necessary hypotheses. Evidence labels distinguish local text proofs from source context and historical formal records.
+- **Final checks:** rebuilt the local preview and /normality variant; both passed 128 pages / 3,896 internal links and the 281-topic dependency/source checks. All four lab tests passed at every pair gate. Aggregate checks passed for ten posts: bilingual metadata, dates, generated math, one solved checkpoint each, matching valid SVG across both languages/builds and five audit files. Exact finite controls are recorded in the pair audits. Final whitespace check passed.
+- **Handoff:** 62 of 281 pairs complete, 219 remaining. Next ready is STR-06, rational translations preserve normality. Browser/mobile/MathJax visual acceptance and hosted publication remain unverified. No publication, push, fresh Lean build or research-ledger change was performed in this writing run.
+
+## 2026-12-07 · STR-06 opened
+
+- **Scope:** addition of a fixed rational preserves fixed-base normality. ORB-05 is complete; explicitly add completed BAS-03 because the reconstruction splits a rational radix orbit into periodic phases and uses power-base equivalence. Read local Bailey–Crandall Theorem 2.4 and Aistleitner Theorem 1. Citation correction: Bailey–Crandall 2.4 states rational multiplication and power-base transfer, not rational addition; use Aistleitner Theorem 1 (author PDF p. 3) as the translation source. Reconstruct the rational special case by eventual periodicity, with no claim of the broader sparse-addend theorem. Files: `2026-12-07-str-06-rational-translations.md`.
+
+### STR-06 English writing pass complete
+
+- English contrasts carries with rational orbit phases, proves eventual periodicity without coprimality, justifies each phase using BAS-03 and an explicit integer-map preimage, and recombines every prefix. Thai follows independently.
+
+### STR-06 separate Thai writing pass complete
+
+- Thai begins with terminating 1/8 versus repeating 1/11 and develops modular recurrence before rotations. English uses binary thirds. Self-audit checks denominator/base common factors, negative numerators, finite transients, phase justification and all-prefix recombination. Exact residue-cycle controls passed for bases 2..12, denominators 1..40 and signed numerators; both checkpoint orbits passed.
+
+### STR-06 completed locally
+
+- [English](_posts/en/2026-12-07-str-06-rational-translations.md) · [Thai](_posts/th/2026-12-07-str-06-rational-translations.md) · [Self-audit](../research/notes/str-06-rational-translations-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 130 pages and 3,956 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 63 of 281 pairs complete. Next ready is STR-07.
+
+## 2026-12-07 · STR-07 opened
+
+- **Scope:** nonzero rational scaling preserves and reflects full normality in a fixed integer base. Source-check Bailey–Crandall (2001), Theorem 2.4, local PDF p. 6, and Maxfield (1953), Theorem 6 pp. 194–195. Integer multiplication is a direct interval-preimage argument; division will use a locally proved finite-window mean-square lemma, not an invalid inversion of an equidistribution map. Add completed PRO-04 for that variance calculation. Files: `2026-12-07-str-07-rational-scaling.md`. The auxiliary lemma only serves this proof; no separate research novelty or formal-build claim.
+
+### STR-07 English writing pass complete
+
+- English proves integer multiplication by exact preimages, division by a q-uniform cylinder upper bound followed by an explicit finite-window variance lemma, and rational signs/reciprocals. It warns that arbitrary equidistributed images cannot be inverted. Thai follows separately.
+
+### STR-07 separate Thai writing pass complete
+
+- Thai starts with division by three versus ten, derives the uniform cylinder bound before the finite-window lemma and uses a different shared-factor checkpoint. Self-audit checks positivity of finite weights, constants independent of word length, shift error k(H-1)/(2N), first N then H limits, signs and reciprocal transfer. Exact variance controls passed for b=2,3; k=1,2; H=1..3, plus integer-preimage length sums. This is a self-contained scalar proof, not a claim to reproduce Maxfield's full tuple theorem.
+
+### STR-07 completed locally
+
+- [English](_posts/en/2026-12-07-str-07-rational-scaling.md) · [Thai](_posts/th/2026-12-07-str-07-rational-scaling.md) · [Self-audit](../research/notes/str-07-rational-scaling-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 132 pages and 4,020 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 64 of 281 pairs complete. Next ready is STR-08.
+
+## 2026-12-07 · STR-08 opened
+
+- **Scope:** one inserted valid digit after each original-coordinate cut in a zero-density set, as in Aistleitner (2011), Theorem 2, author PDF p. 3; read its proof pp. 5–6 and bounded-block Remark 2. STR-05 complete. Use an independent all-prefix word-count proof matching retained original starts, bounding broken windows and inserted starts. Do not infer insertion preservation from aligned disagreement density. Files: `2026-12-07-str-08-sparse-insertions.md`.
+
+### STR-08 English writing pass complete
+
+- English matches starts with u(i)=i+s(i-1), proves M/N tends to one, bounds count discrepancy by I+B and frequency discrepancy by (2I+B)/N. It preserves original-coordinate cuts, includes prefixes ending after an insertion and distinguishes bounded blocks from sparse cuts with unbounded mass. Thai follows separately.
+
+### STR-08 separate Thai writing pass complete
+
+- Thai starts with locating the old fourth digit after an insertion, develops the coordinate ledger and uses different bounded-block/unbounded-mass examples. Self-audit checks original cuts, k=1, every output cutoff, windows extending beyond M, the single B rather than doubled B term and denominator correction. Exhaustive insertion-prefix count controls passed for all binary inputs of length seven, four cut sets and k=1..3. Source statement includes one digit per cut; Remark 2's uniform K is preserved.
+
+### STR-08 completed locally
+
+- [English](_posts/en/2026-12-07-str-08-sparse-insertions.md) · [Thai](_posts/th/2026-12-07-str-08-sparse-insertions.md) · [Self-audit](../research/notes/str-08-sparse-insertions-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 134 pages and 4,078 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 65 of 281 pairs complete. Next ready is STR-09.
+
+## 2026-12-07 · STR-09 opened
+
+- **Scope:** explain why rational-affine preservation does not prove preservation under squaring. STR-07 complete. Read RQ-10 §4 and RQ-14 CMP obligations; use Bailey–Crandall 2.4 only for its actual rational-scaling statement. Demonstrate the false fractional-part identity with rational controls and distinguish an arbitrary equidistributed sequence mapped by squaring from the radix orbit of x². No current-frontier or universal failure claim. Files: `2026-12-07-str-09-nonlinear-proof-gap.md`.
+
+### STR-09 English writing pass complete
+
+- English separates the target radix orbit, the even-exponent squared identity and the distribution of pointwise squares. The rational 1/7 control tests algebra only. It records the missing estimate without claiming an open-frontier status or a universal failure theorem. Thai follows independently.
+
+### STR-09 separate Thai writing pass complete
+
+- Thai begins with the missing rational multiplier hypothesis and uses the independent 2/7 algebra control; English uses 1/7 and a different solved checkpoint. Both distinguish {bⁿx²}, the even-exponent identity and pointwise squared fractional orbits. Self-audit confirms no normal-input counterexample or current-frontier claim is being made. Exact rational identities and square-map half-population controls passed.
+
+### STR-09 completed locally
+
+- [English](_posts/en/2026-12-07-str-09-nonlinear-proof-gap.md) · [Thai](_posts/th/2026-12-07-str-09-nonlinear-proof-gap.md) · [Self-audit](../research/notes/str-09-nonlinear-proof-gap-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 136 pages and 4,136 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 66 of 281 pairs complete. Next ready is CON-01.
+
+## 2026-12-07 · CON-01 opened
+
+- **Scope:** define Champernowne's integer concatenation and state its fixed-base normality theorem, with no proof yet claimed in this introductory post. FND-11 complete. Source-check R06 Theorem III pp. 259–260 (not Theorem I, which is a more general sufficient condition) and the all-base construction in R07. Compare RQ-01 §5 and Bugeaud §4.2. Files: `2026-12-07-con-01-champernowne-constant.md`.
+
+- **Locator refinement after reading the scan:** Theorem III is stated on printed p. 255 and proved on p. 259. Printed p. 260 starts the Theorem IV proof, so the initial broad 259–260 locator was tightened before drafting. Theorem I concerns a different construction concatenating padded complete word lists, rather than the ordinary integer concatenation. R07's uploaded .txt filename contains a PDF; opened it with pdftotext and read its all-base theorem on printed p. 857.
+
+### CON-01 English writing pass complete
+
+- English introduces the decimal recipe before fixed-base notation, states the source-checked theorem without claiming its proof here, and uses joins/leading digits to motivate the separated proof components. Thai follows independently.
+
+### CON-01 separate Thai writing pass complete
+
+- Thai develops a base-three worked construction and binary checkpoint, with a distinct 19|20 join example. Both state the fixed-base theorem and clearly defer its proof, distinguish reconstruction in another base from converting a fixed value, and preserve no-leading-zero conventions. Exact binary/ternary prefixes and join controls passed. Corrected R06 locator to Theorem III statement p.255/proof p.259; no broader bibliography or research record was overwritten.
+
+### CON-01 completed locally
+
+- [English](_posts/en/2026-12-07-con-01-champernowne-constant.md) · [Thai](_posts/th/2026-12-07-con-01-champernowne-constant.md) · [Self-audit](../research/notes/con-01-champernowne-constant-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 138 pages and 4,194 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 67 of 281 pairs complete. Next ready is CON-02.
+
+## 2026-12-07 · CON-02 opened
+
+- **Scope:** count a fixed word at every internal position across all ordinary m-digit base-b numerals, isolating the leading-digit restriction. CON-01 and FND-05 complete. Read RQ-01 §5's digit-position proof and Champernowne's complete-word-list construction. Derive the exact ordinary-band formula; do not count joins as internal occurrences or claim the all-prefix theorem here. Files: `2026-12-07-con-02-complete-band-word-counts.md`.
+
+### CON-02 English writing pass complete
+
+- English starts from decimal 07 versus 37, derives each nonleading slot count and the exact leading correction, then normalizes by digit mass. It explicitly excludes joins and partial bands. Thai follows independently.
+
+### CON-02 separate Thai writing pass complete
+
+- Thai starts from padded binary words versus ordinary numerals and uses a binary four-digit band plus a ternary checkpoint. Self-audit checks m=k, excludes m<k, permits overlapping starts and separates slot counts from digit normalization. Exhaustive all-word controls passed for bases 2/3/4 with m≤4 and base ten with m≤3, including the exact leading correction and normalized inequality.
+
+### CON-02 completed locally
+
+- [English](_posts/en/2026-12-07-con-02-complete-band-word-counts.md) · [Thai](_posts/th/2026-12-07-con-02-complete-band-word-counts.md) · [Self-audit](../research/notes/con-02-complete-band-word-counts-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 140 pages and 4,258 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 68 of 281 pairs complete. Next ready is CON-03.
+
+## 2026-12-07 · CON-03 opened
+
+- **Scope:** finite error from crossing concatenation boundaries, including the last completed-block boundary and a prefix ending inside the next block. FND-05/FND-09 complete. Read RQ-02 §2 and the local concatenation proof's join terms. Each boundary affects at most k−1 starts; normalize by digit length, not term count. Files: `2026-12-07-con-03-concatenation-boundaries.md`.
+
+### CON-03 English writing pass complete
+
+- English includes the final completed-block join under the all-start convention, derives the partial-prefix R term and shows why numeral-length growth makes both errors small without claiming normality from boundary control alone. Thai follows separately.
+
+### CON-03 separate Thai writing pass complete
+
+- Thai uses 99|100 and a short-block checkpoint that specifically exposes the last-join convention. Self-audit checks k=1, blocks shorter than k, windows crossing several joins and every partial prefix. Exact finite inequalities passed for every four-block length vector in {1,2,3}^4, three binary controls and k=1..3. Digit-length normalization is distinguished from merely counting joins.
+
+### CON-03 completed locally
+
+- [English](_posts/en/2026-12-07-con-03-concatenation-boundaries.md) · [Thai](_posts/th/2026-12-07-con-03-concatenation-boundaries.md) · [Self-audit](../research/notes/con-03-concatenation-boundaries-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 142 pages and 4,318 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 69 of 281 pairs complete. Next ready is CON-04.
+
+## 2026-12-07 · CON-04 opened
+
+- **Scope:** complete modern direct proof that ordinary integer concatenation is normal in each fixed construction base, including every prefix. CON-02/CON-03/ORB-11 complete. Read RQ-01 §5 digit-position proof and primary Champernowne Theorem III proof p. 259; retain distinction between that historical route and this modern residue-count reconstruction. Extend slot counting to a contiguous partial band using period b^(s+k); sum errors, include joins/short numerals and unfinished last numeral, and display fixed-base/word constants. Files: `2026-12-07-con-04-champernowne-all-prefix-proof.md`.
+
+### CON-04 English writing pass complete
+
+- English strengthens slot counts to any contiguous run, sums explicit geometric errors, accounts for eligible slots versus digits and joins/unfinished starts, then uses the complete previous band as a denominator lower bound. It fixes b,k before N and treats R=0 by taking M as the next numeral's length. Thai follows independently.
+
+### CON-04 separate Thai writing pass complete
+
+- Thai begins with the independently checked binary N=66 cutoff (18 completed numerals, two digits of 19), then develops slots and explicit error accounting. English begins with an unfinished decimal band. Self-audit checks m<k, leading-zero words, arbitrary phase of integer periods, the last completed join, R=0 and next-numeral definition of M. Exact slot-period/run controls, sample all-prefix error bounds for bases 2/3/4/10 and both worked checkpoints passed. Both proofs fix b,k before N; no endpoint-only argument or new formal-build claim.
+
+### CON-04 completed locally
+
+- [English](_posts/en/2026-12-07-con-04-champernowne-all-prefix-proof.md) · [Thai](_posts/th/2026-12-07-con-04-champernowne-all-prefix-proof.md) · [Self-audit](../research/notes/con-04-champernowne-all-prefix-proof-audit.md). Both languages were authored in separate passes with their own examples and one central result.
+- Root and /normality passed 144 pages and 4,386 links each, plus four lab tests. Exact controls and paired SVG/date/math checks passed. Browser rendering remains unverified.
+- 70 of 281 pairs complete. Next ready is CON-05.
+
+## 2026-12-07 · Transformation and concatenation writing checkpoint
+
+- **Completed sequentially:** STR-06–09 and CON-01–04, eight English/Thai pairs (sixteen posts). Each English pass was followed by independently authored Thai, mathematical/editorial self-audit, exact controls and successful root/subpath checks before the next topic opened. Each topic has its own illustration, distinct mascot pose, solved checkpoint and audit under research/notes/.
+- **Source and prerequisite corrections:** STR-06 now cites Aistleitner Theorem 1's rational special case; Bailey–Crandall Theorem 2.4 is rational multiplication/power-base transfer, not addition. Completed BAS-03 and PRO-04 were added explicitly to STR-06 and STR-07 respectively. CON-01 now points to Champernowne Theorem III, statement p. 255/proof p. 259; Theorem I is a different padded-list construction. These refinements are in the backlog and audits. No source download was needed.
+- **Proof scope:** rational translations use eventual residue periods with justified power-base phases; rational division uses an independently proved common-cylinder upper-bound/variance argument. Sparse insertion counts track shifted indices and both denominators, with a uniform bound on inserted block lengths. Nonlinear transformation discussion identifies an inference gap without a universal squaring theorem or frontier claim. Champernowne's modern direct proof handles partial bands, joins, short numerals and every unfinished-final-numeral cutoff with explicit fixed-base/word constants. The historical proof is not conflated with the reconstruction.
+- **Final verification:** rebuilt local preview and /normality output. Both passed 144 pages / 4,386 internal links and 281-topic prerequisite/source checks. Four lab tests passed at every pair gate. Aggregate checks passed for all sixteen new posts: date display, generated math, one solution each, identical well-formed shared SVG across both languages/builds and eight audit records. Exact finite controls are recorded in each audit. Git whitespace check passed.
+- **Handoff:** 70 of 281 pairs complete, 211 remaining. Next ready: CON-05, most long numeral strings are block-typical. Browser/mobile/MathJax visual acceptance and hosted publication remain unverified. All work stayed local; no push, publication, fresh Lean build or research-ledger status change was performed.

@@ -1,0 +1,4 @@
+✔ [9065/9067] Built Normality.SchmidtPrimePowers (10s)
+✔ [9066/9067] Built Normality.SchmidtNormalization (2.9s)
+✔ [9067/9067] Built Normality.SchmidtPairCounts (3.3s)
+Build completed successfully (9067 jobs).

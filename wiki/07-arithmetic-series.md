@@ -10,7 +10,7 @@ $$\alpha_{b,c}=\sum_{j\ge1}\frac{1}{c^j b^{c^j}}.$$
 
 Stoneham (1973) proved normality for particular parameter families; Bailey–Crandall (2002) proved b-normality for all coprime b,c>1. The special case $\alpha_{2,3}$ is binary normal but not base-6 normal. See R11–R12 and the [RQ-01 reconstruction](../research/notes/RQ-01-Stoneham.md) for the incomplete modular sums, tail comparison and base-six zero run. This gives a concrete series whose digits are not specified by a direct concatenation rule. [T14 verifies the base-six obstruction in Lean](../research/notes/LEAN-03-stoneham-base-six.md), including failure of the single-digit frequency limit.
 
-**Verification scope · 6 December 2026:** T14 now has a saved pinned root build and axiom audit. Construction-base Stoneham normality (T13) and the restricted series criterion (T38) retain their text reconstructions and await formalization. The base-six obstruction does not formalize either positive normality result. [Current ledger](../research/THEOREM-LEDGER.md) · [Coverage](../research/notes/LEAN-COVERAGE.md)
+**Verification scope · 7 December 2026.** [T13](../research/notes/LEAN-03-stoneham-normality.md) verifies construction-base Stoneham normality, including normality of α₂,₃ in base two. [T14](../research/notes/LEAN-03-stoneham-base-six.md) verifies failure of simple normality for the same constant in base six. [T38](../research/notes/LEAN-03-bailey-crandall.md) verifies the broader exponent-gap criterion. [Ledger](../research/THEOREM-LEDGER.md) · [Coverage](../research/notes/LEAN-COVERAGE.md).
 
 ## Modular arithmetic prerequisite
 

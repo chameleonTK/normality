@@ -16,7 +16,7 @@ A nested-interval method imposes constraints for successively more bases and wor
 | Aistleitner–Becher–Scheerer–Slaman (2017) | One absolutely normal $x$ with full interval discrepancy at most $3433b/\sqrt N$ for every $b\ge2$ and all $N\ge N_0(b)$; R16, Theorem 1 |
 | Becher–Yuhjtman (2019) | Simultaneously absolutely normal and continued-fraction normal |
 
-The full R26 author version has been read locally, replacing its earlier reading-lead status. Its running-time model and the R16 discrepancy bound concern different constructions; no single algorithm with both properties is asserted. T15/T16/T25 remain literature-established but unformalized locally. The [source audit](../research/notes/RQ-00-literature-audit.md) records the exact statements and access levels; no claim about the current best complexity is made.
+The full R26 author version has been read locally, replacing its earlier reading-lead status. Its running-time model and the R16 discrepancy bound concern different constructions; no single algorithm with both properties is asserted. T15 and T16 retain outstanding formalization steps. [T25](../research/notes/T25-source-map.md) verifies existence of a jointly normal number. The [source audit](../research/notes/RQ-00-literature-audit.md) records the exact statements and access levels; no claim about the current best complexity is made.
 
 Absolutely normal Liouville numbers also exist, including computable examples (T22; R17). Thus absolute normality imposes no finite upper bound on the irrationality exponent. None of these existence/construction results guarantees normality for an independently specified number.
 

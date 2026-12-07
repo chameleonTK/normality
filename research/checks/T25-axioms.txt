@@ -1,0 +1,36 @@
+'Normality.gaussBranch_mem_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.gaussBranch_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.ae_continuedFractionCount_of_ergodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_absolutelyNormal_and_continuedFractionNormal_of_gaussErgodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Normality.ergodic_gaussMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_absolutelyNormal_and_continuedFractionNormal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FractalGeometry.Ergodic.birkhoffSum_le_birkhoffMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.birkhoffMax_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.exists_birkhoffMax_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.birkhoffMax_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.birkhoffMax_le_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.exists_birkhoffSum_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.preimage_birkhoffUnbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.birkhoffUnbounded_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.birkhoffSum_sub_of_comp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.tendsto_inv_mul_of_forall_exists_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.measurable_birkhoffSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.integrable_birkhoffSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.measurable_birkhoffMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.integrable_birkhoffMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.measurableSet_birkhoffUnbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.setIntegral_birkhoffMax_pos_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.maximal_ergodic_of_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.maximal_ergodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.setIntegral_birkhoffUnbounded_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FractalGeometry.Ergodic.measure_birkhoffUnbounded_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.birkhoff_ae_of_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.birkhoff_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FractalGeometry.Ergodic.birkhoff_ergodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited transitive axioms for 108 declarations in the four T25 modules

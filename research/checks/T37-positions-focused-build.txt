@@ -1,0 +1,2 @@
+✔ [9060/9060] Built Normality.QuadraticPositionCounts (4.4s)
+Build completed successfully (9060 jobs).

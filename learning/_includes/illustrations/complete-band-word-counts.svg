@@ -1,0 +1,4 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='complete-band-word-counts' %}</g>
+<g fill="#eee"><rect x="205" y="84" width="60" height="52" rx="8"/><rect x="205" y="181" width="60" height="52" rx="8"/></g><g fill="#c7ecd9"><rect x="280" y="84" width="190" height="52" rx="8"/><rect x="205" y="181" width="190" height="52" rx="8"/></g><path d="M205 149H590M205 246H590"/><g fill="#171717" stroke="none" font-size="20"><text x="214" y="117">≠ 0</text><text x="340" y="117">w</text><text x="275" y="214">w</text><text x="490" y="117">…</text><text x="420" y="214">…</text></g>
+</svg>

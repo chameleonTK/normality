@@ -1,0 +1,125 @@
+module
+
+import Normality.PolynomialDigitCounts
+import Normality.QuadraticConcatenation
+
+/- Public theorem dependency audit for T12 and T37. -/
+
+-- ConcatenationAggregate.lean
+#print axioms Normality.isNormalStream_of_aggregateInternalFrequency
+#print axioms Normality.concatenation_ratios_of_halfLength
+#print axioms Normality.numeralLength_eventually_le_half_of_polynomialGrowth
+#print axioms Normality.numeralConcatenation_ratios_of_polynomialGrowth
+#print axioms Normality.isNormalStream_concatenateNumerals_of_aggregateFrequency
+#print axioms Normality.isNormalReal_concatenateNumerals_of_aggregateFrequency
+
+-- FourierIntervalTests.lean
+#print axioms Normality.finite_fourier_tests_control_arc
+#print axioms Normality.finite_fourier_tests_control_prefix
+
+-- NumeralResidueWindows.lean
+#print axioms Normality.numeralWindowValue_lt
+#print axioms Normality.numeralWindow_iff_shiftedResidue
+#print axioms Normality.shiftedResidue_iff_mod_mem_Ico
+#print axioms Normality.finiteWordOccurrenceCount_numeral_eq_sum_residue
+
+-- PolynomialConcatenationTail.lean
+#print axioms Normality.concatenateWords_tail
+#print axioms Normality.polynomialNumeral_strictMono_growth_tail
+#print axioms Normality.tendsto_aggregateFrequency_tail
+#print axioms Normality.isNormalReal_concatenatePolynomial_of_tailAggregate
+
+-- PolynomialDifferences.lean
+#print axioms Normality.polynomialDifference_eval
+#print axioms Normality.polynomialDifference_degree_coeff
+
+-- PolynomialDigitCounts.lean
+#print axioms Normality.polynomial_word_prefix_interval_bound
+#print axioms Normality.polynomial_columnDiscrepancy_bound
+#print axioms Normality.polynomial_aggregate_word_frequency
+#print axioms Normality.isNormalReal_concatenatePolynomial
+
+-- PolynomialNumeralGrowth.lean
+#print axioms Normality.polynomial_leadingCoeff_pos_of_natEval_pos
+#print axioms Normality.polynomial_strictMonoOn_tail_of_natEval_pos
+#print axioms Normality.polynomial_natEval_eventually_le_pow
+
+-- PolynomialRadixIntervals.lean
+#print axioms Normality.polynomialRadix_prefix_interval_bound
+
+-- PolynomialWeyl.lean
+#print axioms Normality.polynomialPhase_add
+#print axioms Normality.norm_polynomialPhase
+#print axioms Normality.polynomialPhase_mul_conj
+#print axioms Normality.polynomialWeyl_step
+#print axioms Normality.polynomialWeyl_linear
+#print axioms Normality.polynomialWeyl_iterate
+#print axioms Normality.polynomialWeyl_uniform_scale
+#print axioms Normality.polynomialWeyl_uniform_radix
+
+-- QuadraticCharacterSums.lean
+#print axioms Normality.quadraticCharacterSum_mul_conj
+#print axioms Normality.quadraticCharacterSum_norm_sq_le
+#print axioms Normality.quadraticCharacterSum_norm_sq_le_gcd
+#print axioms Normality.quadraticCharacterSum_weighted_eq_dft
+#print axioms Normality.quadraticCharacterSum_weighted_norm_le
+#print axioms Normality.quadraticResidue_periodic
+#print axioms Normality.periodic_sum_range_norm_le
+#print axioms Normality.sum_residueTest_sub_mean_eq_dft
+#print axioms Normality.stdAddChar_sub_one_norm_ge
+#print axioms Normality.stdAddChar_interval_norm_mul_le
+#print axioms Normality.residueIntervalTest_dft_eq
+#print axioms Normality.residueIntervalTest_dft_zero
+#print axioms Normality.residueIntervalTest_dft_norm_mul_le
+#print axioms Normality.quadraticResidueTest_complete_discrepancy_le
+#print axioms Normality.quadraticResidueInterval_complete_discrepancy_le
+
+-- QuadraticConcatenation.lean
+#print axioms Normality.quadraticNumeral_pos
+#print axioms Normality.isNormalReal_concatenate_quadraticNumerals
+
+-- QuadraticFrequencyBounds.lean
+#print axioms Normality.sum_divisors_inv_sqrt_le
+#print axioms Normality.sum_Icc_sqrt_gcd_div_le
+#print axioms Normality.quadraticResidueInterval_complete_powerBound
+#print axioms Normality.quadraticResidueInterval_range_powerBound
+#print axioms Normality.summable_quadraticPeriod_relative
+#print axioms Normality.sum_radixPowers_le_cutoff
+#print axioms Normality.quadraticResidueInterval_sum_small_le
+#print axioms Normality.sum_sqrt_radixPowers_le_cutoff
+#print axioms Normality.sum_cutoff_sq_div_radixPowers_le
+
+-- QuadraticInverseCells.lean
+#print axioms Normality.quadraticInverse_monotone
+#print axioms Normality.quadratic_existsUnique_nonneg_preimage
+#print axioms Normality.quadraticInverse_nonneg_and_apply
+#print axioms Normality.quadratic_mem_Ico_iff_ceil_inverse
+#print axioms Normality.quadraticInverseCells_abs_sum_le
+#print axioms Normality.natInterval_count_abs_sub_length_le
+#print axioms Normality.quadraticInverseCells_count_abs_sum_le
+#print axioms Normality.quadraticInverseClippedCell_count_abs_le
+#print axioms Normality.div_and_mod_mem_Ico_iff_mem_shifted
+#print axioms Normality.quadratic_cell_filter_eq_inverse
+#print axioms Normality.quadratic_residue_count_eq_sum_inverse_cells
+#print axioms Normality.quadratic_grid_complete_cells_le
+#print axioms Normality.quadratic_grid_clipped_cell_le
+#print axioms Normality.quadratic_grid_sum_le
+#print axioms Normality.quadraticResidueInterval_inverseBound
+
+-- QuadraticNumeralCounts.lean
+#print axioms Normality.quadraticNumeralCount_eq_sum_residue
+#print axioms Normality.quadraticWindowMass_main_term
+#print axioms Normality.quadraticNumeralCount_main_term_of_windowMass
+#print axioms Normality.quadraticNumeralCount_empty_main_term
+#print axioms Normality.quadraticNumeralCount_main_term
+
+-- QuadraticPositionCounts.lean
+#print axioms Normality.quadratic_from_threshold_exists
+#print axioms Normality.quadraticPositionStart_spec
+#print axioms Normality.quadraticPositionStart_le_iff
+#print axioms Normality.quadraticPositionDiscrepancy_sum_small_le
+#print axioms Normality.quadraticWindowMass_eq_sum_positionLength
+#print axioms Normality.quadraticNumeralCount_sub_mass_eq_sum_positions
+#print axioms Normality.quadraticPositionDiscrepancy_sum_large_le
+#print axioms Normality.quadraticNumeralCount_discrepancy
+#print axioms Normality.quadraticNumeralCount_asymptotic

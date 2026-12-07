@@ -1,0 +1,4 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='simple-power-sets' %}</g>
+<path d="M215 100H600M215 165H600"/><g fill="#c7ecd9"><circle cx="260" cy="100" r="22"/><circle cx="340" cy="100" r="22"/><circle cx="420" cy="100" r="22"/></g><g fill="#171717" stroke="none" font-size="20" text-anchor="middle"><text x="260" y="107">1</text><text x="340" y="107">2</text><text x="420" y="107">3</text><text x="500" y="172">4</text><text x="580" y="172">6</text></g><path d="M486 145L514 185M566 145L594 185M340 77Q305 35 260 77M420 77Q340 10 260 77"/><path d="M253 65L260 77L272 72"/>
+</svg>

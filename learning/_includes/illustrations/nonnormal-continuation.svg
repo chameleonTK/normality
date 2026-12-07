@@ -1,0 +1,7 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='nonnormal-continuation' %}</g>
+<path d="M248 123h163v76H248z M452 161h123 M566 155l9 6-9 6"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif">
+<text x="329" y="174" font-size="32">012</text><text x="513" y="141" font-size="28">000…</text>
+</g>
+</svg>

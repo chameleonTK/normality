@@ -1,0 +1,5 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='star-discrepancy' %}</g>
+<path d="M260 242V67 M260 242h337 M260 242l316-155" stroke-dasharray="5 5"/><path d="M260 242h79v-40h79v-39h79v-39h79V85" stroke-width="3"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="23"><text x="562" y="274">t</text><text x="423" y="62">F_N(t) vs t</text></g>
+</svg>

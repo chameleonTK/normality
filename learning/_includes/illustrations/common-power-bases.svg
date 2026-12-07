@@ -1,0 +1,4 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='common-power-bases' %}</g>
+<path d="M302 124l122 81 M558 124l-122 81"/><g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif"><text x="302" y="105" font-size="32">4</text><text x="558" y="105" font-size="32">8</text><text x="430" y="244" font-size="32">64</text><text x="342" y="177" font-size="22">³</text><text x="516" y="177" font-size="22">²</text></g>
+</svg>

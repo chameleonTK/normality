@@ -1,0 +1,33 @@
+# T23 axiom audit · 2026-12-07
+# Command: lake env lean research/checks/T23-axioms.lean (exit 0). Same toolchain and pinned Mathlib as T23-focused-build.txt.
+# The 'repository has local changes' warnings from the VM package mirror are omitted.
+
+'Normality.exists_long_repeat_of_factorComplexity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_unbounded_repetitions_of_frequently_factorComplexity_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Normality.tendsto_div_atTop_iff_forall_eventually_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_frequently_le_mul_of_not_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isAlgebraic_fract_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.irrational_fract_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.isAlgebraic_ofDigits_radixDigits_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.irrational_ofDigits_radixDigits_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.radixFloor_eq_of_radixDigits_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.abs_radixOrbit_sub_lt_of_radixDigits_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.abs_pow_mul_sub_lt_of_radixDigits_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_strictMono_repetitions_of_frequently_factorComplexity_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Normality.forall_periodic_of_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_small_linear_forms_of_frequently_factorComplexity_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Normality.repetitionTranscendence_of_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.tendsto_factorComplexity_div_of_repetitionTranscendence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Normality.tendsto_factorComplexity_div_of_stammeringCriterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Normality.StammeringTranscendenceCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.RepetitionTranscendence' depends on axioms: [propext, Classical.choice, Quot.sound]

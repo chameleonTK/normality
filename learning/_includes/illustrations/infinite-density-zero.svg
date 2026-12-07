@@ -1,0 +1,8 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='infinite-density-zero' %}</g>
+<path d="M227 185h371 M588 179l10 6-10 6"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif">
+<circle cx="258" cy="185" r="5"/><circle cx="280" cy="185" r="5"/><circle cx="324" cy="185" r="5"/><circle cx="412" cy="185" r="5"/><circle cx="588" cy="185" r="5"/>
+<text x="257" y="157" font-size="17">1</text><text x="281" y="214" font-size="17">2</text><text x="324" y="214" font-size="20">4</text><text x="412" y="214" font-size="20">8</text><text x="588" y="214" font-size="20">16</text>
+</g>
+</svg>

@@ -14,7 +14,7 @@ The absolutely normal set is $\boldsymbol\Pi^0_3$-complete (Becher–Heiber–Sl
 
 Becher–Lew Deveali's 2026 preprint (R42, Theorems 1–3) studies binary expansions supported on a density-zero set of positions satisfying an additional local growth condition. Under those hypotheses it gives uncountably many points normal simultaneously in every odd integer base, although their binary digit-1 density is zero. Density zero alone is not the full hypothesis. The exact condition, algorithmic qualifications and finite-even-base nonnormality result are transcribed in the [RQ-00 source audit](../research/notes/RQ-00-literature-audit.md). This source-checked result is not a local formalization, and its positive base conclusion must not be broadened to every base multiplicatively independent of 2.
 
-T24 (Borel hierarchy), T25 (simultaneous continued-fraction normality) and T21 (fractal-measure normality) remain literature-established but unformalized locally. The [ledger](../research/THEOREM-LEDGER.md) separates those source statements from the verified finite combinatorics and integer-base criteria.
+[T25](../research/notes/T25-source-map.md) verifies joint absolute and continued-fraction normality. [T21](../research/notes/T21-source-map.md) verifies that almost every point of the fair middle-thirds Cantor measure is normal simultaneously in all integer bases multiplicatively independent of three. T24 (Borel hierarchy) retains an outstanding hardness proof. The [ledger](../research/THEOREM-LEDGER.md) separates those source statements from the verified finite combinatorics and integer-base criteria.
 
 ## Generalizations
 

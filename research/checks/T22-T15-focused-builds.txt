@@ -1,0 +1,25 @@
+# T22/T15 draft builds · 2026-12-07 (evening)
+# Lean 4.35.0 (aarch64 Linux build of the pinned release); Mathlib v4.35.0 56a005855ea17e0b0958f73ec801ae140b0a1679; VM work copy with sources identical to lean/ (rsync, excluding .lake and dot-directories); package artifacts from the pinned .lake/packages via a VM-local mirror.
+# Fixes made during this build: BluhmBump/BluhmBumpDecay derivative goals (explicit exponent rewrites, Pi.add_apply), hasDerivAt_bluhmPhase goal split, BluhmStepOne binder types (p : ℕ).
+Build completed successfully (9047 jobs).
+Build completed successfully (9048 jobs).
+Build completed successfully (9054 jobs).
+Build completed successfully (9056 jobs).
+Build completed successfully (9058 jobs).
+Build completed successfully (9062 jobs).
+⚠ [9047/9047] Built Normality.BlockDiscrepancy (12s)
+⚠ [9047/9047] Built Normality.BluhmBump (14s)
+⚠ [9048/9048] Built Normality.BluhmBumpDecay (13s)
+⚠ [9055/9056] Built Normality.BluhmPrimes (12s)
+⚠ [9056/9056] Built Normality.R17LimitTransfer (16s)
+⚠ [9062/9062] Built Normality.RadixIntervalRefinement (13s)
+✔ [9054/9054] Built Normality.LiouvilleAssembly (12s)
+✔ [9058/9058] Built Normality.BluhmStepOne (13s)
+# BlockDiscrepancy: 'Build completed successfully (9047 jobs)' (module built in that run).
+# BluhmPrimes built in the run whose BluhmBump target then failed; BluhmBump, BluhmBumpDecay and BluhmStepOne were rebuilt after the fixes above.
+
+# 2026-12-07 late evening: VM work copy, pinned Lean 4.35.0 / Mathlib v4.35.0
+lake build Normality.R17SecondMoment   -> Built (6.1s), success
+lake build Normality.R17GoodPoint      -> Built (8.4s), success
+lake build Normality.R17Stage          -> success
+lake build Normality.R17Construction   -> Build completed successfully (9070 jobs); only unused-variable linter notes

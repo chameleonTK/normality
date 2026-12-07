@@ -1,0 +1,9 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='uniform-random-digits' %}</g>
+<path d="M258 143l98-45 M258 143l98 45 M381 98l121-28 M381 98l121 28 M381 188l121-28 M381 188l121 28"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="23">
+<circle cx="258" cy="143" r="5"/>
+<text x="369" y="105">0</text><text x="369" y="195">1</text>
+<text x="545" y="77">00</text><text x="545" y="133">01</text><text x="545" y="167">10</text><text x="545" y="223">11</text>
+</g>
+</svg>

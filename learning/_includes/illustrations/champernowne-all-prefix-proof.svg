@@ -1,0 +1,4 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='champernowne-all-prefix-proof' %}</g>
+<g fill="#c7ecd9"><rect x="205" y="95" width="98" height="65" rx="10"/><rect x="312" y="95" width="98" height="65" rx="10"/><rect x="419" y="95" width="98" height="65" rx="10"/></g><g fill="#eee"><rect x="526" y="95" width="78" height="65" rx="10"/></g><path d="M561 70V225M205 211H552m-8-7 8 7-8 7"/><g fill="#171717" stroke="none" font-size="21"><text x="224" y="134">…</text><text x="332" y="134">571</text><text x="439" y="134">572</text><text x="537" y="134">573</text><text x="533" y="257">N</text></g>
+</svg>

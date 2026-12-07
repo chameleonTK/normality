@@ -1,0 +1,6 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='fractional-circle' %}</g>
+<circle cx="429" cy="169" r="92"/><path d="M429 68v20 M418 74l11 9 11-9 M441 78Q478 85 493 107"/>
+<circle cx="415" cy="78" r="5" fill="#171717"/><circle cx="443" cy="78" r="5" fill="#171717"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="22"><text x="429" y="52">0 = 1</text><text x="370" y="101">0.98</text><text x="490" y="101">0.02</text><text x="429" y="179">0.04</text></g>
+</svg>

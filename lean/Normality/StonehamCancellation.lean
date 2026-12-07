@@ -115,23 +115,21 @@ private theorem stoneham_norm_rows_le {Q L B C R T : ℕ} (hQ : 0 < Q) (hC : 0 <
     _ ≤ _ := add_le_add (mul_le_mul_of_nonneg_right hc (by positivity))
       (mul_le_mul_of_nonneg_right hd (by positivity))
 
-private theorem stoneham_range_cancellation_nat {b c : ℕ} (hb : 2 ≤ b) (hc : 2 ≤ c)
+private theorem stoneham_range_cancellation_nat_all_lengths {b c : ℕ} (hb : 2 ≤ b) (hc : 2 ≤ c)
     (hcop : b.Coprime c) (H : ℕ) (hH : 0 < H) (ε : ℝ) (hε : 0 < ε) :
-    ∀ᶠ j : ℕ in atTop, ∀ A : ℕ, A.Coprime c → ∀ J ≤ c^(j+1)-c^j,
+    ∃ K : ℝ, 0 ≤ K ∧ ∀ᶠ j : ℕ in atTop, ∀ A : ℕ, A.Coprime c → ∀ J : ℕ,
       ‖∑ u ∈ Finset.range J, fourier (H : ℤ)
-        (((b : ℝ)^u * (A : ℝ) / (c : ℝ)^j : ℝ) : UnitAddCircle)‖ ≤ ε*(c : ℝ)^j := by
+        (((b : ℝ)^u * (A : ℝ) / (c : ℝ)^j : ℝ) : UnitAddCircle)‖ ≤
+          ε*(J : ℝ) + K*(c : ℝ)^(j/2 : ℕ) := by
   obtain ⟨d, C, s, hd, hC, hspacing⟩ := stoneham_exists_stride_residue_spacing hb hc hcop H hH
-  obtain ⟨R₀, hR₀⟩ := exists_nat_gt ((d : ℝ)/ε)
-  let R := R₀+1
-  have hR : 0 < R := by dsimp [R]; omega
-  have hRreal : 0 < (R : ℝ) := by positivity
-  have hRbd : (d : ℝ)/(2*(R : ℝ)) ≤ ε/2 := by
-    have h : (d : ℝ)/ε < (R : ℝ) := hR₀.trans_le (by dsimp [R]; exact_mod_cast Nat.le_succ R₀)
-    apply (div_le_iff₀ (by positivity : 0 < 2*(R : ℝ))).2
-    nlinarith [(div_lt_iff₀ hε).1 h]
   let B := d*c
-  let M : ℝ := ((C*B*(2*R) : ℕ) : ℝ) * (c : ℝ)
-  have hM : 0 ≤ M := by dsimp [M]; positivity
+  have hB : 0 < B := mul_pos hd (by omega)
+  have hCB : 0 < (C : ℝ)*(B : ℝ) := by positivity
+  let η := ε / (4*(C : ℝ)*(B : ℝ))
+  have hη : 0 < η := by unfold η; positivity
+  have hηeq : 4*(C : ℝ)*(B : ℝ)*η = ε := by unfold η; field_simp
+  let K : ℝ := (B : ℝ)*(1/(2*η)+1)
+  refine ⟨K, by dsimp [K]; positivity, ?_⟩
   have hcr : (1 : ℝ) < c := by exact_mod_cast (show 1 < c by omega)
   have hlog : Tendsto (fun j : ℕ => j/2) atTop atTop := by
     apply tendsto_atTop.2
@@ -139,9 +137,9 @@ private theorem stoneham_range_cancellation_nat {b c : ℕ} (hb : 2 ≤ b) (hc :
     filter_upwards [eventually_ge_atTop (2*n)] with j hj
     omega
   have hpow := (tendsto_pow_atTop_atTop_of_one_lt hcr).comp hlog
-  filter_upwards [hlog.eventually_ge_atTop s, hpow.eventually_ge_atTop ((M+(d : ℝ))/(ε/2))]
+  filter_upwards [hlog.eventually_ge_atTop s, hpow.eventually_ge_atTop (1/η)]
     with j hs hlarge
-  intro A hA J hJ
+  intro A hA J
   let l := j/2
   let m := j-l
   let q := c^m
@@ -159,6 +157,19 @@ private theorem stoneham_range_cancellation_nat {b c : ℕ} (hb : 2 ≤ b) (hc :
   have hQpos : 0 < Q := by dsimp [Q]; positivity
   have hLpos : 0 < L := mul_pos hd hqpos
   have hL : L ≤ B*Q := by dsimp [L, B]; rw [mul_assoc]; exact Nat.mul_le_mul_left d hqle
+  have hQL : Q ≤ L := hQl.trans (Nat.le_mul_of_pos_left _ hd)
+  have hpositive : 0 < η*(Q : ℝ) := by positivity
+  have hlarge' : 1/η ≤ (Q : ℝ) := by
+    simpa only [Function.comp_apply, Q, l, Nat.cast_pow] using hlarge
+  have hηQ : 1 ≤ η*(Q : ℝ) := by
+    simpa only [mul_comm η] using (div_le_iff₀ hη).mp hlarge'
+  let R := ⌈η*(Q : ℝ)⌉₊
+  have hRlo : η*(Q : ℝ) ≤ (R : ℝ) := Nat.le_ceil _
+  have hR : 0 < R := Nat.cast_pos.mp (hpositive.trans_le hRlo)
+  have hRhi : (R : ℝ) ≤ 2*η*(Q : ℝ) := by
+    have h := Nat.ceil_lt_add_one hpositive.le
+    change (R : ℝ) < η*(Q : ℝ)+1 at h
+    linarith
   obtain ⟨D, hD, hLift, hgap⟩ := hspacing m
   let v (r : ℕ) := (H*A*D*b^r)%Q
   have hv (r : ℕ) : v r < Q := Nat.mod_lt _ hQpos
@@ -167,13 +178,6 @@ private theorem stoneham_range_cancellation_nat {b c : ℕ} (hb : 2 ≤ b) (hc :
   let z (u : ℕ) := fourier (H : ℤ) (((A*b^u : ℕ) / ((q*Q : ℕ) : ℝ) : ℝ) : UnitAddCircle)
   have hz (u : ℕ) : ‖z u‖ = 1 := Circle.norm_coe _
   let T := J/L
-  have hTr : (T : ℝ) ≤ (c : ℝ)*(Q : ℝ) := by
-    have hJ' : J ≤ (c*Q)*L := by
-      calc
-        _ ≤ c^(j+1) := hJ.trans (Nat.sub_le _ _)
-        _ = (c*Q)*q := by rw [pow_succ, ← hqQ]; ring
-        _ ≤ (c*Q)*L := Nat.mul_le_mul_left _ (Nat.le_mul_of_pos_left _ hd)
-    exact_mod_cast (Nat.div_le_div_right hJ').trans_eq (Nat.mul_div_cancel _ hLpos)
   have hrect : (∑ u ∈ Finset.range (T*L), z u) =
       ∑ r ∈ Finset.range L, z r *
         ∑ t ∈ Finset.range T, (fourier 1 ((v r : ℝ)/(Q : ℝ) : UnitAddCircle))^t := by
@@ -187,41 +191,58 @@ private theorem stoneham_range_cancellation_nat {b c : ℕ} (hb : 2 ≤ b) (hc :
     unfold z
     rw [stoneham_fourier_stride hqpos hQpos hdiv hLift,
       stoneham_fourier_nat_ratio _ _ _ hQpos]
-    congr 4
-    dsimp [v]
-    ring
+    rw [show (H*(A*b^r*D))%Q = v r by
+      dsimp [v]; rw [show H*(A*b^r*D) = H*A*D*b^r by ring]]
   have hsplit : (∑ u ∈ Finset.range J, z u) =
       (∑ u ∈ Finset.range (T*L), z u) + ∑ u ∈ Finset.range (J%L), z (T*L+u) := by
     conv_lhs => rw [← Nat.div_add_mod J L, mul_comm L (J/L)]
     exact Finset.sum_range_add z _ _
-  have hLr : (L : ℝ) = (d : ℝ)*(q : ℝ) := by simp [L]
-  have hrem : (J%L : ℝ) ≤ L := by exact_mod_cast (Nat.mod_lt J hLpos).le
-  have hbound : ‖∑ u ∈ Finset.range J, z u‖ ≤
-      M*(Q : ℝ) + (L : ℝ)*((Q : ℝ)/(2*(R : ℝ))) + (L : ℝ) := by
+  have hrem : ((J%L : ℕ) : ℝ) ≤ L := by exact_mod_cast (Nat.mod_lt J hLpos).le
+  have hTQ : (Q : ℝ)*(T : ℝ) ≤ J := by
+    exact_mod_cast (Nat.mul_le_mul_right T hQL).trans (Nat.mul_div_le J L)
+  have hbad : ((C*B*(2*R) : ℕ) : ℝ)*(T : ℝ) ≤ ε*(J : ℝ) := by
+    have h := mul_le_mul_of_nonneg_right
+      (mul_le_mul_of_nonneg_left hRhi (show 0 ≤ 2*(C : ℝ)*(B : ℝ) by positivity))
+      (Nat.cast_nonneg T)
+    have h' := mul_le_mul_of_nonneg_left hTQ hε.le
+    push_cast
+    calc
+      _ = (2*(C : ℝ)*(B : ℝ)*(R : ℝ))*(T : ℝ) := by ring
+      _ ≤ _ := h
+      _ = ε*((Q : ℝ)*(T : ℝ)) := by linear_combination (Q : ℝ)*(T : ℝ)*hηeq
+      _ ≤ _ := h'
+  have hgoodRatio : (Q : ℝ)/(2*(R : ℝ)) ≤ 1/(2*η) := by
+    have hRp : 0 < (R : ℝ) := by positivity
+    apply (div_le_div_iff₀ (by positivity : 0 < 2*(R : ℝ)) (by positivity : 0 < 2*η)).2
+    nlinarith
+  have hLr : (L : ℝ) ≤ (B : ℝ)*(Q : ℝ) := by exact_mod_cast hL
+  have hgood : (L : ℝ)*((Q : ℝ)/(2*(R : ℝ)))+(L : ℝ) ≤ K*(Q : ℝ) := by
+    calc
+      _ ≤ ((B : ℝ)*(Q : ℝ))*(1/(2*η)) + (B : ℝ)*(Q : ℝ) :=
+        add_le_add (mul_le_mul hLr hgoodRatio (by positivity) (by positivity)) hLr
+      _ = _ := by dsimp [K]; ring
+  have hbound : ‖∑ u ∈ Finset.range J, z u‖ ≤ ε*(J : ℝ)+K*(Q : ℝ) := by
     rw [hsplit, hrect]
     have hrows := stoneham_norm_rows_le hQpos hC hR hL v hv hspace z hz (T := T)
     have htail := stoneham_norm_sum_range_le (fun u => (hz (T*L+u)).le) (J%L)
-    refine (norm_add_le _ _).trans (add_le_add (hrows.trans ?_) (htail.trans hrem))
-    apply add_le_add_right
-    dsimp [M]
-    rw [mul_assoc]
-    exact mul_le_mul_of_nonneg_left hTr (by positivity)
-  have hlarge' : (M+(d : ℝ))/(ε/2) ≤ (Q : ℝ) := by
-    simpa only [Function.comp_apply, Q, l, Nat.cast_pow] using hlarge
-  have hboth := (div_le_iff₀ (half_pos hε)).1 hlarge'
-  have hqQr : (Q : ℝ) ≤ q := by exact_mod_cast hQl
-  have hqQr' : (q : ℝ)*(Q : ℝ) = (c : ℝ)^j := by exact_mod_cast hqQ
-  have hfirst : M*(Q : ℝ) + (d : ℝ)*(q : ℝ) ≤ ε/2*((q : ℝ)*(Q : ℝ)) := by
-    have h := mul_le_mul_of_nonneg_right hboth (show 0 ≤ (q : ℝ) by positivity)
-    nlinarith [mul_le_mul_of_nonneg_left hqQr hM]
-  have hmid : (d : ℝ)*(q : ℝ)*((Q : ℝ)/(2*(R : ℝ))) ≤ ε/2*((q : ℝ)*(Q : ℝ)) := by
-    have h := mul_le_mul_of_nonneg_right hRbd (show 0 ≤ (q : ℝ)*(Q : ℝ) by positivity)
-    convert h using 1 <;> ring
-  have he : ‖∑ u ∈ Finset.range J, z u‖ ≤ ε*(c : ℝ)^j := by
-    rw [hLr] at hbound
-    rw [← hqQr']
+    have hsum := (norm_add_le _ _).trans (add_le_add hrows (htail.trans hrem))
     linarith
-  simpa only [z, hqQ, Nat.cast_pow, Nat.cast_mul, mul_comm (A : ℝ)] using he
+  simpa only [z, hqQ, Q, l, Nat.cast_pow, Nat.cast_mul, mul_comm (A : ℝ)] using hbound
+
+/-- At a fixed nonzero frequency the modular sum for any length is bounded
+by an arbitrarily small linear term and a square-root scale remainder. -/
+theorem stoneham_range_cancellation_all_lengths {b c : ℕ} (hb : 2 ≤ b) (hc : 2 ≤ c)
+    (hcop : b.Coprime c) (h : ℤ) (hh : h ≠ 0) (ε : ℝ) (hε : 0 < ε) :
+    ∃ K : ℝ, 0 ≤ K ∧ ∀ᶠ j : ℕ in atTop, ∀ A : ℕ, A.Coprime c → ∀ J : ℕ,
+      ‖∑ u ∈ Finset.range J, fourier h
+        (((b : ℝ)^u * (A : ℝ) / (c : ℝ)^j : ℝ) : UnitAddCircle)‖ ≤
+          ε*(J : ℝ) + K*(c : ℝ)^(j/2 : ℕ) := by
+  have hhpos : 0 < h.natAbs := Nat.pos_of_ne_zero (Int.natAbs_ne_zero.2 hh)
+  have hcanc := stoneham_range_cancellation_nat_all_lengths hb hc hcop h.natAbs hhpos ε hε
+  by_cases hsign : 0 ≤ h
+  · simpa only [← Int.eq_natAbs_of_nonneg hsign] using hcanc
+  · rw [Int.eq_neg_natAbs_of_nonpos (le_of_not_ge hsign)]
+    simpa only [fourier_neg, ← map_sum, Complex.norm_conj] using hcanc
 
 /-- Each fixed nonzero frequency cancels uniformly over the incomplete
 prefixes of the rational Stoneham ranges. -/
@@ -230,12 +251,33 @@ theorem stoneham_range_cancellation {b c : ℕ} (hb : 2 ≤ b) (hc : 2 ≤ c)
     ∀ᶠ j : ℕ in atTop, ∀ A : ℕ, A.Coprime c → ∀ J ≤ c^(j+1)-c^j,
       ‖∑ u ∈ Finset.range J, fourier h
         (((b : ℝ)^u * (A : ℝ) / (c : ℝ)^j : ℝ) : UnitAddCircle)‖ ≤ ε*(c : ℝ)^j := by
-  have hhpos : 0 < h.natAbs := Nat.pos_of_ne_zero (Int.natAbs_ne_zero.2 hh)
-  have hcanc := stoneham_range_cancellation_nat hb hc hcop h.natAbs hhpos ε hε
-  by_cases hsign : 0 ≤ h
-  · simpa only [← Int.eq_natAbs_of_nonneg hsign] using hcanc
-  · rw [Int.eq_neg_natAbs_of_nonpos (le_of_not_ge hsign)]
-    simpa only [fourier_neg, ← map_sum, Complex.norm_conj] using hcanc
+  let δ := ε/(2*(c : ℝ))
+  have hδ : 0 < δ := by dsimp [δ]; positivity
+  obtain ⟨K, hK, hcanc⟩ := stoneham_range_cancellation_all_lengths hb hc hcop h hh δ hδ
+  have hcr : (1 : ℝ) < c := by exact_mod_cast (show 1 < c by omega)
+  have hlarge : ∀ᶠ j : ℕ in atTop, K/(ε/2) ≤ (c : ℝ)^(j/2 : ℕ) := by
+    have hfloor : Tendsto (fun j : ℕ => j/2) atTop atTop := by
+      apply tendsto_atTop.2
+      intro n
+      filter_upwards [eventually_ge_atTop (2*n)] with j hj
+      omega
+    exact ((tendsto_pow_atTop_atTop_of_one_lt hcr).comp hfloor).eventually_ge_atTop _
+  filter_upwards [hcanc, hlarge] with j hj hpow
+  intro A hA J hJ
+  have hJreal : (J : ℝ) ≤ (c : ℝ)^(j+1) := by
+    exact_mod_cast hJ.trans (Nat.sub_le _ _)
+  have hfirst : δ*(J : ℝ) ≤ (ε/2)*(c : ℝ)^j := by
+    calc
+      _ ≤ δ*(c : ℝ)^(j+1) := mul_le_mul_of_nonneg_left hJreal hδ.le
+      _ = _ := by rw [pow_succ]; dsimp [δ]; field_simp
+  have hsecond : K*(c : ℝ)^(j/2 : ℕ) ≤ (ε/2)*(c : ℝ)^j := by
+    have hs := (div_le_iff₀ (half_pos hε)).1 hpow
+    calc
+      _ ≤ ((c : ℝ)^(j/2 : ℕ)*(ε/2))*(c : ℝ)^(j/2 : ℕ) :=
+        mul_le_mul_of_nonneg_right hs (by positivity)
+      _ = (ε/2)*(c : ℝ)^(j/2+j/2 : ℕ) := by rw [pow_add]; ring
+      _ ≤ _ := mul_le_mul_of_nonneg_left (pow_le_pow_right₀ hcr.le (by omega)) (half_pos hε).le
+  exact (hj A hA J).trans (by linarith)
 
 /-- Stoneham normality in the construction base for all coprime bases. -/
 theorem isNormalReal_stoneham {b c : ℕ} (hb : 2 ≤ b) (hc : 2 ≤ c) (hcop : b.Coprime c) :

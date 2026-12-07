@@ -1,0 +1,4 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='delete-finite-prefix' %}</g>
+<g fill="#eee"><rect x="200" y="65" width="156" height="50" rx="8"/></g><g fill="#c7ecd9"><rect x="356" y="65" width="240" height="50" rx="8"/><rect x="200" y="200" width="240" height="50" rx="8"/></g><path d="M208 72L347 108M208 108L347 72M380 128L224 187m3-12-3 12 12-1"/><g stroke="none" fill="#171717" font-size="20"><text x="365" y="97">4   5   6   7   …</text><text x="212" y="232">1   2   3   4   …</text></g>
+</svg>

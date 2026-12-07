@@ -1,0 +1,16 @@
+module
+
+import Normality.CantorIndependentBases
+
+#print axioms Normality.measurable_cantorPoint01
+#print axioms Normality.measurable_cantorPoint02
+#print axioms Normality.cantorPoint02_eq_two_mul
+#print axioms Normality.cantorMeasure01_map_two_mul
+#print axioms Normality.ae_cantorMeasure02_mem_cantorSet
+#print axioms Normality.ae_isNormalReal_cantorMeasure02_iff
+#print axioms Normality.norm_integral_cantorPhase_le
+#print axioms Normality.cantor_weyl_secondMoment_le
+#print axioms Normality.ae_tendsto_complexPrefixMean_of_secondMoment_power
+#print axioms Normality.ae_cantorMeasure01_weyl
+#print axioms Normality.ae_isNormalReal_cantorMeasure01_of_independent
+#print axioms Normality.ae_isNormalReal_cantorMeasure02_independent

@@ -1,0 +1,7 @@
+# T23 focused build · 2026-12-07
+# Lean 4.35.0 (aarch64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc); Mathlib v4.35.0 (56a005855ea17e0b0958f73ec801ae140b0a1679) from lean/lake-manifest.json.
+# Environment: Linux VM copy of lean/ with identical sources (diff -r clean); package artifacts are the pinned .lake/packages build, read through a VM-local mirror because the shared-folder mount caps open files near 1,000. See research/notes/T23-source-map.md.
+# Command: lake build Normality.AlgebraicComplexity
+
+✔ [9050/9050] Built Normality.AlgebraicComplexity (13s)
+Build completed successfully (9050 jobs).

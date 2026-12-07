@@ -1,0 +1,11 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='balanced-endpoints' %}</g>
+<path d="M262 228V77 M262 228h327 M581 222l8 6-8 6"/>
+<path d="M267 112h288" stroke-dasharray="4 6"/>
+<path d="M282 112Q332 170 406 190Q469 142 551 112" stroke-width="3"/>
+<g fill="#171717" stroke="none">
+<circle cx="282" cy="112" r="5"/><circle cx="406" cy="190" r="5"/><circle cx="551" cy="112" r="5"/>
+<text x="563" y="116" font-family="Inter, sans-serif" font-size="18">½</text>
+<text x="407" y="255" text-anchor="middle" font-family="Inter, sans-serif" font-size="20">N</text>
+</g>
+</svg>

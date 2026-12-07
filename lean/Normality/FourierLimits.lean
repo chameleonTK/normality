@@ -82,7 +82,7 @@ theorem integral_fourier_nonzero {h : ℤ} (hh : h ≠ 0) :
     (fourier_add_half_inv_index hh (zero_lt_one : (0 : ℝ) < 1))
   simpa only [AddCircle.integral_haarAddCircle, inv_one, one_smul] using hzero
 
-private theorem integral_fourier_empirical (x : ℕ → UnitAddCircle) (N : ℕ) (h : ℤ) :
+theorem integral_fourier_empirical (x : ℕ → UnitAddCircle) (N : ℕ) (h : ℤ) :
     (∫ y, fourier h y ∂(empiricalSequenceMeasure x N : Measure UnitAddCircle)) =
       (∑ n ∈ Finset.range N.succ, fourier h (x n)) / (N.succ : ℂ) := by
   change (∫ y, fourier h y ∂(((N.succ : ℝ≥0∞)⁻¹) •

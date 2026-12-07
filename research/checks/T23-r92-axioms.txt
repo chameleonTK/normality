@@ -1,0 +1,6 @@
+'Real.exists_finset_submodule_of_repetition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Real.transcendental_ofDigits_of_forall_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.stammeringTranscendenceCriterion_of_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.tendsto_factorComplexity_div_of_irrational_algebraic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

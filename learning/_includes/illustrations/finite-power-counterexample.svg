@@ -1,0 +1,5 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='finite-power-counterexample' %}</g>
+<path d="M264 113h314v72H264z M342 113v72 M420 113v72 M498 113v72 M285 218h272 M285 218l14-9 M285 218l14 9"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="28"><text x="303" y="161">00</text><text x="381" y="161">01</text><text x="459" y="161">10</text><text x="537" y="161">11</text><text x="421" y="278">repeat</text></g>
+</svg>

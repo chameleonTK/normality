@@ -1,0 +1,5 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='overlapping-word-bound' %}</g>
+<path d="M252 91h104v52H252z M252 179h104v52H252z M360 117l72 46 M360 205l72-40 M438 164h50 M479 157l9 7-9 7"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="24"><text x="304" y="126">t/k</text><text x="304" y="214">t/k</text><text x="304" y="278">…</text><text x="535" y="173">t</text><text x="536" y="224">∪ Aᵣ</text></g>
+</svg>

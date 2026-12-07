@@ -1,0 +1,14 @@
+# T22 effective construction: axiom audit (7 December 2026)
+# modules R17FourierCounts, R17Effective, R17EffectiveLimit, R17EffectivePrefix
+'Normality.effX_isAbsolutelyNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.effX_liouville' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.binaryNormalityPrefix_effX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.t22_of_computable_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.level_achievable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.ep_eventually_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.dcnt_piece_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_count_of_window_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.exists_stage_interval_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.computable_effPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.computable_binaryNormalityPrefix_effX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Normality.t22_of_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]

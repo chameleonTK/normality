@@ -1,0 +1,4 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='binary-decimal-separation' %}</g>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif"><text x="320" y="123" font-size="30">2ᵐ</text><text x="550" y="123" font-size="30">10ⁿ</text><text x="435" y="123" font-size="30">≠</text><text x="320" y="238" font-size="24">5-exponent 0</text><text x="550" y="238" font-size="24">5-exponent n</text></g>
+</svg>

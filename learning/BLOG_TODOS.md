@@ -1,10 +1,10 @@
 # Learning blog topic backlog
 
-[Session log](LOGS.md) · [Jekyll guide](README.md) · [Earlier reading curriculum](READING-TODO.md) · [Theorem ledger](../research/THEOREM-LEDGER.md) · [Bibliography](../library/REFERENCES.md)
+[Session log](LOGS.md) · [Jekyll guide](README.md) · [Reader milestones](#reader-milestones) · [Theorem ledger](../research/THEOREM-LEDGER.md) · [Bibliography](../library/REFERENCES.md)
 
 **Plan date:** 5 December 2026 (Asia/Bangkok). **Inventory:** 281 proposed posts across 24 tracks. **Scope:** a comprehensive inventory drawn from the current local library, wiki, research notes, theorem ledger, experiments and failed-approach registry. It covers the present source corpus and explicitly identified extensions; it cannot enumerate every possible future topic. This is an editorial plan, not a fresh literature-frontier audit.
 
-**Session boundary agreed with the user:** finish this topic plan and the Jekyll foundation first. Rewrite posts in later sessions. The fourteen earlier lessons in each language were preserved at migration. On 6 December 2026 the user authorized removal of old posts below the current standard: all 28 active legacy files were retired after [editorial audit](../research/notes/LEARN-LEGACY-01-audit.md), with recoverable copies in the excluded local archive. Their retirement does not complete any topic below.
+**Plan history:** the initial 5 December session covered the topic plan and Jekyll foundation; later sessions completed FND-01–15, and continued sequential writing has since been authorized. Use the progress section below for the current assignment. The fourteen earlier lessons in each language were preserved at migration. On 6 December 2026 the user authorized removal of old posts below the current standard: all 28 active legacy files were retired after [editorial audit](../research/notes/LEARN-LEGACY-01-audit.md), with recoverable copies in the excluded local archive. Their retirement does not complete any topic below.
 
 ## Progress and resumption
 
@@ -13,11 +13,20 @@
 - [x] **LEARN-STYLE-01:** adapt the theme to Nomod with a #fff canvas, thinking stick-person mascot, local English/Thai fonts and responsive editorial layouts. Local build/artifact checks passed; native-browser visual review was blocked by automatic approval review.
 - [x] **LEARN-STYLE-02:** show localized publication dates without author bylines, use a continuous four-column desktop reading grid, and give the fourteen existing topics distinct mascot poses shared between languages.
 - [x] **LEARN-LEGACY-01:** audit all 28 legacy posts against the current gate; retire nonconforming active posts, archive exact originals and repair active navigation (6 December 2026).
-- [ ] **LEARN-WRITE-01:** start with FND-01, then FND-02 and FND-03; follow explicit prerequisites for later posts.
-- [ ] **LEARN-PILOT-01:** obtain actual undergraduate reader feedback (carries forward BLOG-08).
-- [ ] **LEARN-RELEASE-01:** verify a live site after a separately authorized deployment (carries forward BLOG-09).
+- [x] **LEARN-DOCS-01:** consolidate the older reader/pilot documents, repair references and verify content preservation (6 December 2026).
+- [ ] **LEARN-WRITE-01:** continue from the current writing assignment below; follow explicit prerequisites for later posts.
+- [ ] **LEARN-PILOT-01:** obtain actual undergraduate reader feedback using the [pilot protocol](README.md#undergraduate-reading-pilot) (carries forward BLOG-08).
+- [ ] **LEARN-RELEASE-01:** run the [live Pages check](README.md#live-pages-check) after a separately authorized deployment (carries forward BLOG-09).
 
-**Current writing assignment:** FND-16 — a cylinder interval for a digit word. **Next ready topic:** FND-16. **Completed new topic pairs:** 15 (FND-01–15); 266 pairs remain. Old BLOG-01–10 history remains in [LOGS.md](LOGS.md); it does not mark the new granular posts done.
+**Current writing assignment:** CON-05 — most long numeral strings are block-typical. **Next ready topic:** CON-05. **Completed new topic pairs:** 70; 211 pairs remain. See [LOGS.md](LOGS.md) for completed pairs and checks.
+
+### Required writing standards for every session
+
+- **Write Thai for Thai readers.** Author the Thai post independently in a separate writing pass, using natural Thai explanations and a teaching sequence suited to Thai readers. Do not translate the English post line by line. The two versions must agree mathematically, while examples, wording and the order of explanation may differ.
+- **Keep one subject in each post.** Each post must focus on one theory, problem, conjecture, finding or proof. Save each topic in its own file for each language. Supporting examples and proof steps must serve that central subject.
+- **Introduce the subject gradually.** Begin with the background and a concrete example or question that motivates the subject. Build understanding step by step, explain notation before using it, and lead into the central statement and reasoning. Give the reader the necessary context before introducing abstract formulas.
+
+Recheck all three standards when reviewing each English/Thai pair before marking its topic complete.
 
 ### Topic completion gate
 
@@ -46,7 +55,7 @@ The order below is a broad reading progression, not a forced linear course. Prob
 
 Entry path; elementary undergraduate background.
 
-Local source map: [01-foundations.md](../wiki/01-foundations.md) · [READING-TODO.md](READING-TODO.md)
+Local source map: [01-foundations.md](../wiki/01-foundations.md) · [reader milestones](#reader-milestones)
 
 | Done | ID | Post topic and single focus | Prerequisites | Source / evidence starting point |
 |---|---|---|---|---|
@@ -65,7 +74,7 @@ Local source map: [01-foundations.md](../wiki/01-foundations.md) · [READING-TOD
 | [x] | FND-13 | **Absolute normality.** Define the additional requirement over every integer base. [English](_posts/en/2026-12-06-fnd-13-absolute-normality.md) · [Thai](_posts/th/2026-12-06-fnd-13-absolute-normality.md) · [Audit](../research/notes/FND-13-absolute-normality-audit.md). | FND-11 | T02; R04 |
 | [x] | FND-14 | **Limsup as a way to express persistent bias.** Interpret an upper limiting frequency before using sufficient criteria. [English](_posts/en/2026-12-06-fnd-14-limsup.md) · [Thai](_posts/th/2026-12-06-fnd-14-limsup.md) · [Audit](../research/notes/FND-14-limsup-audit.md). | FND-07 | T31; RQ-08 §2 |
 | [x] | FND-15 | **What would disprove normality.** Negate the fixed-word limit using one word, one tolerance and arbitrarily large prefixes. [English](_posts/en/2026-12-06-fnd-15-disproving-normality.md) · [Thai](_posts/th/2026-12-06-fnd-15-disproving-normality.md) · [Audit](../research/notes/FND-15-disproving-normality-audit.md). | FND-12 FND-14 | RQ-14 EMP-03 |
-| [ ] | FND-16 | **A cylinder interval for a digit word.** Turn a length-k word into a half-open interval of length b^(-k). | FND-03 FND-05 | T43–T44; RQ-14 F1 |
+| [x] | FND-16 | **A cylinder interval for a digit word.** Turn a length-k word into a half-open interval of length b^(-k). [English](_posts/en/2026-12-07-fnd-16-cylinder-interval.md) · [Thai](_posts/th/2026-12-07-fnd-16-cylinder-interval.md) · [Audit](../research/notes/fnd-16-cylinder-interval-audit.md). | FND-03 FND-05 | T43–T44; RQ-14 F1 |
 
 ## EXA — Examples that separate the definitions
 
@@ -75,16 +84,16 @@ Local source map: [02-examples.md](../wiki/02-examples.md) · [RQ-08-simple-norm
 
 | Done | ID | Post topic and single focus | Prerequisites | Source / evidence starting point |
 |---|---|---|---|---|
-| [ ] | EXA-01 | **Why every rational number is nonnormal.** Use eventual periodicity to exhibit missing sufficiently long words. | FND-02 FND-11 | T01; R10 Thm. 5 |
-| [ ] | EXA-02 | **The alternating binary sequence.** Prove simple normality while showing failure of two-digit normality. | FND-10 FND-11 | FA-04; RQ-08 §2 |
-| [ ] | EXA-03 | **Infinitely many occurrences can have density zero.** Build a sparse-position example separating recurrence from frequency. | FND-08 | RQ-08 §2.1 |
-| [ ] | EXA-04 | **Positive digit densities can be unequal.** Use a periodic biased word to separate positivity from balance. | FND-10 | RQ-08 §2.2 |
-| [ ] | EXA-05 | **A sparse irrational with mostly zero digits.** Prove irrationality and zero-digit density one for a specified sparse series. | EXA-01 FND-08 | RQ-08 §2.2; RQ-06 controls |
+| [x] | EXA-01 | **Why every rational number is nonnormal.** Use eventual periodicity to exhibit missing sufficiently long words. [English](_posts/en/2026-12-07-exa-01-rational-nonnormality.md) · [Thai](_posts/th/2026-12-07-exa-01-rational-nonnormality.md) · [Audit](../research/notes/exa-01-rational-nonnormality-audit.md). | FND-02 FND-11 | T01; R10 Thm. 5 |
+| [x] | EXA-02 | **The alternating binary sequence.** Prove simple normality while showing failure of two-digit normality. [English](_posts/en/2026-12-07-exa-02-alternating-binary.md) · [Thai](_posts/th/2026-12-07-exa-02-alternating-binary.md) · [Audit](../research/notes/exa-02-alternating-binary-audit.md). | FND-10 FND-11 | FA-04; RQ-08 §2 |
+| [x] | EXA-03 | **Infinitely many occurrences can have density zero.** Build a sparse-position example separating recurrence from frequency. [English](_posts/en/2026-12-07-exa-03-infinite-density-zero.md) · [Thai](_posts/th/2026-12-07-exa-03-infinite-density-zero.md) · [Audit](../research/notes/exa-03-infinite-density-zero-audit.md). | FND-08 | RQ-08 §2.1 |
+| [x] | EXA-04 | **Positive digit densities can be unequal.** Use a periodic biased word to separate positivity from balance. [English](_posts/en/2026-12-07-exa-04-positive-unequal-densities.md) · [Thai](_posts/th/2026-12-07-exa-04-positive-unequal-densities.md) · [Audit](../research/notes/exa-04-positive-unequal-densities-audit.md). | FND-10 | RQ-08 §2.2 |
+| [x] | EXA-05 | **A sparse irrational with mostly zero digits.** Prove irrationality and zero-digit density one for a specified sparse series. [English](_posts/en/2026-12-07-exa-05-sparse-irrational.md) · [Thai](_posts/th/2026-12-07-exa-05-sparse-irrational.md) · [Audit](../research/notes/exa-05-sparse-irrational-audit.md). | EXA-01 FND-08 | RQ-08 §2.2; RQ-06 controls |
 | [ ] | EXA-06 | **A transcendental number need not be normal.** Use the sparse Liouville control and state its approximation argument separately. | EXA-05 DIO-03 | FA-02; RQ-08 §3 |
-| [ ] | EXA-07 | **Every finite prefix has a nonnormal continuation.** Append zeros and explain what no finite test can certify. | EXA-01 | FA-01 |
+| [x] | EXA-07 | **Every finite prefix has a nonnormal continuation.** Append zeros and explain what no finite test can certify. [English](_posts/en/2026-12-07-exa-07-nonnormal-continuation.md) · [Thai](_posts/th/2026-12-07-exa-07-nonnormal-continuation.md) · [Audit](../research/notes/exa-07-nonnormal-continuation-audit.md). | EXA-01 | FA-01 |
 | [ ] | EXA-08 | **Every finite prefix has a normal continuation.** Combine a known normal tail with finite-prefix invariance. | STR-01 CON-01 | T50; RQ-11 |
-| [ ] | EXA-09 | **Balanced endpoints can hide biased prefixes.** Construct growing stages with good endpoints and large intermediate deviations. | FND-07 FND-12 | FA-10; RQ-08 §2.4 |
-| [ ] | EXA-10 | **Every word can occur without the right frequency.** Construct a sparse universal-word insertion into a zero background. | FND-08 FND-11 | T57 scope; RQ-14 REC-05 |
+| [x] | EXA-09 | **Balanced endpoints can hide biased prefixes.** Construct growing stages with good endpoints and large intermediate deviations. [English](_posts/en/2026-12-07-exa-09-balanced-endpoints.md) · [Thai](_posts/th/2026-12-07-exa-09-balanced-endpoints.md) · [Audit](../research/notes/exa-09-balanced-endpoints-audit.md). | FND-07 FND-12 | FA-10; RQ-08 §2.4 |
+| [x] | EXA-10 | **Every word can occur without the right frequency.** Construct a sparse universal-word insertion into a zero background. [English](_posts/en/2026-12-07-exa-10-universal-words-zero-density.md) · [Thai](_posts/th/2026-12-07-exa-10-universal-words-zero-density.md) · [Audit](../research/notes/exa-10-universal-words-zero-density-audit.md). | FND-08 FND-11 | T57 scope; RQ-14 REC-05 |
 | [ ] | EXA-11 | **Maximal word complexity need not mean normality.** Use a biased full-support sequence to separate occurrence from frequency. | EXA-10 INF-01 | RQ-08 §4; RQ-09 §3 |
 | [ ] | EXA-12 | **A normal number can still be computable.** Explain the Champernowne example as a limit on randomness analogies. | CON-01 | T10; R06 |
 
@@ -96,18 +105,18 @@ Local source map: [03-borel.md](../wiki/03-borel.md) · [RQ-01-proof-reconstruct
 
 | Done | ID | Post topic and single focus | Prerequisites | Source / evidence starting point |
 |---|---|---|---|---|
-| [ ] | PRO-01 | **Uniform random digits as a probability model.** Define independent uniform digits without assigning randomness to a named constant. | FND-05 | R04; RQ-01 §1 |
-| [ ] | PRO-02 | **The expected number of occurrences of a word.** Compute the expectation for overlapping block indicators. | PRO-01 FND-05 | RQ-01 §1; R38 |
-| [ ] | PRO-03 | **Why overlapping block tests are dependent.** Identify shared digits and separate disjoint windows by residue class. | PRO-02 | RQ-01 §1 and §6 |
-| [ ] | PRO-04 | **Variance and Chebyshev’s inequality.** Derive a finite fluctuation bound from a second moment. | PRO-01 | RQ-01 §1; L02.1 |
-| [ ] | PRO-05 | **The first Borel–Cantelli lemma.** Prove that summable bad-event probabilities give finitely many failures. | PRO-04 | R04; RQ-01 §1 |
-| [ ] | PRO-06 | **The strong law for disjoint word windows.** Apply an independent-digit strong law at each residue class. | PRO-03 | RQ-01 §1 |
-| [ ] | PRO-07 | **Borel’s theorem in one fixed base.** Assemble the fixed-word and countable-word argument. | PRO-05 PRO-06 FND-12 | T02; R04 pp. 261–262 |
-| [ ] | PRO-08 | **From one base to almost-everywhere absolute normality.** Take a countable union of null exceptional sets over integer bases. | PRO-07 FND-13 | T02; RQ-01 §1 |
-| [ ] | PRO-09 | **Why probability one cannot settle a prescribed constant.** Explain how a measure-zero exceptional set can contain any named point. | PRO-07 | FA-03 |
-| [ ] | PRO-10 | **The exponential concentration inequality for digit counts.** Derive the stated Hoeffding bound with explicit independence assumptions. | PRO-03 PRO-04 | R38 Thm. 2 p. 16; RQ-01 §6 |
-| [ ] | PRO-11 | **Concentration for an overlapping fixed word.** Partition starts by residues modulo k and track the union bound. | PRO-10 | RQ-01 §6; R38 |
-| [ ] | PRO-12 | **Square-subsequence convergence and interpolation.** Use variance and Borel–Cantelli on squares, then control intervening prefixes. | PRO-04 PRO-05 FND-09 | RQ-01 §1; RQ-06 §2 |
+| [x] | PRO-01 | **Uniform random digits as a probability model.** Define independent uniform digits without assigning randomness to a named constant. [English](_posts/en/2026-12-07-pro-01-uniform-random-digits.md) · [Thai](_posts/th/2026-12-07-pro-01-uniform-random-digits.md) · [Audit](../research/notes/pro-01-uniform-random-digits-audit.md). | FND-05 | R04; RQ-01 §1 |
+| [x] | PRO-02 | **The expected number of occurrences of a word.** Compute the expectation for overlapping block indicators. [English](_posts/en/2026-12-07-pro-02-expected-word-count.md) · [Thai](_posts/th/2026-12-07-pro-02-expected-word-count.md) · [Audit](../research/notes/pro-02-expected-word-count-audit.md). | PRO-01 FND-05 | RQ-01 §1; R38 |
+| [x] | PRO-03 | **Why overlapping block tests are dependent.** Identify shared digits and separate disjoint windows by residue class. [English](_posts/en/2026-12-07-pro-03-overlapping-dependence.md) · [Thai](_posts/th/2026-12-07-pro-03-overlapping-dependence.md) · [Audit](../research/notes/pro-03-overlapping-dependence-audit.md). | PRO-02 | RQ-01 §1 and §6 |
+| [x] | PRO-04 | **Variance and Chebyshev’s inequality.** Derive a finite fluctuation bound from a second moment. [English](_posts/en/2026-12-07-pro-04-variance-chebyshev.md) · [Thai](_posts/th/2026-12-07-pro-04-variance-chebyshev.md) · [Audit](../research/notes/pro-04-variance-chebyshev-audit.md). | PRO-01 | RQ-01 §1; L02.1 |
+| [x] | PRO-05 | **The first Borel–Cantelli lemma.** Prove that summable bad-event probabilities give finitely many failures. [English](_posts/en/2026-12-07-pro-05-borel-cantelli.md) · [Thai](_posts/th/2026-12-07-pro-05-borel-cantelli.md) · [Audit](../research/notes/pro-05-borel-cantelli-audit.md). | PRO-04 | R04; RQ-01 §1 |
+| [x] | PRO-06 | **The strong law for disjoint word windows.** Apply an independent-digit strong law at each residue class. [English](_posts/en/2026-12-07-pro-06-disjoint-window-law.md) · [Thai](_posts/th/2026-12-07-pro-06-disjoint-window-law.md) · [Audit](../research/notes/pro-06-disjoint-window-law-audit.md). | PRO-03 PRO-04 PRO-05 | RQ-01 §1 |
+| [x] | PRO-07 | **Borel’s theorem in one fixed base.** Assemble the fixed-word and countable-word argument. [English](_posts/en/2026-12-07-pro-07-borel-fixed-base.md) · [Thai](_posts/th/2026-12-07-pro-07-borel-fixed-base.md) · [Audit](../research/notes/pro-07-borel-fixed-base-audit.md). | PRO-05 PRO-06 FND-12 | T02; R04 pp. 261–262 |
+| [x] | PRO-08 | **From one base to almost-everywhere absolute normality.** Take a countable union of null exceptional sets over integer bases. [English](_posts/en/2026-12-07-pro-08-almost-every-absolute.md) · [Thai](_posts/th/2026-12-07-pro-08-almost-every-absolute.md) · [Audit](../research/notes/pro-08-almost-every-absolute-audit.md). | PRO-07 FND-13 | T02; RQ-01 §1 |
+| [x] | PRO-09 | **Why probability one cannot settle a prescribed constant.** Explain how a measure-zero exceptional set can contain any named point. [English](_posts/en/2026-12-07-pro-09-prescribed-point.md) · [Thai](_posts/th/2026-12-07-pro-09-prescribed-point.md) · [Audit](../research/notes/pro-09-prescribed-point-audit.md). | PRO-07 | FA-03 |
+| [x] | PRO-10 | **The exponential concentration inequality for digit counts.** Derive the stated Hoeffding bound with explicit independence assumptions. [English](_posts/en/2026-12-07-pro-10-exponential-digit-bound.md) · [Thai](_posts/th/2026-12-07-pro-10-exponential-digit-bound.md) · [Audit](../research/notes/pro-10-exponential-digit-bound-audit.md). | PRO-03 PRO-04 | R38 Thm. 2 p. 16; RQ-01 §6 |
+| [x] | PRO-11 | **Concentration for an overlapping fixed word.** Partition starts by residues modulo k and track the union bound. [English](_posts/en/2026-12-07-pro-11-overlapping-word-bound.md) · [Thai](_posts/th/2026-12-07-pro-11-overlapping-word-bound.md) · [Audit](../research/notes/pro-11-overlapping-word-bound-audit.md). | PRO-10 | RQ-01 §6; R38 |
+| [x] | PRO-12 | **Square-subsequence convergence and interpolation.** Use variance and Borel–Cantelli on squares, then control intervening prefixes. [English](_posts/en/2026-12-07-pro-12-square-interpolation.md) · [Thai](_posts/th/2026-12-07-pro-12-square-interpolation.md) · [Audit](../research/notes/pro-12-square-interpolation-audit.md). | PRO-04 PRO-05 FND-09 | RQ-01 §1; RQ-06 §2 |
 | [ ] | PRO-13 | **The Davenport–Erdős–LeVeque metric criterion.** State the summability condition and reconstruct its almost-everywhere conclusion. | PRO-05 FOU-07 | R31 pp. 311–314; RQ-06 §2 |
 
 ## ORB — Equidistribution and the radix orbit
@@ -118,17 +127,17 @@ Local source map: [04-characterizations.md](../wiki/04-characterizations.md) · 
 
 | Done | ID | Post topic and single focus | Prerequisites | Source / evidence starting point |
 |---|---|---|---|---|
-| [ ] | ORB-01 | **Fractional parts and the circle.** Introduce arithmetic modulo one and distance across the endpoint. | FND-01 | R02 ch. 1; T26 |
-| [ ] | ORB-02 | **Uniform distribution modulo one.** Define interval visit frequencies for a sequence of points. | ORB-01 FND-07 | R02 ch. 1 |
-| [ ] | ORB-03 | **The exact word-to-interval counting identity.** Prove that a word at start n is one radix-cell visit with the same endpoint convention. | FND-04 FND-16 | T44; RQ-14 F1 |
-| [ ] | ORB-04 | **Approximating an interval by radix grids.** Bound the two boundary cells while keeping the grid fixed in the prefix limit. | ORB-02 FND-16 | RQ-01 §2 |
-| [ ] | ORB-05 | **Wall’s characterization of normality.** Combine exact cell counts and interval approximation in both directions. | ORB-03 ORB-04 | T03; R10 Thm. 5; R02 Thm. 4.14 |
-| [ ] | ORB-06 | **Star discrepancy.** Define the supremum interval-count error and compare normalized conventions. | ORB-02 FND-09 | R05; R16 |
-| [ ] | ORB-07 | **Weak convergence through continuous test functions.** Introduce the continuous-test formulation of an orbit law. | ORB-02 | T20; RQ-09 §1 |
-| [ ] | ORB-08 | **Why discontinuous interval indicators need endpoint control.** Explain why close points can lie on opposite sides of a cell boundary. | ORB-01 ORB-03 | T58; RQ-14 HOT-01 |
-| [ ] | ORB-09 | **Dense orbits imply occurrence of every word.** Prove the qualitative occurrence result using the interior of a cylinder. | ORB-03 | T57; RQ-14 REC-05 |
-| [ ] | ORB-10 | **Why density does not imply equidistribution.** Use unequal visit frequencies to distinguish support from an orbit law. | ORB-02 ORB-09 EXA-10 | FA-09; RQ-14 REC-05 |
-| [ ] | ORB-11 | **A finite prefix interpolation lemma.** Give a quantitative condition on cutoff gaps that transfers counts to every N. | FND-09 EXA-09 | FOU-04; LEAN-03 long/prefix record |
+| [x] | ORB-01 | **Fractional parts and the circle.** Introduce arithmetic modulo one and distance across the endpoint. [English](_posts/en/2026-12-07-orb-01-fractional-circle.md) · [Thai](_posts/th/2026-12-07-orb-01-fractional-circle.md) · [Audit](../research/notes/orb-01-fractional-circle-audit.md). | FND-01 | R02 ch. 1; T26 |
+| [x] | ORB-02 | **Uniform distribution modulo one.** Define interval visit frequencies for a sequence of points. [English](_posts/en/2026-12-07-orb-02-uniform-distribution.md) · [Thai](_posts/th/2026-12-07-orb-02-uniform-distribution.md) · [Audit](../research/notes/orb-02-uniform-distribution-audit.md). | ORB-01 FND-07 | R02 ch. 1 |
+| [x] | ORB-03 | **The exact word-to-interval counting identity.** Prove that a word at start n is one radix-cell visit with the same endpoint convention. [English](_posts/en/2026-12-07-orb-03-word-interval-count.md) · [Thai](_posts/th/2026-12-07-orb-03-word-interval-count.md) · [Audit](../research/notes/orb-03-word-interval-count-audit.md). | FND-04 FND-16 | T44; RQ-14 F1 |
+| [x] | ORB-04 | **Approximating an interval by radix grids.** Bound the two boundary cells while keeping the grid fixed in the prefix limit. [English](_posts/en/2026-12-07-orb-04-radix-grid-approximation.md) · [Thai](_posts/th/2026-12-07-orb-04-radix-grid-approximation.md) · [Audit](../research/notes/orb-04-radix-grid-approximation-audit.md). | ORB-02 FND-16 | RQ-01 §2 |
+| [x] | ORB-05 | **Wall’s characterization of normality.** Combine exact cell counts and interval approximation in both directions. [English](_posts/en/2026-12-07-orb-05-wall-characterization.md) · [Thai](_posts/th/2026-12-07-orb-05-wall-characterization.md) · [Audit](../research/notes/orb-05-wall-characterization-audit.md). | ORB-03 ORB-04 | T03; R10 Thm. 5; R02 Thm. 4.14 |
+| [x] | ORB-06 | **Star discrepancy.** Define the supremum interval-count error and compare normalized conventions. [English](_posts/en/2026-12-07-orb-06-star-discrepancy.md) · [Thai](_posts/th/2026-12-07-orb-06-star-discrepancy.md) · [Audit](../research/notes/orb-06-star-discrepancy-audit.md). | ORB-02 FND-09 | R05; R16 |
+| [x] | ORB-07 | **Weak convergence through continuous test functions.** Introduce the continuous-test formulation of an orbit law. [English](_posts/en/2026-12-07-orb-07-continuous-tests.md) · [Thai](_posts/th/2026-12-07-orb-07-continuous-tests.md) · [Audit](../research/notes/orb-07-continuous-tests-audit.md). | ORB-02 | T20; RQ-09 §1 |
+| [x] | ORB-08 | **Why discontinuous interval indicators need endpoint control.** Explain why close points can lie on opposite sides of a cell boundary. [English](_posts/en/2026-12-07-orb-08-boundary-control.md) · [Thai](_posts/th/2026-12-07-orb-08-boundary-control.md) · [Audit](../research/notes/orb-08-boundary-control-audit.md). | ORB-01 ORB-03 | T58; RQ-14 HOT-01 |
+| [x] | ORB-09 | **Dense orbits imply occurrence of every word.** Prove the qualitative occurrence result using the interior of a cylinder. [English](_posts/en/2026-12-07-orb-09-dense-word-occurrence.md) · [Thai](_posts/th/2026-12-07-orb-09-dense-word-occurrence.md) · [Audit](../research/notes/orb-09-dense-word-occurrence-audit.md). | ORB-03 | T57; RQ-14 REC-05 |
+| [x] | ORB-10 | **Why density does not imply equidistribution.** Use unequal visit frequencies to distinguish support from an orbit law. [English](_posts/en/2026-12-07-orb-10-density-without-frequency.md) · [Thai](_posts/th/2026-12-07-orb-10-density-without-frequency.md) · [Audit](../research/notes/orb-10-density-without-frequency-audit.md). | ORB-02 ORB-09 EXA-10 | FA-09; RQ-14 REC-05 |
+| [x] | ORB-11 | **A finite prefix interpolation lemma.** Give a quantitative condition on cutoff gaps that transfers counts to every N. [English](_posts/en/2026-12-07-orb-11-prefix-interpolation.md) · [Thai](_posts/th/2026-12-07-orb-11-prefix-interpolation.md) · [Audit](../research/notes/orb-11-prefix-interpolation-audit.md). | FND-09 EXA-09 | FOU-04; LEAN-03 long/prefix record |
 
 ## BAS — Changing bases
 
@@ -138,16 +147,16 @@ Local source map: [05-structure.md](../wiki/05-structure.md) · [RQ-01-proof-rec
 
 | Done | ID | Post topic and single focus | Prerequisites | Source / evidence starting point |
 |---|---|---|---|---|
-| [ ] | BAS-01 | **Grouping digits into a power base.** Relate aligned blocks of base b to single digits in base b^m. | FND-11 | R48; T05 |
-| [ ] | BAS-02 | **Aligned and overlapping block frequencies.** Explain the phase issue and the proof that resolves it for normal streams. | BAS-01 | R48 §§1–3; RQ-01 §7 |
-| [ ] | BAS-03 | **Normality is equivalent in a base and its powers.** Reconstruct both directions with the alignment argument explicit. | BAS-02 ORB-05 | T05; R10 Thm. 3; R50 Thm. 1 |
-| [ ] | BAS-04 | **Multiplicatively dependent bases.** Use a common power to transfer normality between bases such as 4 and 8. | BAS-03 | T05; R50 |
-| [ ] | BAS-05 | **Why binary normality gives no decimal theorem.** Distinguish multiplicative independence from sharing a prime factor. | BAS-04 | T06; R50–R51; FA-05 |
-| [ ] | BAS-06 | **Prescribing a set of normal bases.** Present the closure condition in Schmidt and Becher–Slaman’s theorem. | BAS-05 | T06; R51 Satz p. 299; R09 Thm. 5 |
-| [ ] | BAS-07 | **Long’s unbounded-power criterion.** Prove that simple normality in unbounded powers of b suffices. | BAS-02 FND-10 | T35; R49 Thms. 1–2 |
-| [ ] | BAS-08 | **Why finitely many simple-normality power tests fail.** Construct the periodic finite-set counterexample. | BAS-07 EXA-02 | T35; R49 |
-| [ ] | BAS-09 | **Which simple-normality power sets are possible.** Explain the admissible exponent-set theorem without conflating it with full normality. | BAS-07 | R22 Thm. 1 |
-| [ ] | BAS-10 | **Primitive bases and absolute-normality coverage.** Reduce power classes while retaining mixed-prime bases such as 6 and 10. | BAS-04 FND-13 | RQ-14 BAS tasks |
+| [x] | BAS-01 | **Grouping digits into a power base.** Relate aligned blocks of base b to single digits in base b^m. [English](_posts/en/2026-12-07-bas-01-power-base-grouping.md) · [Thai](_posts/th/2026-12-07-bas-01-power-base-grouping.md) · [Audit](../research/notes/bas-01-power-base-grouping-audit.md). | FND-11 | R48; T05 |
+| [x] | BAS-02 | **Aligned and overlapping block frequencies.** Explain the phase issue and the proof that resolves it for normal streams. [English](_posts/en/2026-12-07-bas-02-aligned-phases.md) · [Thai](_posts/th/2026-12-07-bas-02-aligned-phases.md) · [Audit](../research/notes/bas-02-aligned-phases-audit.md). | BAS-01 PRO-04 | R48 §§1–3; RQ-01 §7 |
+| [x] | BAS-03 | **Normality is equivalent in a base and its powers.** Reconstruct both directions with the alignment argument explicit. [English](_posts/en/2026-12-07-bas-03-power-base-normality.md) · [Thai](_posts/th/2026-12-07-bas-03-power-base-normality.md) · [Audit](../research/notes/bas-03-power-base-normality-audit.md). | BAS-02 ORB-05 | T05; R10 Thm. 3; R50 Thm. 1 |
+| [x] | BAS-04 | **Multiplicatively dependent bases.** Use a common power to transfer normality between bases such as 4 and 8. [English](_posts/en/2026-12-07-bas-04-common-power-bases.md) · [Thai](_posts/th/2026-12-07-bas-04-common-power-bases.md) · [Audit](../research/notes/bas-04-common-power-bases-audit.md). | BAS-03 | T05; R50 |
+| [x] | BAS-05 | **Why binary normality gives no decimal theorem.** Distinguish multiplicative independence from sharing a prime factor. [English](_posts/en/2026-12-07-bas-05-binary-decimal-separation.md) · [Thai](_posts/th/2026-12-07-bas-05-binary-decimal-separation.md) · [Audit](../research/notes/bas-05-binary-decimal-separation-audit.md). | BAS-04 | T06; R50–R51; FA-05 |
+| [x] | BAS-06 | **Prescribing a set of normal bases.** Present the closure condition in Schmidt and Becher–Slaman’s theorem. [English](_posts/en/2026-12-07-bas-06-prescribed-base-sets.md) · [Thai](_posts/th/2026-12-07-bas-06-prescribed-base-sets.md) · [Audit](../research/notes/bas-06-prescribed-base-sets-audit.md). | BAS-05 | T06; R51 Satz p. 299; R09 Thm. 5 |
+| [x] | BAS-07 | **Long’s unbounded-power criterion.** Prove that simple normality in unbounded powers of b suffices. [English](_posts/en/2026-12-07-bas-07-unbounded-powers.md) · [Thai](_posts/th/2026-12-07-bas-07-unbounded-powers.md) · [Audit](../research/notes/bas-07-unbounded-powers-audit.md). | BAS-02 FND-10 | T35; R49 Thms. 1–2 |
+| [x] | BAS-08 | **Why finitely many simple-normality power tests fail.** Construct the periodic finite-set counterexample. [English](_posts/en/2026-12-07-bas-08-finite-power-counterexample.md) · [Thai](_posts/th/2026-12-07-bas-08-finite-power-counterexample.md) · [Audit](../research/notes/bas-08-finite-power-counterexample-audit.md). | BAS-07 EXA-02 | T35; R49 |
+| [x] | BAS-09 | **Which simple-normality power sets are possible.** Explain the admissible exponent-set theorem without conflating it with full normality. [English](_posts/en/2026-12-07-bas-09-simple-power-sets.md) · [Thai](_posts/th/2026-12-07-bas-09-simple-power-sets.md) · [Audit](../research/notes/bas-09-simple-power-sets-audit.md). | BAS-07 | R22 Thm. 1 |
+| [x] | BAS-10 | **Primitive bases and absolute-normality coverage.** Reduce power classes while retaining mixed-prime bases such as 6 and 10. [English](_posts/en/2026-12-07-bas-10-primitive-base-coverage.md) · [Thai](_posts/th/2026-12-07-bas-10-primitive-base-coverage.md) · [Audit](../research/notes/bas-10-primitive-base-coverage-audit.md). | BAS-04 FND-13 | RQ-14 BAS tasks |
 
 ## STR — Transformations that preserve normality
 
@@ -157,15 +166,15 @@ Local source map: [05-structure.md](../wiki/05-structure.md) · [RQ-10-finite-st
 
 | Done | ID | Post topic and single focus | Prerequisites | Source / evidence starting point |
 |---|---|---|---|---|
-| [ ] | STR-01 | **Changing finitely many digits preserves normality.** Bound the number of affected starts for a fixed word. | FND-05 FND-09 | T50; RQ-15.06 |
-| [ ] | STR-02 | **Deleting a finite prefix preserves normality.** Use the exact start-count split and the fixed shift discrepancy. | STR-01 | T50; LEAN-prefix/radix |
-| [ ] | STR-03 | **Prepending a finite prefix preserves normality.** Derive the reverse shift transfer with fixed-prefix constants. | STR-02 | T50; LEAN-prefix/radix |
-| [ ] | STR-04 | **One digit edit affects at most k windows.** Prove the finite incidence bound before taking any limit. | FND-05 | T41–T42 |
-| [ ] | STR-05 | **Zero-density substitutions preserve normality.** Pass the finite edit-window bound to each fixed-word limit. | STR-04 FND-08 | T08; R69 §0.9; RQ-10 §2 |
-| [ ] | STR-06 | **Rational translations preserve normality.** Explain the rational-affine transfer for addition of a rational. | ORB-05 | T07; R30 Thm. 2.4 |
-| [ ] | STR-07 | **Nonzero rational scaling preserves normality.** State and prove the rational multiplication/division result with base fixed. | STR-06 | T07; R10 Thm. 6; R30 |
-| [ ] | STR-08 | **Sparse insertions require a separate theorem.** Distinguish changed indices from shifted indices and check the source’s insertion hypotheses. | STR-05 | R68 Thm. 2; RQ-10 §2 |
-| [ ] | STR-09 | **Why nonlinear transformations need new proofs.** Use the example of x and x^2 to identify the absent transfer lemma. | STR-07 | RQ-10 §4; RQ-14 CMP |
+| [x] | STR-01 | **Changing finitely many digits preserves normality.** Bound the number of affected starts for a fixed word. [English](_posts/en/2026-12-07-str-01-finite-digit-changes.md) · [Thai](_posts/th/2026-12-07-str-01-finite-digit-changes.md) · [Audit](../research/notes/str-01-finite-digit-changes-audit.md). | FND-05 FND-09 | T50; RQ-15.06 |
+| [x] | STR-02 | **Deleting a finite prefix preserves normality.** Use the exact start-count split and the fixed shift discrepancy. [English](_posts/en/2026-12-07-str-02-delete-finite-prefix.md) · [Thai](_posts/th/2026-12-07-str-02-delete-finite-prefix.md) · [Audit](../research/notes/str-02-delete-finite-prefix-audit.md). | STR-01 | T50; LEAN-prefix/radix |
+| [x] | STR-03 | **Prepending a finite prefix preserves normality.** Derive the reverse shift transfer with fixed-prefix constants. [English](_posts/en/2026-12-07-str-03-prepend-finite-prefix.md) · [Thai](_posts/th/2026-12-07-str-03-prepend-finite-prefix.md) · [Audit](../research/notes/str-03-prepend-finite-prefix-audit.md). | STR-02 | T50; LEAN-prefix/radix |
+| [x] | STR-04 | **One digit edit affects at most k windows.** Prove the finite incidence bound before taking any limit. [English](_posts/en/2026-12-07-str-04-one-edit-windows.md) · [Thai](_posts/th/2026-12-07-str-04-one-edit-windows.md) · [Audit](../research/notes/str-04-one-edit-windows-audit.md). | FND-05 | T41–T42 |
+| [x] | STR-05 | **Zero-density substitutions preserve normality.** Pass the finite edit-window bound to each fixed-word limit. [English](_posts/en/2026-12-07-str-05-zero-density-substitutions.md) · [Thai](_posts/th/2026-12-07-str-05-zero-density-substitutions.md) · [Audit](../research/notes/str-05-zero-density-substitutions-audit.md). | STR-04 FND-08 | T08; R69 §0.9; RQ-10 §2 |
+| [x] | STR-06 | **Rational translations preserve normality.** Explain the rational-affine transfer for addition of a rational. [English](_posts/en/2026-12-07-str-06-rational-translations.md) · [Thai](_posts/th/2026-12-07-str-06-rational-translations.md) · [Audit](../research/notes/str-06-rational-translations-audit.md). | ORB-05 BAS-03 | T07; R68 Thm. 1 (rational special case); R30 Thm. 2.4 concerns multiplication, not addition |
+| [x] | STR-07 | **Nonzero rational scaling preserves normality.** State and prove the rational multiplication/division result with base fixed. [English](_posts/en/2026-12-07-str-07-rational-scaling.md) · [Thai](_posts/th/2026-12-07-str-07-rational-scaling.md) · [Audit](../research/notes/str-07-rational-scaling-audit.md). | STR-06 PRO-04 | T07; R10 Thm. 6; R30 Thm. 2.4 |
+| [x] | STR-08 | **Sparse insertions require a separate theorem.** Distinguish changed indices from shifted indices and check the source’s insertion hypotheses. [English](_posts/en/2026-12-07-str-08-sparse-insertions.md) · [Thai](_posts/th/2026-12-07-str-08-sparse-insertions.md) · [Audit](../research/notes/str-08-sparse-insertions-audit.md). | STR-05 | R68 Thm. 2; RQ-10 §2 |
+| [x] | STR-09 | **Why nonlinear transformations need new proofs.** Use the example of x and x^2 to identify the absent transfer lemma. [English](_posts/en/2026-12-07-str-09-nonlinear-proof-gap.md) · [Thai](_posts/th/2026-12-07-str-09-nonlinear-proof-gap.md) · [Audit](../research/notes/str-09-nonlinear-proof-gap-audit.md). | STR-07 | RQ-10 §4; RQ-14 CMP |
 
 ## CON — Concatenation constructions and their proof components
 
@@ -175,10 +184,10 @@ Local source map: [06-concatenation.md](../wiki/06-concatenation.md) · [RQ-01-p
 
 | Done | ID | Post topic and single focus | Prerequisites | Source / evidence starting point |
 |---|---|---|---|---|
-| [ ] | CON-01 | **Champernowne’s constant.** Introduce the integer concatenation and state its fixed-base theorem. | FND-11 | T10; R06 Thm. I |
-| [ ] | CON-02 | **Counting internal words across a complete digit-length band.** Derive the position counts and isolate leading-digit restrictions. | CON-01 FND-05 | RQ-01 §5; R06 |
-| [ ] | CON-03 | **The cost of crossing concatenation boundaries.** Bound at most k-1 starts per join and normalize by total digit length. | FND-05 FND-09 | RQ-02 §2; LEAN-03 concatenation |
-| [ ] | CON-04 | **Champernowne’s direct all-prefix proof.** Combine band counts, joins and the unfinished final numeral. | CON-02 CON-03 ORB-11 | T10; RQ-01 §5 |
+| [x] | CON-01 | **Champernowne’s constant.** Introduce the integer concatenation and state its fixed-base theorem. [English](_posts/en/2026-12-07-con-01-champernowne-constant.md) · [Thai](_posts/th/2026-12-07-con-01-champernowne-constant.md) · [Audit](../research/notes/con-01-champernowne-constant-audit.md). | FND-11 | T10; R06 Thm. III statement p. 255, proof p. 259; R07 for all-base construction |
+| [x] | CON-02 | **Counting internal words across a complete digit-length band.** Derive the position counts and isolate leading-digit restrictions. [English](_posts/en/2026-12-07-con-02-complete-band-word-counts.md) · [Thai](_posts/th/2026-12-07-con-02-complete-band-word-counts.md) · [Audit](../research/notes/con-02-complete-band-word-counts-audit.md). | CON-01 FND-05 | RQ-01 §5; R06 |
+| [x] | CON-03 | **The cost of crossing concatenation boundaries.** Bound at most k-1 starts per join and normalize by total digit length. [English](_posts/en/2026-12-07-con-03-concatenation-boundaries.md) · [Thai](_posts/th/2026-12-07-con-03-concatenation-boundaries.md) · [Audit](../research/notes/con-03-concatenation-boundaries-audit.md). | FND-05 FND-09 | RQ-02 §2; LEAN-03 concatenation |
+| [x] | CON-04 | **Champernowne’s direct all-prefix proof.** Combine band counts, joins and the unfinished final numeral. [English](_posts/en/2026-12-07-con-04-champernowne-all-prefix-proof.md) · [Thai](_posts/th/2026-12-07-con-04-champernowne-all-prefix-proof.md) · [Audit](../research/notes/con-04-champernowne-all-prefix-proof-audit.md). | CON-02 CON-03 ORB-11 | T10; RQ-01 §5 |
 | [ ] | CON-05 | **Most long numeral strings are block-typical.** Turn overlapping-word concentration into an exceptional-string count. | PRO-11 | R07; R38; RQ-01 §6 |
 | [ ] | CON-06 | **The Copeland–Erdős counting threshold.** State the density hypothesis with its correct quantifiers. | CON-05 | T11; R07 pp. 857–860 |
 | [ ] | CON-07 | **The Copeland–Erdős all-prefix proof.** Control bad numerals, joins and the last partial term. | CON-03 CON-05 CON-06 | T11; RQ-01 §6 |
@@ -563,7 +572,96 @@ These are concrete single-topic assignments too. Their source work is an explici
 
 ## Session handoff
 
-- **This session:** LEARN-PLAN-01 and LEARN-JEKYLL-01 complete locally. Root/subpath builds, 32-page/901-link audits, 34-file HTTP comparison, exact legacy import comparison and four lab tests passed. Temporary fixtures exercised new-post layouts and missing-translation rejection. Browser visual QA was unavailable because the browser access host could not be reached. No new topic pair is written or complete.
-- **Next writing session:** FND-01 only as the first representative pair, beginning with everyday place value and moving gradually to the fixed-base positional formula. Verify it in English and Thai before continuing FND-02.
+- **Current assignment and counts:** use [Progress and resumption](#progress-and-resumption), the single current checkpoint in this file. Dated build results and earlier session boundaries remain in [LOGS.md](LOGS.md).
 - **Legacy split map:** digits -> FND/MOD; blocks -> FND/EXA; construct -> CON/ARI; borel -> PRO; wall -> ORB; weyl -> FOU; stoneham -> MOD/SER; domination -> HOT; absolute -> ABS; dynamics -> DYN/REC; information -> INF; approximation -> DIO; open-questions -> BAS/GEO/RTE; pi -> BBP/RTE. These are source groupings, not completed rewritten topics.
-- **Retirement gate:** retain each legacy URL until its actual replacement posts exist, translations and incoming links have been checked, and an explicit redirect/retirement decision is recorded. Do not delete the original text archives.
+- **Retirement status:** all 28 legacy posts were retired under the 6 December authorization and [editorial audit](../research/notes/LEARN-LEGACY-01-audit.md). Retain the original manuscripts, excluded archive and manifest. Reactivation requires the current topic/source gate.
+- **Open acceptance gates:** reader observations and an authorized live deployment remain separate from local editorial/build checks. See the [pilot and release protocols](README.md#undergraduate-reading-pilot).
+
+## Reader milestones
+
+These personal study checkpoints were consolidated from the earlier reading
+curriculum on 6 December 2026. L00–L07 IDs remain stable because source notes
+and topic rows refer to them. Their checkboxes record a reader's learning;
+they do not mark any of the 281 English/Thai topic pairs complete or satisfy a
+missing prerequisite post. The numbered topic inventory above owns article
+production. External reading links are retained as starting points; their live
+availability was not rechecked during this documentation cleanup.
+
+**Audience:** technically literate reader without formal mathematical training. Programming, language-model or statistics experience is helpful but not assumed. The order is deliberate: elementary proofs before graduate-level tools. Check a task only after completing its checkpoint; reading passively is not sufficient. No fixed deadline is assumed.
+
+Use [learning notes](../templates/LEARNING-NOTE.md) for each milestone. Read the wiki page before the primary paper. Skip advanced prerequisites only if you can solve the associated checkpoint without assistance.
+
+### Stage 0 — Mathematical literacy (start here)
+
+- [ ] **L00.1 — Number systems.** Read [foundations](../wiki/01-foundations.md) and [OpenStax Precalculus 2e](https://openstax.org/books/precalculus-2e/pages/1-introduction-to-functions) as needed. Learn fractions, real numbers, integer powers, place value, floor and fractional part. **Checkpoint:** convert 13 to binary, 0.101₂ to decimal, and 1/3 to binary; explain why rational expansions repeat.
+- [ ] **L00.2 — Logic and proof.** Read Richard Hammack's [Book of Proof](https://richardhammack.github.io/BookOfProof/) (logic, sets, direct proof, contradiction, induction). **Checkpoint:** write the negation of “for every ε>0 there exists N such that for every n≥N…”; prove that the sum of two even integers is even.
+- [ ] **L00.3 — Sequences, limits and series.** Use [Khan Academy Precalculus](https://www.khanacademy.org/math/precalculus) (series; limits and continuity), and [OpenStax sequences and series](https://openstax.org/books/precalculus-2e/pages/11-key-concepts). **Checkpoint:** prove $1/n\to0$, sum $\sum_{j\ge1}2^{-j}$, and distinguish a finite prefix from an asymptotic limit.
+- [ ] **L00.4 — Counting and probability.** Read probability and combinatorics in the same resources. **Checkpoint:** count 4-bit strings and those starting with `01`; explain expectation, independence and why adjacent overlapping blocks are not independent.
+- [ ] **L00.5 — Modular arithmetic.** Learn congruences, gcd, Euclidean algorithm, primes and modular exponentiation (Hammack; use R02 later). **Checkpoint:** calculate $2^n\bmod9$ for n=1,…,6 and identify its period.
+
+**Stage exit:** explain all five terms — sequence, limit, quantifier, probability, modulo — with your own examples.
+
+### Stage 1 — Understand the normality problem
+
+- [ ] **L01.1 — First orientation.** Read [Wikipedia: Normal number](https://en.wikipedia.org/wiki/Normal_number), then [foundations](../wiki/01-foundations.md). **Checkpoint:** state simple, full and absolute normality precisely in your own words.
+- [ ] **L01.2 — Examples.** Read [examples](../wiki/02-examples.md). **Checkpoint:** explain why `0123456789` repeated forever is simply normal but not normal, and why every rational fails full normality.
+- [ ] **L01.3 — Constructive intuition.** Read [concatenation](../wiki/06-concatenation.md), up to Champernowne. Write a short program or hand-count the first 100 digits. **Checkpoint:** explain why a normal sequence need not be unpredictable.
+- [ ] **L01.4 — Finite evidence.** Read the finite-prefix argument in [examples](../wiki/02-examples.md). **Checkpoint:** give normal and non-normal continuations of any fixed prefix.
+
+**Stage exit:** give a five-minute explanation of normality to another non-mathematician, including why π being irrational is not enough.
+
+### Stage 2 — Probability, measure and Borel
+
+- [ ] **L02.1 — Random variables.** Study Bernoulli variables, expectation, variance, Chebyshev's inequality, independent events. Use [MIT 6.041SC](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/) or an introductory probability text. **Checkpoint:** derive the expectation and variance of a count of a single digit among N independent digits.
+- [ ] **L02.2 — Probability-one events.** Study countable unions, null sets, strong law, first Borel–Cantelli lemma; use the same course and [Borel page](../wiki/03-borel.md). **Checkpoint:** explain why probability one does not mean every number.
+- [ ] **L02.3 — Borel's proof.** Reconstruct [03](../wiki/03-borel.md) with the strong law, then optionally with Chebyshev and square subsequences. Read R02 chapter 4. **Checkpoint:** write a complete proof for one fixed base and extend it to all bases.
+
+**Stage exit:** identify precisely why the proof cannot establish the normality of π.
+
+### Stage 3 — Classical constructive proofs
+
+- [ ] **L03.1 — Champernowne.** Read [06](../wiki/06-concatenation.md), then R06. **Checkpoint:** derive the count $b^{m-k}$ for a fixed internal word and explain boundary and arbitrary-prefix issues.
+- [ ] **L03.2 — Concentration.** Study the binomial distribution and a Hoeffding/Chernoff bound. **Checkpoint:** explain why highly atypical words form exponentially small fractions of long strings.
+- [ ] **L03.3 — Copeland–Erdős.** Read R07, with [06](../wiki/06-concatenation.md) as a guide. **Checkpoint:** explain why $X/\log X$ satisfies the density condition but $X^{1/2}$ does not.
+- [ ] **L03.4 — Polynomial concatenations.** Read R08 and the corresponding part of R02. Focus first on the theorem and proof structure, not every technical estimate. **Checkpoint:** list the new ingredients needed beyond Copeland–Erdős.
+
+**Stage exit:** produce one proof reconstruction and one paper annotation, using [templates](../templates/PROOF.md).
+
+### Stage 4 — Equidistribution and Fourier analysis
+
+- [ ] **L04.1 — Fractional parts and uniform distribution.** Read [04](../wiki/04-characterizations.md), then R02 chapter 1. **Checkpoint:** show how occurrence of `37` becomes membership in [0.37,0.38).
+- [ ] **L04.2 — Wall's equivalence.** Reconstruct the proof by radix intervals and interval approximation. **Checkpoint:** justify why checking all radix intervals implies uniform distribution for arbitrary intervals.
+- [ ] **L04.3 — Complex numbers and Fourier basics.** Review complex arithmetic, Euler's formula, geometric series, integrals of sine/cosine, and uniform approximation by trigonometric polynomials. **Checkpoint:** calculate $\int_0^1e^{2\pi iht}dt$ for nonzero integer h.
+- [ ] **L04.4 — Weyl's criterion.** Read [09](../wiki/09-fourier.md), R05 and R02 chapter 1. **Checkpoint:** prove equidistribution of $\{n\theta\}$ for irrational θ and explain why the same geometric sum argument fails for $\{b^n\theta\}$.
+- [ ] **L04.5 — Discrepancy and lacunary sums.** Reconstruct the mean-square proof in [09](../wiki/09-fourier.md). **Checkpoint:** derive $\int|S_N|^2=N$ and explain why the estimate is not a pointwise bound.
+
+**Stage exit:** translate the normality definition into the Weyl-sum problem, stating all quantifiers.
+
+### Stage 5 — Arithmetic series: the most relevant bridge to constants
+
+- [ ] **L05.1 — Rational periodic expansions.** Revisit modular arithmetic and multiplicative order. **Checkpoint:** prove that a reduced fraction with denominator coprime to b has a periodic base-b expansion of length equal to the order of b.
+- [ ] **L05.2 — Stoneham numbers.** Read [07](../wiki/07-arithmetic-series.md), then R11 and R12. **Checkpoint:** derive a tail bound and explain why one must also analyze carries and modular residue distribution.
+- [ ] **L05.3 — Base dependence.** Read [05](../wiki/05-structure.md), R02 chapters 4 and 6, and R09. **Checkpoint:** explain why normality in binary and base 4 are equivalent but binary and decimal are not.
+- [ ] **L05.4 — Absolute constructions.** Read [08](../wiki/08-absolute-constructions.md), then R15 and R16. **Checkpoint:** explain why controlling one prefix per stage is insufficient without intermediate-length estimates.
+
+**Stage exit:** write a comparison of combinatorial and arithmetic-series proofs, listing the assumptions specific to each.
+
+### Stage 6 — Advanced tracks (parallel options)
+
+These are graduate-level topics. Do not feel obliged to complete every branch before proceeding; the first branch is especially useful for the project.
+
+- [ ] **L06.1 — Measure and ergodic theory.** Learn sigma-algebras, Lebesgue measure, integrable functions, invariant measures and Birkhoff's theorem. Read [10](../wiki/10-dynamics.md), then R23 and R19. **Checkpoint:** show every weak limit of orbit empirical measures is invariant; give a non-Lebesgue invariant measure.
+- [ ] **L06.2 — Diophantine approximation.** Read [11](../wiki/11-diophantine.md), R02 chapters 2, 7 and 9, then R18. **Checkpoint:** derive the zero-run approximation bound and explain why even maximal word complexity is insufficient.
+- [ ] **L06.3 — Information theory and automata.** Read [12](../wiki/12-information.md), R14 and R21. **Checkpoint:** derive the entropy/KL identity and distinguish finite-state from general-purpose compression.
+- [ ] **L06.4 — Topology and generalized expansions.** Read [13](../wiki/13-generalizations.md), R13 and R20. **Checkpoint:** contrast measure-one and comeagre sets; explain why continued-fraction normality does not use uniform single-digit frequencies.
+- [ ] **L06.5 — Computational laboratory.** Read [14](../wiki/14-experiments.md). Reproduce counts and discrepancy on controls using exact digit-generation methods. **Checkpoint:** produce a reproducible report with caveats about overlap dependence.
+
+### Stage 7 — Research preparation and π
+
+- [ ] **L07.1 — Synthesize.** Read [proof atlas](../wiki/16-proof-atlas.md), and complete a theorem/assumption comparison. **Checkpoint:** identify three invalid arguments and provide counterexamples.
+- [ ] **L07.2 — Read BBP.** Read [15](../wiki/15-pi.md), then R28. **Checkpoint:** distinguish digit extraction from uniform distribution.
+- [ ] **L07.3 — Read Bailey–Crandall.** Read R30 closely. **Checkpoint:** derive the recurrence reduction and state Hypothesis A's actual hypotheses and alternatives from the source.
+- [ ] **L07.4 — Examine empirical evidence.** Read R29. **Checkpoint:** state what the experiment supports, and what it cannot prove.
+- [ ] **L07.5 — Choose a small research question.** Read the [agent backlog](../research/AGENT-TODO.md). **Checkpoint:** formulate one candidate lemma, list its known analogues, and attempt to disprove it before trying to prove it.
+
+**Final exit criterion:** understand at least one complete constructive normality proof, one equidistribution proof, and the reason each method is insufficient by itself for π. That is a meaningful research milestone even without a new theorem.

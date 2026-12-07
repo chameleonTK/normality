@@ -18,7 +18,7 @@ The quantitative scope matters: a radix-aligned approximation $p/b^N$ can force 
 
 ## Factor complexity
 
-Let p_x(k) be the number of different length-k words appearing in a digit expansion. Normality implies $p_x(k)=b^k$. Morse–Hedlund: a non-eventually-periodic one-sided infinite word has $p_x(k)\ge k+1$. Adamczewski–Bugeaud (2007) showed for irrational algebraic x that $p_x(k)/k\to\infty$ in integer bases. This excludes very low complexity but falls far short of maximal complexity; even maximal complexity gives only disjunctivity.
+Let p_x(k) be the number of different length-k words appearing in a digit expansion. Normality implies $p_x(k)=b^k$. Morse–Hedlund: a non-eventually-periodic one-sided infinite word has $p_x(k)\ge k+1$. [T23](../research/notes/T23-source-map.md) verifies Adamczewski–Bugeaud’s theorem that for irrational algebraic x, $p_x(k)/k\to\infty$ in each fixed integer base. This excludes very low complexity but falls far short of maximal complexity; even maximal complexity gives only disjunctivity.
 
 ## Endpoint counts and the irrationality exponent of π
 

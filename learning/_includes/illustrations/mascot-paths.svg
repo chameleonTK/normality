@@ -17,6 +17,116 @@
   {% include illustrations/mascot-standing.svg %}
 {% endcase %}
 {% case include.pose %}
+{% when 'overlapping-dependence' %}
+  <path stroke="#171717" d="M324 446 L228 552 L188 583 M324 446 L425 441 L539 363 M539 363 L558 348 M539 363 L562 365"/>
+{% when 'variance-chebyshev' %}
+  <path stroke="#171717" d="M324 446 L244 547 L205 510 M324 446 L428 480 L551 477 M551 477 L570 464 M551 477 L573 489"/>
+{% when 'borel-cantelli' %}
+  <path stroke="#171717" d="M324 446 L223 489 L161 426 M324 446 L427 543 L550 554 M550 554 L573 546 M550 554 L574 565"/>
+{% when 'disjoint-window-law' %}
+  <path stroke="#171717" d="M324 446 L225 414 L167 370 M167 370 L148 364 M167 370 L157 348 M324 446 L425 537 L534 597"/>
+{% when 'borel-fixed-base' %}
+  <path stroke="#171717" d="M324 446 L224 537 L162 589 M324 446 L425 381 L535 343 M535 343 L560 343 M535 343 L549 323"/>
+{% when 'almost-every-absolute' %}
+  <path stroke="#171717" d="M324 446 L225 395 L193 316 M193 316 L183 292 M193 316 L204 298 M324 446 L429 544 L539 537"/>
+{% when 'prescribed-point' %}
+  <path stroke="#171717" d="M324 446 L237 528 L181 488 M181 488 L159 484 M181 488 L168 468 M324 446 L429 464 L551 418 M551 418 L575 413 M551 418 L569 430"/>
+{% when 'exponential-digit-bound' %}
+  <path stroke="#171717" d="M324 446 L226 526 L172 540 M172 540 L148 536 M172 540 L151 552 M324 446 L429 402 L540 439 M540 439 L561 431 M540 439 L560 454"/>
+{% when 'overlapping-word-bound' %}
+  <path stroke="#171717" d="M324 446 L241 511 L169 472 M324 446 L431 450 L537 515 M537 515 L558 519 M537 515 L549 534"/>
+{% when 'square-interpolation' %}
+  <path stroke="#171717" d="M324 446 L229 523 L198 622 M324 446 L426 405 L555 385 M555 385 L578 376 M555 385 L579 392"/>
+{% when 'fractional-circle' %}
+  <path stroke="#171717" d="M324 446 L229 548 L171 571 M171 571 L148 567 M171 571 L154 585 M324 446 L426 433 L528 354"/>
+{% when 'uniform-distribution' %}
+  <path stroke="#171717" d="M324 446 L239 551 L181 618 M324 446 L429 397 L550 474 M550 474 L574 477 M550 474 L562 492"/>
+{% when 'word-interval-count' %}
+  <path stroke="#171717" d="M324 446 L239 395 L182 334 M324 446 L429 508 L549 496 M549 496 L571 486 M549 496 L573 507"/>
+{% when 'radix-grid-approximation' %}
+  <path stroke="#171717" d="M324 446 L234 474 L173 413 M324 446 L427 551 L550 586 M550 586 L572 580 M550 586 L569 602"/>
+{% when 'wall-characterization' %}
+  <path stroke="#171717" d="M324 446 L238 394 L178 366 M324 446 L427 536 L547 556 M547 556 L570 549 M547 556 L567 570"/>
+{% when 'star-discrepancy' %}
+  <path stroke="#171717" d="M324 446 L231 523 L173 598 M324 446 L425 385 L535 417 M535 417 L557 413 M535 417 L554 434"/>
+{% when 'continuous-tests' %}
+  <path stroke="#171717" d="M324 446 L229 479 L168 421 M168 421 L150 408 M168 421 L157 398 M324 446 L427 523 L547 497"/>
+{% when 'boundary-control' %}
+  <path stroke="#171717" d="M324 446 L235 530 L178 565 M324 446 L429 406 L540 430 M540 430 L561 421 M540 430 L561 447"/>
+{% when 'dense-word-occurrence' %}
+  <path stroke="#171717" d="M324 446 L224 503 L166 464 M324 446 L429 389 L542 375 M542 375 L565 365 M542 375 L565 385"/>
+{% when 'density-without-frequency' %}
+  <path stroke="#171717" d="M324 446 L235 535 L174 510 M324 446 L427 392 L547 350 M547 350 L572 350 M547 350 L564 331"/>
+{% when 'prefix-interpolation' %}
+  <path stroke="#171717" d="M324 446 L230 477 L168 523 M324 446 L426 392 L548 450 M548 450 L570 450 M548 450 L563 470"/>
+{% when 'power-base-grouping' %}
+  <path stroke="#171717" d="M324 446 L234 511 L169 572 M324 446 L428 387 L547 414 M547 414 L571 408 M547 414 L565 432"/>
+{% when 'aligned-phases' %}
+  <path stroke="#171717" d="M324 446 L229 523 L173 553 M324 446 L427 389 L550 398 M550 398 L575 388 M550 398 L574 411"/>
+{% when 'power-base-normality' %}
+  <path stroke="#171717" d="M324 446 L224 482 L169 416 M324 446 L429 539 L547 567 M547 567 L572 559 M547 567 L568 583"/>
+{% when 'common-power-bases' %}
+  <path stroke="#171717" d="M324 446 L226 512 L168 483 M324 446 L429 394 L550 370 M550 370 L574 371 M550 370 L566 351"/>
+{% when 'binary-decimal-separation' %}
+  <path stroke="#171717" d="M324 446 L233 518 L169 490 M324 446 L428 394 L546 381 M546 381 L570 371 M546 381 L572 392"/>
+{% when 'prescribed-base-sets' %}
+  <path stroke="#171717" d="M324 446 L229 479 L168 431 M324 446 L427 532 L548 516 M548 516 L572 504 M548 516 L573 528"/>
+{% when 'unbounded-powers' %}
+  <path stroke="#171717" d="M324 446 L232 516 L168 485 M324 446 L428 396 L549 414 M549 414 L574 404 M549 414 L573 428"/>
+{% when 'finite-power-counterexample' %}
+  <path stroke="#171717" d="M324 446 L230 490 L166 448 M324 446 L427 526 L547 542 M547 542 L571 532 M547 542 L571 556"/>
+{% when 'simple-power-sets' %}
+  <path stroke="#171717" d="M280 390 Q220 322 224 266 M405 390 Q450 345 487 324"/>
+{% when 'primitive-base-coverage' %}
+  <path stroke="#171717" d="M280 390 Q205 344 250 288 M405 390 Q465 404 495 367"/>
+{% when 'finite-digit-changes' %}
+  <path stroke="#171717" d="M324 446 L235 490 L184 452 M324 446 L427 416 L538 459 M538 459 L560 450"/>
+{% when 'delete-finite-prefix' %}
+  <path stroke="#171717" d="M324 446 L234 529 L181 579 M324 446 L425 392 L535 347 M535 347 L558 346"/>
+{% when 'prepend-finite-prefix' %}
+  <path stroke="#171717" d="M324 446 L233 402 L183 351 M324 446 L427 531 L538 553 M538 553 L559 542"/>
+{% when 'one-edit-windows' %}
+  <path stroke="#171717" d="M324 446 L239 532 L190 548 M324 446 L426 406 L539 387 M539 387 L558 372"/>
+{% when 'zero-density-substitutions' %}
+  <path stroke="#171717" d="M324 446 L235 517 L182 478 M324 446 L427 387 L543 411 M543 411 L563 399"/>
+{% when 'rational-translations' %}
+  <path stroke="#171717" d="M324 446 L230 487 L180 443 M324 446 L430 411 L542 365"/>
+{% when 'rational-scaling' %}
+  <path stroke="#171717" d="M324 446 L233 532 L181 556 M324 446 L425 390 L541 433"/>
+{% when 'sparse-insertions' %}
+  <path stroke="#171717" d="M324 446 L230 412 L180 370 M324 446 L429 520 L543 501"/>
+{% when 'nonlinear-proof-gap' %}
+  <path stroke="#171717" d="M324 446 L230 497 L175 520 M324 446 L429 410 L540 450"/>
+{% when 'champernowne-constant' %}
+  <path stroke="#171717" d="M324 446 L235 392 L183 340 M324 446 L428 529 L541 567"/>
+{% when 'complete-band-word-counts' %}
+  <path stroke="#171717" d="M324 446 L231 522 L179 491 M324 446 L427 390 L541 350"/>
+{% when 'concatenation-boundaries' %}
+  <path stroke="#171717" d="M324 446 L233 404 L179 370 M324 446 L428 533 L540 590"/>
+{% when 'champernowne-all-prefix-proof' %}
+  <path stroke="#171717" d="M324 446 L234 518 L180 548 M324 446 L429 392 L543 373"/>
+{% when 'expected-word-count' %}
+  <path stroke="#171717" d="M324 446 L226 490 L181 552 M181 552 L166 563 M181 552 L178 575 M324 446 L426 392 L527 392 M527 392 L550 382 M527 392 L550 403"/>
+{% when 'uniform-random-digits' %}
+  <path stroke="#171717" d="M324 446 L241 380 L200 319 M200 319 L180 306 M200 319 L185 329 M324 446 L421 516 L529 502"/>
+{% when 'universal-words-zero-density' %}
+  <path stroke="#171717" d="M324 446 L241 483 L175 455 M324 446 L428 506 L533 482 M533 482 L553 466 M533 482 L553 491"/>
+{% when 'balanced-endpoints' %}
+  <path stroke="#171717" d="M324 446 L231 529 L166 510 M324 446 L429 417 L563 480 M563 480 L585 479 M563 480 L578 499"/>
+{% when 'nonnormal-continuation' %}
+  <path stroke="#171717" d="M324 446 L238 406 L213 355 M324 446 L428 461 L501 513 M501 513 L525 520 M501 513 L520 506"/>
+{% when 'sparse-irrational' %}
+  <path stroke="#171717" d="M324 446 L234 531 L203 602 M324 446 L428 473 L535 445 M535 445 L553 431 M535 445 L560 448"/>
+{% when 'positive-unequal-densities' %}
+  <path stroke="#171717" d="M324 446 L259 507 L180 511 M324 446 L431 407 L462 354 M462 354 L466 328 M462 354 L486 343"/>
+{% when 'infinite-density-zero' %}
+  <path stroke="#171717" d="M324 446 L239 449 L175 499 M324 446 L422 535 L524 565 M524 565 L545 575 M524 565 L550 560"/>
+{% when 'alternating-binary' %}
+  <path stroke="#171717" d="M324 446 L243 511 L189 556 M324 446 L406 381 L497 428 M497 428 L521 432 M497 428 L512 412"/>
+{% when 'rational-nonnormality' %}
+  <path stroke="#171717" d="M324 446 L235 398 L183 447 M324 446 L428 438 L535 388 M535 388 L553 372 M535 388 L560 391"/>
+{% when 'cylinder-interval' %}
+  <path stroke="#171717" d="M324 446 L237 478 L209 543 M324 446 L435 504 L543 527 M543 527 L564 518 M543 527 L561 540"/>
 {% when 'disproving-normality' %}
   <path stroke="#171717" d="M324 446 L232 510 L174 475 M174 475 L150 468 M174 475 L158 454 M324 446 L427 483 L550 483 M550 483 L575 472 M550 483 L575 495"/>
 {% when 'limsup' %}

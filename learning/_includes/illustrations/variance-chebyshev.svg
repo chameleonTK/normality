@@ -1,0 +1,6 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='variance-chebyshev' %}</g>
+<path d="M247 195h349 M419 121v91 M319 143v68 M519 143v68" stroke-dasharray="4 5"/>
+<path d="M319 228h100 M419 228h100 M319 221v14 M419 221v14 M519 221v14"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="24"><text x="419" y="104">μ</text><text x="319" y="122">μ − t</text><text x="519" y="122">μ + t</text><text x="369" y="261">t</text><text x="469" y="261">t</text></g>
+</svg>

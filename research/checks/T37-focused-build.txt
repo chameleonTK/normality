@@ -1,0 +1,2 @@
+✔ [9058/9058] Built Normality.QuadraticCharacterSums (6.3s)
+Build completed successfully (9058 jobs).

@@ -1,0 +1,24 @@
+import Normality
+
+#print axioms Normality.summable_stonehamTerm
+#print axioms Normality.stonehamNumerator_modEq_one
+#print axioms Normality.stonehamNumerator_coprime
+#print axioms Normality.stoneham_scaled_prefix
+#print axioms Normality.stoneham_scaled_tail
+#print axioms Normality.stonehamTruncatedOrbit_on_range
+#print axioms Normality.tendsto_dist_stonehamTruncatedOrbit
+#print axioms Normality.isNormalReal_stoneham_of_range_cancellation
+#print axioms Normality.stoneham_factorization_pow_sub_one
+#print axioms Normality.stoneham_exists_returnTime_multiplier
+#print axioms Normality.stoneham_exists_returnTime_bound
+#print axioms Normality.stoneham_exists_lift
+#print axioms Normality.stoneham_one_add_mul_pow_modEq
+#print axioms Normality.stoneham_exists_stride_residue_spacing
+#print axioms Normality.stoneham_range_cancellation
+#print axioms Normality.isNormalReal_stoneham
+#print axioms Normality.stoneham_two_three_eq
+#print axioms Normality.isNormalReal_stoneham23_baseTwo
+#print axioms Normality.stoneham_fourier_stride
+#print axioms Normality.stoneham_fourier_geometric_den_le
+#print axioms Normality.stoneham_fourier_nat_ratio
+#print axioms Normality.stoneham_norm_geometric_sum_le

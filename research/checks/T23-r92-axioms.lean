@@ -1,0 +1,9 @@
+module
+
+import DiophantineApproximation.TranscendenceCriterion
+import Normality.AlgebraicComplexityVerified
+
+#print axioms Real.exists_finset_submodule_of_repetition
+#print axioms Real.transcendental_ofDigits_of_forall_periodic
+#print axioms Normality.stammeringTranscendenceCriterion_of_two_le
+#print axioms Normality.tendsto_factorComplexity_div_of_irrational_algebraic

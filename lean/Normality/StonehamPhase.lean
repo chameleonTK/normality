@@ -54,15 +54,6 @@ theorem stoneham_fourier_stride {b L q Q D : ℕ} (hq : 0 < q) (hQ : 0 < Q)
   rw [he, AddCircle.coe_add, fourier_point_add, ← nsmul_eq_mul, AddCircle.coe_nsmul,
     fourier_point_nsmul]
 
-/-- The Fourier sum over one complete return of a nontrivial geometric
-progression vanishes. -/
-theorem stoneham_fourier_geometric_sum_eq_zero {x : UnitAddCircle} (h : ℤ) {T : ℕ}
-    (hone : fourier h x ≠ 1) (hreturn : T • x = 0) :
-    (∑ t ∈ Finset.range T, fourier h (t • x)) = 0 := by
-  have hp : (fourier h x)^T = 1 := by rw [← fourier_point_nsmul, hreturn, fourier_eval_zero]
-  simp_rw [fourier_point_nsmul]
-  rw [geom_sum_eq hone, hp, sub_self, zero_div]
-
 /-- A residue at distance at least R from both ends of its modulus has a
 geometric denominator bounded away from zero on the scale R/Q. -/
 theorem stoneham_fourier_geometric_den_le {Q v R : ℕ} (hQ : 0 < Q) (hv : v < Q)

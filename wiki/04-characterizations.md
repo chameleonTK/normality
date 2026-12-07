@@ -52,4 +52,4 @@ The exact pinned upstream normality definition is bridged to the local real pred
 
 Complete reconstructed proofs of Wall's theorem, Weyl's criterion, and the Piatetski–Shapiro criterion, including exact hypotheses, limitations, and review status, are in [RQ-01 proof records](../research/notes/RQ-01-proof-reconstructions.md#2-walls-equidistribution-characterization). The Wall theorem is Bugeaud (2012), Theorem 4.14; the Piatetski–Shapiro criterion is Theorem 4.6. The entropy argument is a local modern proof, not a reproduction of the cited source's combinatorial proof.
 
-Sources: [R02, R03, R05, R14, R33–R34, R36–R37, R48–R49, R83](../library/REFERENCES.md). E2 is covered by the verified T35 argument. E8 is source-surveyed in [RQ-10](../research/notes/RQ-10-finite-state.md); its full proof reconstruction and finite-state formalization (T18) remain pending.
+Sources: [R02, R03, R05, R14, R33–R34, R36–R37, R48–R49, R83](../library/REFERENCES.md). E2 is covered by the verified T35 argument. E8 is now covered by [T18’s finite-state proof](../research/notes/T18-source-map.md).

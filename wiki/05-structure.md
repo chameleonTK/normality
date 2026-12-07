@@ -30,4 +30,4 @@ Finite substitution, deletion and prepending preserve symbolic normality. Deleti
 
 Normal numbers do not form a field: x and 1−x can both be absolutely normal while their sum 1 is not. Indeed every real t can be expressed as the sum of two absolutely normal numbers because the intersection of the measure-one sets $\mathcal N$ and $t-\mathcal N$ has full measure locally. This is an existence argument, not a construction of particular constants.
 
-Sources: [R02, R03, R09, R10, R48–R51, R68–R69](../library/REFERENCES.md). The prescribed-base-set existence theorem T06 is literature-established and remains unformalized locally.
+Sources: [R02, R03, R09, R10, R48–R51, R68–R69](../library/REFERENCES.md). [T06](../research/notes/T06-source-map.md#7-december-2026--full-spectrum-theorem-verified) verifies that every union of common-power classes is realized as the exact set of normal bases of a real.

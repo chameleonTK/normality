@@ -1,12 +1,25 @@
 # Lean coverage audit — theorem ledger
 
-**Audit date:** 6 December 2026  
+**Audit date:** 7 December 2026\
 **Scope:** declarations currently present in `lean/`, compared with every theorem row in `research/THEOREM-LEDGER.md`.  
 **Build status:** Lean 4.35.0 / Mathlib v4.35.0. The integrated root builds cover T02, T05, T07, T09, T17, T31 and T35. [Root build](../checks/LEAN-03-normality-core-root-build.txt) · [Core proof and audit](LEAN-03-normality-core.md) · [Long and interpolation proofs](LEAN-03-long-and-prefix-interpolation.md)
 
 T36, T11 and T10 pass the integrated 9,101-job root build. [Build](../checks/T11-T10-root-build.txt) · [T36 axioms](../checks/T36-axioms.txt) · [T11/T10 axioms](../checks/T11-T10-axioms.txt)
 
 T14 passes the 9,102-job root build and five public theorem axiom checks. [Build](../checks/T14-root-build.txt) · [Axioms](../checks/T14-axioms.txt)
+
+T13 passes the 9,106-job root build and 22 public theorem axiom checks. [Build](../checks/T13-root-build.txt) · [Axioms](../checks/T13-axioms.txt)
+
+## Integrated checkpoint · 7 December 2026
+
+T18, T19, T34 and T38 pass the 9,239-job root build and are accepted.
+The combined audit includes 126 public theorems and 4,492 declaration
+dependency sets. The ten rows still open have checked supporting Lean
+declarations. [Verification and scope](LEAN-03-batch-verification.md) ·
+[Remaining proof inputs](LEAN-DRAFT-QUEUE.md)
+
+T25 passed the subsequent 9,243-job integrated build and 29 direct
+axiom checks. [Proof, review and evidence](T25-source-map.md)
 
 ## Verified declarations
 
@@ -64,15 +77,33 @@ The declarations below cover the verified ledger rows and their public supportin
 | `card_deviatingFiniteWords_le`, `atypicalNumeral_count_bound`, `tendsto_exceptionalIndexDensity_of_count_bound` | [NumeralConcentration.lean](../../lean/Normality/NumeralConcentration.lean), [ClassicalConcatenation.lean](../../lean/Normality/ClassicalConcatenation.lean), [NumeralDensity.lean](../../lean/Normality/NumeralDensity.lean) | T11/T10 support | Finite concentration in each fixed base and word, ambient power saving and the selected-index density transfer. |
 | `isNormalReal_of_normalStream`, `isNormalReal_copelandErdos_inclusive`, `isNormalReal_champernowne` | [NormalStreamReal.lean](../../lean/Normality/NormalStreamReal.lean), [ClassicalConcatenation.lean](../../lean/Normality/ClassicalConcatenation.lean) | T11, T10 | Exact canonical-digit bridge, Copeland–Erdős at inclusive integer cutoffs and Champernowne in its construction base. |
 | `radixDigits_stoneham23_baseSix_zero`, `not_isSimplyNormalReal_stoneham23_baseSix`, `not_isNormalReal_stoneham23_baseSix` | [StonehamBaseSix.lean](../../lean/Normality/StonehamBaseSix.lean) | T14 | The base-six scaled tail yields proportional zero runs and contradicts the one-digit frequency limit. |
+| `stoneham_exists_returnTime_bound`, `stoneham_exists_lift`, `stoneham_exists_stride_residue_spacing` | [StonehamOrder.lean](../../lean/Normality/StonehamOrder.lean) | T13 support | Prime-power lifting and uniform spacing of colliding stride residues. |
+| `stoneham_scaled_prefix`, `tendsto_dist_stonehamTruncatedOrbit`, `stoneham_fourier_stride` | [StonehamOrbit.lean](../../lean/Normality/StonehamOrbit.lean), [StonehamPhase.lean](../../lean/Normality/StonehamPhase.lean) | T13 support | Exact rational range, vanishing scaled tail and geometric progression in each stride class. |
+| `stoneham_range_cancellation`, `isNormalReal_stoneham`, `isNormalReal_stoneham23_baseTwo` | [StonehamCancellation.lean](../../lean/Normality/StonehamCancellation.lean) | T13 | Uniform cancellation over incomplete ranges at each fixed frequency and normality at every prefix. The binary specialization uses the same series as T14. |
+
+| `isNormalStream_iff_finiteStateIncompressible`, `isNormalStream_binary_iff_finiteStateDimension` | [FiniteStateCompression.lean](../../lean/Normality/FiniteStateCompression.lean), [FiniteStateDimension.lean](../../lean/Normality/FiniteStateDimension.lean) | T18 | Lossless finite records and normalized rates for fixed finite alphabets, and singleton binary finite-state dimension. |
+| `finiteStateSelection_preserves_normality`, `finiteStateSelection_existsUnique_normal_output` | [FiniteStateSelection.lean](../../lean/Normality/FiniteStateSelection.lean) | T19 | Infinite deterministic preceding-prefix selection over a fixed uniform alphabet. |
+| `exists_nonnormalConcatenation_powerCounts` | [Shiokawa.lean](../../lean/Normality/Shiokawa.lean) | T34 | Both strict count bounds at all sufficiently large inclusive real cutoffs, with a fixed-word nonnormality witness. |
+| `isNormalReal_baileyCrandall`, `isNormalReal_baileyCrandall_from_zero` | [BaileyCrandall.lean](../../lean/Normality/BaileyCrandall.lean) | T38 | Normality of the fixed coprime series family under the eventual exponent-gap condition, including the source indexing. |
+
+| `ergodic_gaussMap`, `exists_absolutelyNormal_and_continuedFractionNormal` | [GaussErgodicity.lean](../../lean/Normality/GaussErgodicity.lean) | T25 | Gauss ergodicity and joint existence via fixed-cylinder pointwise convergence. |
+| `exists_normalBaseSpectrum_eq`, `schmidt_crossBase_decay` | [SchmidtSpectrum.lean](../../lean/Normality/SchmidtSpectrum.lean) and [SchmidtCosineDecay.lean](../../lean/Normality/SchmidtCosineDecay.lean) | T06 | Exact realization of every spectrum closed under common positive base powers. |
+| `isNormalReal_concatenatePolynomial` | [PolynomialDigitCounts.lean](../../lean/Normality/PolynomialDigitCounts.lean) | T12 | Positive integer values of a nonconstant real polynomial give normal concatenation in every fixed integer base. |
+| `quadraticNumeralCount_asymptotic` | [QuadraticPositionCounts.lean](../../lean/Normality/QuadraticPositionCounts.lean) | T37 | Fixed-word logarithmic main term with eventual linear error for both quadratics. |
+| `ae_isNormalReal_cantorMeasure02_independent` | [CantorIndependentBases.lean](../../lean/Normality/CantorIndependentBases.lean) | T21 | One conull event gives full normality in every integer base multiplicatively independent of three. |
 
 The predicates `isNormalStream`, `isUniformlyDistributed`, `isNormalReal`, and `isAbsolutelyNormal` are formalized. Wall's equivalence and the real-interval/Haar bridge are verified.
 
 ## Ledger coverage
 
-- **Lean-verified ledger results:** T01–T05, T07–T11, T14, T17, T20, T26, T31–T33, T35–T36, and T40–T60 (40 rows). T08 concerns symbolic streams.
-- **Established/derived results awaiting formalization:** T06, T12–T13, T15–T16, T18–T19, T21–T25, T34, and T37–T38 (15 rows). Text proofs, source reconstructions, or sketches are linked from the ledger.
+- **Lean-verified ledger results:** T01–T14, T17–T23, T25–T26, T31–T38, and T40–T60 (52 rows). T08 concerns symbolic streams.
+- **Established/derived results awaiting formalization:** T15–T16 and T24 (3 rows). Their checked supporting results and remaining proof obligations are linked from the draft queue.
+- **T23:** [`tendsto_factorComplexity_div_of_irrational_algebraic`](../../lean/Normality/AlgebraicComplexityVerified.lean) uses the audited R92 integer-base stammering criterion and the local canonical-digit reduction. [Proof and evidence](T23-source-map.md#7-december-2026--unconditional-theorem-verified).
+- **T22 non-effective construction (row stays open):** `R17SecondMoment`, `R17GoodPoint`, `R17Stage`, `R17Construction` prove `exists_absolutelyNormal_liouville`. [Axioms](../checks/T22-bugeaud-axioms.txt)
+- **T22 port (row stays open):** [lean/PaperLib](../../lean/PaperLib/README.md) builds R17 Lemma 4 (`Fourier.norm_fourier_mul_bluhmPrimeKernel_sub_le`) and its kernel facts with standard axioms only. [Evidence](../checks/T22-paperlib-port-axioms.txt)
+- **T22/T15 drafts (rows stay open; now built, 42 standard-axiom checks; see [T22-T15-axioms.txt](../checks/T22-T15-axioms.txt)):** [BlockDiscrepancy.lean](../../lean/Normality/BlockDiscrepancy.lean), [RadixIntervalRefinement.lean](../../lean/Normality/RadixIntervalRefinement.lean) and [LiouvilleAssembly.lean](../../lean/Normality/LiouvilleAssembly.lean) [R17LimitTransfer.lean](../../lean/Normality/R17LimitTransfer.lean) [BluhmPrimes.lean](../../lean/Normality/BluhmPrimes.lean) [BluhmBump.lean](../../lean/Normality/BluhmBump.lean), [BluhmBumpDecay.lean](../../lean/Normality/BluhmBumpDecay.lean) and [BluhmStepOne.lean](../../lean/Normality/BluhmStepOne.lean) were written on 7 December 2026 without compilation and revised after a separate AI-assisted scope review. They are imported by the root but do not count as verified until a pinned build and the output of [the audit script](../checks/T22-T15-axioms.lean) exist. [T22 obligations](T22-source-map.md#7-december-2026--assembly-shared-refinement-lemmas-and-the-bluhm-dependency) · [T15 obligations](T15-source-map.md#7-december-2026--shared-discrepancy-and-refinement-lemmas-cost-model-separated)
 - **Open/candidate claims:** T27–T30 and T39. These are not formal proof targets as established conclusions. In particular, the open claims must not be introduced into Lean as axioms or treated as proved declarations.
-- **Important boundary:** T10/T11 and the base-six Stoneham obstruction T14 are verified. The arithmetic-series normality criteria T13 and T38 remain pending. The conditional BBP argument is verified. Its dichotomy premise remains open. The exact residue criterion T48 requires independent π-specific cancellation.
+- **Important boundary:** T10/T11 and both Stoneham results T13/T14 are verified. T38 verifies the broader restricted arithmetic-series criterion. The conditional BBP argument is verified. Its dichotomy premise remains open. The exact residue criterion T48 requires independent π-specific cancellation.
 
 ## Formalization program
 

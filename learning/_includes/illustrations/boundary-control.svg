@@ -1,0 +1,7 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='boundary-control' %}</g>
+<path d="M250 187h346 M421 95v131" stroke-dasharray="5 5"/>
+<circle cx="399" cy="187" r="6" fill="#171717"/><circle cx="443" cy="187" r="6" fill="#fff"/>
+<path d="M399 148h44 M399 142v12 M443 142v12"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="23"><text x="399" y="238">xₙ</text><text x="443" y="238">yₙ</text><text x="421" y="83">c</text><text x="317" y="137">1</text><text x="532" y="137">0</text></g>
+</svg>

@@ -1,0 +1,6 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='almost-every-absolute' %}</g>
+<rect x="258" y="91" width="84" height="56" rx="5"/><rect x="258" y="177" width="84" height="56" rx="5"/>
+<path d="M348 119l78 41 M348 205l78-41 M431 162h58 M480 155l9 7-9 7"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="24"><text x="300" y="128">E₂</text><text x="300" y="214">E₃</text><text x="300" y="278">…</text><text x="548" y="170">∪ E_b</text><text x="548" y="216">λ = 0</text></g>
+</svg>

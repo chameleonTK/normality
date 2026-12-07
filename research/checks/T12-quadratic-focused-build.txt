@@ -1,0 +1,2 @@
+✔ [9067/9067] Built Normality.QuadraticConcatenation (4.3s)
+Build completed successfully (9067 jobs).

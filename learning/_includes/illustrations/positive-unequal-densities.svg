@@ -1,0 +1,9 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='positive-unequal-densities' %}</g>
+<path d="M253 220h333"/>
+<path d="M285 220v-100h60v100 M391 220v-50h60v50 M497 220v-50h60v50" fill="#fff"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif">
+<text x="315" y="105" font-size="22">2</text><text x="421" y="155" font-size="22">1</text><text x="527" y="155" font-size="22">1</text>
+<text x="315" y="257" font-size="25">0</text><text x="421" y="257" font-size="25">1</text><text x="527" y="257" font-size="25">2</text>
+</g>
+</svg>

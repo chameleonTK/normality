@@ -1,0 +1,4 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='rational-scaling' %}</g>
+<path d="M220 250H600M220 250V60M220 250L346 70M346 250L472 70M472 250L598 70"/><g stroke="#171717" stroke-dasharray="4 6"><path d="M346 70V250M472 70V250"/></g><g fill="#171717" stroke="none" font-size="20"><text x="206" y="280">0</text><text x="320" y="280">1/3</text><text x="450" y="280">2/3</text><text x="588" y="280">1</text><text x="240" y="40">{3z}</text></g>
+</svg>

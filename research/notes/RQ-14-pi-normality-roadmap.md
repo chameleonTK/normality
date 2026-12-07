@@ -15,6 +15,8 @@ These tasks have the prerequisites they need and can start in any order. Each pr
 
 HOT-03 now verifies the fixed-grid union bound and the Piatetski–Shapiro implication. The BBP route still requires an independent frequency bound for its candidate orbit. [Proof](LEAN-03-normality-core.md#t09t31--uniform-cylinder-domination)
 
+The [PaperLib follow-up](RQ-15-paperlib-frontier.md) gives a quantitative closed-arc reduction for HOT-05 and a prime-modulus completion benchmark for DEN-03–05. GFN-01 now has the formal differential identity and BBP special value. The required pointwise frequency estimate remains open.
+
 ## What is already available
 
 Lean verifies the canonical radix orbit and exact word counts (T43–T44), Wall's theorem (T03), Weyl's criterion (T04), and rational nonnormality (T01). The BBP identity and forced base-16 orbit transfer (T45) lead to the exact signed residue criterion (T48). The general recurrence transfer (T26), single-orbit limit invariance (T20), sparse substitution transfer (T08), and unbounded-length word criterion (T49) are also checked. The subsequent Lean checkpoint verifies the Fourier lag phase, Bellard pairing, the all-zero hot-spot control, the long-period discrepancy obstruction, zero-run truncation, and the rectangular boundary bounds. [Proof record](LEAN-prefix-and-radix.md). RQ-13 records the conditional argument from Bailey–Crandall Hypothesis A. [Wall proof](LEAN-03-wall-rational.md) · [BBP/Weyl proof](RQ-14-bbp-weyl-reduction.md) · [Theorem ledger](../THEOREM-LEDGER.md) · [RQ-13](RQ-13-pi-transfer.md)

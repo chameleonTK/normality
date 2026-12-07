@@ -1,0 +1,12 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='expected-word-count' %}</g>
+<path d="M291 122v-16h147v16 M367 190v16h147v-16"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif">
+<text x="327" y="171" font-size="38">0</text>
+<text x="403" y="171" font-size="38">0</text>
+<text x="479" y="171" font-size="38">0</text>
+<text x="365" y="87" font-size="24">I₁ = 1</text>
+<text x="441" y="239" font-size="24">I₂ = 1</text>
+<text x="403" y="290" font-size="24">C = 1 + 1 = 2</text>
+</g>
+</svg>

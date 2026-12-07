@@ -28,6 +28,8 @@ Test this formula at $a/16^k$ and $(a+1)/16^k$ and count the union of hits below
 
 For a **fixed** $k$ and cell $a$, the condition $E_{k,a}(N)=o(N)$ is sufficient to transfer the limiting cell frequency from the candidate phases to the true orbit. At each fixed $k$, this is equivalent to $\max_a E_{k,a}(N)/N\to0$ because there are finitely many cells. To contribute a common constant to a hot-spot upper bound, it would suffice to have $\limsup_N E_{k,a}(N)/N\le C16^{-k}$ with $C$ independent of $k$ and $a$. These are distinct conditions. The finite certificate establishes neither limit or bound, and normality by the direct counting route would still require control of the candidate cell frequencies. The limits here hold $k$ fixed as $N$ tends to infinity.
 
+For a fixed level, [`bbpGridEndpointHit_iff`](../../lean/Normality/BBPEndpointArithmetic.lean) reduces checking the full hexadecimal grid to one circle-distance test at the scaled residue. The [PaperLib follow-up](RQ-15-paperlib-frontier.md#hot-05--a-fourier-bound-for-the-existing-endpoint-certificate) derives the finite Erdős–Turán–Vaaler bound that this reduction makes available.
+
 ## Relation to radix rational approximants
 
 For $b\ge2$, distance at most $\delta_n$ from the true circle phase $b^n x$ to the endpoint $a/b^k$ is equivalent to existence of an integer $j$ with

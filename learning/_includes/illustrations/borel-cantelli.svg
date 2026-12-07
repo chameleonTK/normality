@@ -1,0 +1,6 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='borel-cantelli' %}</g>
+<path d="M244 193h355 M589 187l10 6-10 6 M320 125v96" stroke-dasharray="5 5"/>
+<path d="M326 229h260 M326 221v16 M586 221v16"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="22"><text x="320" y="111">M</text><text x="456" y="273">Σ P(Aₙ), n ≥ M</text><circle cx="366" cy="193" r="5"/><circle cx="440" cy="193" r="5"/><circle cx="548" cy="193" r="5"/></g>
+</svg>

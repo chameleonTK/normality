@@ -71,7 +71,7 @@ private theorem volume_circle_eq_volume_lift {s : Set UnitAddCircle} (hm : Measu
   apply measure_congr
   exact EventuallyEqSet.inter EventuallyEqSet.rfl Ico_ae_eq_Ioc.symm
 
-private theorem volume_circle_singleton (x : UnitAddCircle) : volume ({x} : Set UnitAddCircle) = 0 := by
+theorem volume_circle_singleton (x : UnitAddCircle) : volume ({x} : Set UnitAddCircle) = 0 := by
   rw [volume_circle_eq_volume_lift (measurableSet_singleton _)]
   have h : x ∈ ((↑) : ℝ → UnitAddCircle) '' Ico (0 : ℝ) (0+1) := by
     rw [AddCircle.coe_image_Ico_eq]

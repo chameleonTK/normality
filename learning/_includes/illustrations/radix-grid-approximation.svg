@@ -1,0 +1,6 @@
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<g transform="translate(-30 -72) scale(.37)">{% include illustrations/mascot-paths.svg pose='radix-grid-approximation' %}</g>
+<path d="M250 187h350 M280 168v38 M330 168v38 M380 168v38 M430 168v38 M480 168v38 M530 168v38 M580 168v38"/>
+<path d="M313 125h243 M313 119v13 M556 119v13 M330 238h200 M330 232v13 M530 232v13" stroke-width="3"/>
+<g fill="#171717" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-size="22"><text x="313" y="104">u</text><text x="556" y="104">v</text><text x="430" y="280">I⁻ ⊆ [u,v) ⊆ I⁺</text></g>
+</svg>
